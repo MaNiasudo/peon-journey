@@ -262,7 +262,7 @@ step
     .accept 7602 >>Accept Flawless Fel Essence
     .target Impsy
 step
-    .goto 1447,65.72,18.82
+    .goto 1447,64.95,18.89
     >>Collect |cRXP_LOOT_[Flawless Fel Essence (Azshara)]|r from |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Blackguard|r
     *Impsy in Felwood has asked that you bring him three Flawless Fel Essences originating from three distinct locations.
     .complete 7602,1 --Flawless Fel Essence
@@ -1081,7 +1081,7 @@ step
     .accept 7602 >>Accept Flawless Fel Essence
     .target Impsy
 step
-    .goto 1447,65.72,18.82
+    .goto 1447,64.95,18.89
     >>Collect |cRXP_LOOT_[Flawless Fel Essence (Azshara)]|r from |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Blackguard|r
     *Impsy in Felwood has asked that you bring him three Flawless Fel Essences originating from three distinct locations.
     .complete 7602,1 --Flawless Fel Essence

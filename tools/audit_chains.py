@@ -2,14 +2,36 @@
 
 Checks per chain: steps with nothing that can complete them, .complete/.turnin for quests never
 accepted before, quest log above 20, coordinates outside 0-100, repeated accepts.
-Usage: python -I audit_chains.py <guides dir>
+With a QuestieDB export and the free-start state (out_route/free_state.json), it also checks that the three 1-60
+routes never accept a quest before its prerequisites are turned in (counting what every player of the faction has
+done in the free 1-21 start the route continues).
+Usage: python -I audit_chains.py <guides dir> [data_forever.json free_state.json]
 """
+import json
 import re
 import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 GD = Path(sys.argv[1])
+DB_ = None
+FREE_STATE = {}
+if len(sys.argv) > 3:
+    from qlib import DB
+    DB_ = DB(sys.argv[2])
+    FREE_STATE = {k: set(v["done"]) for k, v in json.loads(Path(sys.argv[3]).read_text()).items()}
+ROUTE_COPY = {"Peon Journey - 1-60 Speed (with Dungeons)": "dungeon", "Peon Journey - 1-60 Speed (no Dungeons)": "plain",
+              "Peon Journey - 1-60 Full Journey": "dungeon"}
+
+
+def missing_prereqs(q, done, fac):
+    g, s = DB_.prereqs(q)
+    miss = [p for p in g if p not in done and p in DB_.Q and DB_.available_for(p, fac)]
+    opts = [p for p in s if p in DB_.Q and DB_.available_for(p, fac)]
+    if opts and not any(p in done for p in opts):
+        miss.append(opts)
+    return miss
 COMPLETERS = ("accept", "turnin", "complete", "goto", "skill", "maxskill", "fp", "zone", "xp", "hs", "home", "fly",
               "collect", "train", "isOnQuest", "isQuestTurnedIn", "isQuestComplete", "loop", "use", "reputation")
 
@@ -46,6 +68,8 @@ starts = [k for k in guides if k not in pointed]
 for start in sorted(starts, key=str):
     grp, fac, name = start
     accepted, active, seen = set(), set(), set()
+    check = DB_ is not None and grp in ROUTE_COPY
+    turned = set(FREE_STATE.get(f"{ROUTE_COPY.get(grp)}|{fac}", set()))
     max_active, where_max = 0, ""
     cur = start
     hops = 0
@@ -75,10 +99,17 @@ for start in sorted(starts, key=str):
                             issues["bad coords"].append(f"{cur[2]} step {i}: {a}")
                     except (ValueError, IndexError):
                         issues["bad coords"].append(f"{cur[2]} step {i}: {a}")
-                q = re.match(r"(\d+)", a)
+                q = re.match(r"-?(\d+)", a)   # -id: RestedXP skips the element when the quest is not in the log
                 if not q:
                     continue
                 q = int(q.group(1))
+                if t == "accept" and check:
+                    miss = missing_prereqs(q, turned, fac)
+                    if miss:
+                        issues["accepted before its prerequisites"].append(f"{grp[14:]} [{fac}] {cur[2]} step {i}: "
+                                                                          f"quest {q} needs {miss}")
+                if t == "turnin":
+                    turned.add(q)
                 if t == "accept":
                     if q in accepted:
                         issues["accepted twice"].append(f"{cur[2]} step {i}: quest {q}")
@@ -100,5 +131,5 @@ for start in sorted(starts, key=str):
 
 for k, v in issues.items():
     print(f"== {k}: {len(v)}")
-    for x in v[:8]:
+    for x in (v if k.startswith("accepted before") else v[:8]):
         print("   ", x)

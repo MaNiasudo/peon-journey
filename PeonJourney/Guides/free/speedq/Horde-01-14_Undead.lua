@@ -35,7 +35,6 @@ step << Warrior/Warlock/Priest/Mage
     .goto 1420/0,1646.08,1750.44,0 << Warrior/Warlock
     .goto 1420/0,1681.32,1719.710,40,0
     .goto 1420/0,1646.08,1750.44,40,0
-    .goto 1420/0,1714.76,1760.68,40,0 << Priest/Mage
     .goto 1420/0,1718.38,1799.24,40,0 << Priest/Mage
     .goto 1420/0,1669.12,1869.73,40,0 << Priest/Mage
     +|cRXP_WARN_Kill |cRXP_ENEMY_Young Scavengers|r and |cRXP_ENEMY_Duskbats|r. Loot them until you have 60 copper worth of vendor items (including your armor)|r << Mage
@@ -150,7 +149,6 @@ step << Warlock
     .target Joshua Kien
     .isOnQuest 1470
 step << Warlock
-    .goto 1420/0,1616.71,1842.92,10,0
     .goto 1420/0,1633.42,1836.90
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Venya|r
     .turnin 1470 >>Turn in Piercing the Veil
@@ -223,7 +221,6 @@ step
     .accept 98601 >>Accept A Difficult Path << Paladin
     .accept 3901 >> Accept Rattling the Rattlecages
     .target +Shadow Priest Sarvis
-    .goto 1420/0,1616.71,1842.92,10,0
     .goto 1420/0,1639.75,1843.220
     .accept 376 >> Accept The Damned
     .target +Novice Elreth
@@ -250,7 +247,6 @@ step << Paladin
     .complete 90902,1 --|5/5 Injured Deathguard healed
     .target Injured Deathguard
 step << Mage/Warlock/Priest
-    .goto 1420/0,1576.94,1861.6,8,0
     .goto 1420/0,1574.23,1866.12
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Joshua|r
     >>|cRXP_BUY_Buy|r |T132794:0|t[Refreshing Spring Water] |cRXP_BUY_from him|r
@@ -410,7 +406,6 @@ step << Mage
     .train 116 >> Train |T135846:0|t[Frostbolt]
     .target Isabella
 step
-    .goto 1420/0,1616.71,1842.92,10,0
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Deathguard Saltain|r and |cRXP_FRIENDLY_Executor Arren|r
     .accept 3902 >> Accept Scavenging Deathknell
     .goto 1420/0,1604.96,1860.70
@@ -1848,7 +1843,6 @@ step
     .target Junior Apothecary Holland
 step
     #label AgamandStart
-    .goto 1420/0,882.41,2511.1,100,0
     .goto 1420/0,892.80,2520.74
     .subzone 157 >> Travel North/West toward Agamand Mills
     .isOnQuest 362
@@ -2067,9 +2061,6 @@ step << Warlock
     .zoneskip Undercity
 step << Warlock
     #completewith next
-    .goto 1458/0,239.14,1749.54,35,0
-    .goto 1458/0,255.64,1724.70,35,0
-    .goto 1458/0,240.68,1706.97,10,0
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15 >> Take the lift down to the Undercity
@@ -2085,12 +2076,10 @@ step << Warlock
     --.accept 357 >>Accept The Lich's Identity
     .target Bethor Iceshard
 step << Warlock
-    .goto 1458/0,419.89,1627.54,50,0
     .goto 1458/0,428.52,1597.20,10,0
     .goto 1458/0,439.17,1626.06,10,0
     .goto 1458/0,476.78,1632.150,10,0
     .goto 1458/0,482.34,1660.63,10,0
-    .goto 1458/0,539.33,1665.49,15,0
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0
@@ -2128,9 +2117,7 @@ step << Warlock
 step << !Priest
     #completewith UCHome
     .goto 1458/0,714.8,1604.24,35,0
-    .goto 1458/0,652.73,1623.44,35,0
     .goto 1458/0,634.02,1669.66,35,0
-    .goto 1458/0,539.52,1665.17,10,0
     .goto 1458/0,481.48,1659.8,10,0
     .goto 1458/0,476.49,1632.15,10,0
     .goto 1458/0,439.08,1627.02,10,0
@@ -2607,9 +2594,7 @@ step << !Paladin
     .maxlevel 11,BandarionKeepSkip
 step
     #completewith next
-    .goto 1420/0,1732.500,2437.900,50,0
     .goto 1420/0,1834.300,2424.000,50,0
-    .goto 1420/0,1963.100,2340.600,50,0
     .goto 1420/0,2041.000,2352.500,50,0
     .goto 1420/0,2049.900,2463.200,50 >>Travel to Bandarion Keep
 step << Paladin
@@ -2907,9 +2892,6 @@ step << !Paladin
     .zoneskip Undercity
 step << !Paladin
     #completewith Glix
-    .goto 1458/0,239.14,1749.54,35,0
-    .goto 1458/0,255.64,1724.70,35,0
-    .goto 1458/0,240.68,1706.97,10,0
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15 >> Take the lift down to the Undercity
@@ -3161,9 +3143,7 @@ step << Paladin
     #completewith next
     .goto 1458/0,374.41,1464.82,10,0--c:Undercity,51.99,64.54
     .goto 1458/0,429.48,1409.26,10,0--c:Undercity,46.25,73.22
-    .goto 1458/0,438.40,1376.62,10,0--c:Undercity,45.32,78.32
     .goto 1458/0,429.39,1340.83,10,0--c:Undercity,46.26,83.91
-    .goto 1458/0,402.81,1315.17,10,0--c:Undercity,49.03,87.92
     .goto 1458/0,365.30,1304.41,10 >>Enter the Royal Quarter--c:Undercity,52.94,89.60
 step << Paladin
     .goto 1458/0,316.200,1290.600
@@ -3222,9 +3202,7 @@ step << Paladin
     >>|cRXP_WARN_Feel free to skip this for now and come back later if you wish|r
 step << Paladin
     #completewith next
-    .goto 1420/0,1732.500,2437.900,50,0
     .goto 1420/0,1834.300,2424.000,50,0
-    .goto 1420/0,1963.100,2340.600,50,0
     .goto 1420/0,2041.000,2352.500,50,0
     .goto 1420/0,2049.900,2463.200,50 >>Travel to Bandarion Keep
 step << Paladin
@@ -3277,9 +3255,7 @@ step << Paladin
 
 step << Paladin
     #completewith next
-    .goto 1420/0,1732.500,2437.900,50,0
     .goto 1420/0,1834.300,2424.000,50,0
-    .goto 1420/0,1963.100,2340.600,50,0
     .goto 1420/0,2041.000,2352.500,50,0
     .goto 1420/0,2049.900,2463.200,50 >>Travel to Bandarion Keep
 step << Paladin
@@ -3306,12 +3282,10 @@ step << !Paladin
     .abandon 95314 >>Abandon That Shadowvale Green Elixir
 step << !Paladin
     #completewith next
-    .goto 1458/0,419.89,1627.54,50,0
     .goto 1458/0,428.52,1597.20,10,0
     .goto 1458/0,439.17,1626.06,10,0
     .goto 1458/0,476.78,1632.150,10,0
     .goto 1458/0,482.34,1660.63,10,0
-    .goto 1458/0,539.33,1665.49,15,0
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0
@@ -3349,8 +3323,6 @@ step
     .accept 435,1 >>Accept Escorting Erland
     .target Deathstalker Erland
 step
-    .goto 1421/0,1087.50,1379.11,30,0
-    .goto 1421/0,1087.50,1346.63,30,0
     .goto 1421/0,1090.86,1313.31,30,0
     .goto 1421/0,1204.68,1290.07
     >>Escort |cRXP_FRIENDLY_Erland|r safely to |cRXP_FRIENDLY_Rane Yorick|r
@@ -3397,8 +3369,6 @@ step
     .target Deathstalker Erland
 step
     #label Escort2
-    .goto 1421/0,1087.50,1379.11,30,0
-    .goto 1421/0,1087.50,1346.63,30,0
     .goto 1421/0,1090.86,1313.31,30,0
     .goto 1421/0,1204.68,1290.07
     >>Escort |cRXP_FRIENDLY_Erland|r safely to |cRXP_FRIENDLY_Rane Yorick|r
@@ -3432,8 +3402,6 @@ step << skip
 step
     --#hardcore
     #completewith next
-    .goto 1421/0,1359.66,864.19,50,0
-    .goto 1421/0,1359.66,741.27,50,0
     .goto 1421/0,1365.12,607.15,100,0
     .goto 1421/0,1538.58,511.39,100 >> Travel to The Sepulcher
     .subzoneskip 228
@@ -3476,7 +3444,6 @@ step
     .target Shadow Priest Allister
 step
     #completewith next
-    .goto 1421/0,1640.22,509.43,8,0
     .goto 1421/0,1654.50,510.270,8,0
     .goto 1421/0,1654.08,521.470,8,0
     .goto 1421/0,1625.94,522.31,2 >> Enter the crypt
@@ -3545,9 +3512,7 @@ step
     .goto 1421/0,1234.92,891.070,80 >> Travel to Valgan's Field
 step
     #label Remedy
-    .goto 1421/0,1234.92,891.070,8,0
     .goto 1421/0,1218.54,884.91,8,0
-    .goto 1421/0,1226.52,886.03,8,0
     .goto 1421/0,1231.14,866.99
     >>Enter the house and go to the second floor. Loot the |cRXP_PICK_Dusty Spellbooks|r on the ground
     .complete 422,1 --Remedy of Arugal (1)
@@ -3562,9 +3527,7 @@ step
     .subzone 239 >>Travel to The Ivar Patch
 step
     #label QuinnYorick
-    .goto 1421/0,1207.62,1293.71,8,0
     .goto 1421/0,1220.64,1299.59,8,0
-    .goto 1421/0,1212.66,1298.19,8,0
     .goto 1421/0,1205.94,1314.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Quinn Yorick|r on the second floor of the house
     .turnin 430 >>Turn in Return to Quinn
@@ -3737,8 +3700,6 @@ step << Rogue
     .equip 8,4788
 step
     #completewith Shackles
-    .goto 1421/0,1593.60,597.91,15,0--c:Silverpine Forest,44.20,38.17
-    .goto 1421/0,1582.68,640.47,15,0--c:Silverpine Forest,44.46,36.65
     .goto 1421/0,1563.78,738.75,30 >> Travel down the hill--c:Silverpine Forest,44.91,33.14
 step
     #completewith Yorick3
@@ -3747,23 +3708,9 @@ step
 step
     #label Shackles
     #completewith Yorick3
-    .goto 1421/0,1609.1399,798.6667,50,0,0
     .goto 1421/0,1609.1399,798.6667,50,0
-    .goto 1421/0,1592.7599,783.2667,50,0
-    .goto 1421/0,1622.5799,760.0267,50,0
-    .goto 1421/0,1660.3799,795.3067,50,0
-    .goto 1421/0,1716.2399,819.6667,50,0
-    .goto 1421/0,1782.5999,819.9467,50,0
-    .goto 1421/0,1813.6799,850.4667,50,0
-    .goto 1421/0,1842.2399,907.8667,50,0
-    .goto 1421/0,1870.7999,990.1867,50,0
-    .goto 1421/0,1851.0599,1019.0267,50,0
     .goto 1421/0,1830.4799,1052.6267,50,0
-    .goto 1421/0,1781.3399,1015.3867,50,0
     .goto 1421/0,1707.4199,1008.3867,50,0
-    .goto 1421/0,1722.1199,952.6667,50,0
-    .goto 1421/0,1720.8599,875.3867,50,0
-    .goto 1421/0,1685.5799,847.1067,50,0
     .goto 1421/0,1609.1399,798.6667,50,0
     >>Kill |cRXP_ENEMY_Moonrage Gluttons|r and |cRXP_ENEMY_Moonrage Darksouls|r. Loot them for their |cRXP_LOOT_Shackles|r
     >>|cRXP_WARN_Be careful!|r |cRXP_ENEMY_Moonrage Darksouls|r |cRXP_WARN_enrage when they are below 25% health. Kill them quickly when they are low|r
@@ -3776,7 +3723,6 @@ step
     #label Yorick3
     .goto 1421/0,1207.62,1293.71,8,0
     .goto 1421/0,1220.64,1299.59,8,0
-    .goto 1421/0,1212.66,1298.19,8,0
     .goto 1421/0,1205.94,1314.15
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Quinn Yorick|r on the second floor of the house
     .turnin 91921 >>Turn in Return to Quinn (Again)
@@ -3788,7 +3734,6 @@ step
     .target Rane Yorick
 step
     .goto 1421/0,1265.58,1274.11,6,0
-    .goto 1421/0,1270.62,1279.71,6,0
     .goto 1421/0,1285.32,1277.19
     >>Kill |cRXP_ENEMY_Ivar the Foul|r. Loot him for his |cRXP_LOOT_Head|r
     >>|cRXP_WARN_Ivar is protected by two|r |cRXP_ENEMY_Ravenclaw Slaves|r |cRXP_WARN_inside the barn. You can solopull one of them as he patrols forward|r
@@ -4033,11 +3978,7 @@ step
 step
     #completewith next
     #optional
-    .goto 1458/0,351.46,1410.58,50,0 << !Undead/!Rogue--c:1458,54.383,73.014
-    .goto 1458/0,366.29,1380.42,20,0--c:1458,52.837,77.725
-    .goto 1458/0,371.68,1370.64,15,0--c:1458,52.275,79.254
     .goto 1458/0,381.23,1366.35,15,0--c:1458,51.279,79.923
-    .goto 1458/0,396.45,1372.88,15,0--c:1458,49.693,78.903
     .goto 1458/0,413.16,1390.37,15 >>Travel to the The Apothecarium--c:1458,47.951,76.171
 step
     .goto 1458/0,426.100,1403.600

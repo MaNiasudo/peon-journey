@@ -92,20 +92,22 @@ def parse_steps(b):
             if s.startswith("#"):
                 continue
             if s.startswith(".goto"):
+                if re.match(r"\.goto\s+[^,]+,[\d.]+,[\d.]+,\d+,0\s*$", s):
+                    continue   # a hidden path point (cave entrance, path): the step's place is the last .goto
                 if not d["loc"]:
                     d["loc"] = goto(s[5:].strip().split(">>")[0].replace(" ", "") if not re.match(r"\.goto [A-Za-z]", s)
                                     else s[6:].split(">>")[0].strip())
                 if ">>" in s:
                     d["text"].append(clean(s.split(">>", 1)[1]))
                 continue
-            m = re.match(r"\.(accept|turnin)\s+(\d+)\s*(?:>>\s*(.*))?$", s)
+            m = re.match(r"\.(accept|turnin)\s+-?(\d+)(?:,[\d,]*)?\s*(?:>>\s*(.*))?$", s)
             if m:
                 name = re.sub(r"^\s*(Accept|Turn in)\s+", "", clean((m.group(3) or "").split("<<")[0]))
                 (d["acc"] if m.group(1) == "accept" else d["tin"]).append((int(m.group(2)), name or f"Quest {m.group(2)}"))
                 if tag:
                     d["tags"].append(tag.group(1))
                 continue
-            m = re.match(r"\.complete\s+(\d+),(\d+)[^-]*(?:--\s*(.*))?$", s)
+            m = re.match(r"\.complete\s+-?(\d+),(\d+)[^-]*(?:--\s*(.*))?$", s)
             if m:
                 d["comp"].append((int(m.group(1)), clean(m.group(3) or "")))
                 continue
@@ -125,6 +127,15 @@ def parse_steps(b):
             if m:
                 d["kind"] = "fp"
                 d["text"].append(f"Get the flight path ({clean(m.group(1))})")
+                continue
+            m = re.match(r"\.(fly|hs|home|deathskip)\b\s*(?:(.*?)\s*)?>>\s*(.*)$", s)
+            if m:   # smart travel steps (tools/travel.py)
+                d["kind"] = "travel"
+                d["text"].append(clean(m.group(3)))
+                continue
+            m = re.match(r"\.maxlevel\s+(\d+)", s)
+            if m:
+                d["notes"].append(f"skipped in game above level {m.group(1)}")
                 continue
             if s.startswith(">>"):
                 t = clean(s[2:].split("<<")[0])

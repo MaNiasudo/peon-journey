@@ -10,6 +10,9 @@ import shutil
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import free_chain as FCH  # noqa: E402
+
 ROOT, RXP, OUT = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 G = ROOT / "out_guides"
 R = ROOT / "out_route"
@@ -32,7 +35,7 @@ for f in ("shared.lua", "questDB.lua", "forever.xml"):
     shutil.copy2(RXP / "DB" / f, OUT / "DB" / f)
 shutil.copytree(RXP / "DB" / "forever", OUT / "DB" / "forever")
 
-VERSION = "2.1.1"
+VERSION = "2.2.0"
 G_SD = "Peon Journey - 1-60 Speed (with Dungeons)"
 G_SQ = "Peon Journey - 1-60 Speed (no Dungeons)"
 G_FJ = "Peon Journey - 1-60 Full Journey"
@@ -95,6 +98,73 @@ def group_warning(text):
     return "".join(pieces)
 
 
+GOTO_W = re.compile(r"^\s*\.goto\s+(\d+)/(\d+),(-?\d+(?:\.\d+)?)[\d.]*,(-?\d+(?:\.\d+)?)[\d.]*(?:,(-?\d+(?:\.\d+)?))?(?:,(\d+))?")
+STRAIGHTENED = [0]
+
+
+def _dev(p, a, b):
+    """distance (yards) of p from the segment a-b, None when p does not sit between a and b"""
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    ln = dx * dx + dy * dy
+    if ln == 0:
+        return None
+    t = ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / ln
+    if not 0 <= t <= 1:
+        return None
+    return abs(dx * (a[1] - p[1]) - dy * (a[0] - p[0])) / ln ** 0.5
+
+
+CTXS = [{fac, race, cls} for fac, races in FCH.RACES.items() for race in races for cls in FCH.ALL_CLASSES]
+
+
+def implies(cond, prev_cond):
+    """every player who gets a step with `cond` also got the earlier step with `prev_cond`"""
+    if not prev_cond.strip():
+        return True
+    return all(FCH.cond_ok(prev_cond, c) for c in CTXS if FCH.cond_ok(cond, c))
+
+
+def straighten(text):
+    """RestedXP's arrow walks a step's hidden path points (.goto map/continent,x,y,radius,0) in order and never skips
+    one. A point that lies within its own radius of the straight line from where you stand to the next point adds
+    nothing when you come from where the guide expects, and drags the arrow sideways when you don't (Taha 12-01, 10-12
+    Durotar: the arrow went to a point 8 units south of Margoz, off his line, instead of to Margoz). Drop those points.
+    Where you stand = the last .goto of the latest earlier step every player of this step also did (a Shaman-only step
+    is not where a Priest stands), scanning the file in order across guides. World coordinates are in yards; #loop
+    circuits are left alone."""
+    history = []   # (step condition, (x, y, continent)) in file order
+
+    def block(m):
+        steps = re.split(r"(\nstep[^\n]*)", "\n" + m.group(1))
+        for si in range(2, len(steps), 2):
+            cond = steps[si - 1].partition("<<")[2].split("--")[0].strip()
+            lines = steps[si].split("\n")
+            gs = [(i, GOTO_W.match(ln)) for i, ln in enumerate(lines)]
+            gs = [(i, g) for i, g in gs if g]
+            prev = next((p for c, p in reversed(history) if implies(cond, c)), None)
+            if len(gs) >= 2 and prev and not any(ln.strip().startswith("#loop") for ln in lines) \
+                    and all(g.group(2) == prev[2] for _, g in gs):
+                pts = [(float(g.group(3)), float(g.group(4))) for _, g in gs]
+                kept, drop = prev[:2], set()
+                for k in range(len(gs) - 1):
+                    g = gs[k][1]
+                    if g.group(6) == "0" and g.group(5):
+                        d = _dev(pts[k], kept, pts[k + 1])
+                        if d is not None and d <= min(float(g.group(5)), 100.0):
+                            drop.add(gs[k][0])
+                            continue
+                    kept = pts[k]
+                if drop:
+                    STRAIGHTENED[0] += len(drop)
+                    steps[si] = "\n".join(ln for i, ln in enumerate(lines) if i not in drop)
+            if gs:
+                g = gs[-1][1]
+                history.append((cond, (float(g.group(3)), float(g.group(4)), g.group(2))))
+                del history[:-60]
+        return "RXPGuides.RegisterGuide([[" + "".join(steps)[1:] + "]])"
+    return re.sub(r"RXPGuides\.RegisterGuide\(\[\[(.*?)\]\]\)", block, text, flags=re.S)
+
+
 db_lua = OUT / "DB" / "forever" / "db.lua"
 t = db_lua.read_text()
 for fac in ("H", "A"):
@@ -131,7 +201,7 @@ for f in sorted((RXP / "Guides" / "forever").rglob("*.lua")):
             continue
         dst = GD / "free" / key / rel.name
         dst.parent.mkdir(parents=True, exist_ok=True)
-        t = regroup(text, group)
+        t = straighten(regroup(text, group))
         if kind == "dungeon":
             t = group_warning(t)
         dst.write_text(t)
@@ -416,13 +486,15 @@ def hours(key):
     return f"~{ST['Alliance'][key]['hours']:.0f} h Alliance, ~{ST['Horde'][key]['hours']:.0f} h Horde"
 
 
+SMART = (" Quests that would be gray, or are not worth it at your level, and quests whose earlier part you never did skip "
+         "themselves; travel uses your flight paths, zeppelins, boats and hearthstone.")
 data["blurbs"] = {
     "speed": f"1-60 Speed (with Dungeons): the fastest way to 60 in our model. Best-XP quests, one visit per zone, and only "
-             f"the dungeons worth the trip (Forever dungeon quests pay well). Ends at 60. 21-60 estimate: {hours('speed')}.",
+             f"the dungeons worth the trip (Forever dungeon quests pay well). Ends at 60. 21-60 estimate: {hours('speed')}." + SMART,
     "speedq": f"1-60 Speed (no Dungeons): fastest solo questing to 60. Weak quests and zones are skipped; a short grind "
-              f"fills a gap when no quests are worth it. 21-60 estimate: {hours('speedq')}.",
+              f"fills a gap when no quests are worth it. 21-60 estimate: {hours('speedq')}." + SMART,
     "full": f"1-60 Full Journey: everything. Every zone, every dungeon and wing with its pre-quests, in level order and "
-            f"continent blocks; Mount Hyjal last. 21-60 estimate: {hours('full')}.",
+            f"continent blocks; Mount Hyjal last. 21-60 estimate: {hours('full')}." + SMART,
     "dungeons": "Dungeon Quests Only: pick any dungeon or wing, at any level. Pre-quests are their own solo guide; the run "
                 "guide picks up the quests, asks for a group at the entrance, then hand-ins.",
     "class": "Class quests worth doing: ITEM = a reward worth getting, MUST DO = an ability you need, LEVEL 60 = big class chains. Only your class and race are listed. Hover a row for the reward stats.",
@@ -491,5 +563,6 @@ Core.lua
 notice = ROOT / "PeonJourney" / "NOTICE.txt"
 if notice.exists() and notice.resolve() != (OUT / "NOTICE.txt").resolve():
     shutil.copy2(notice, OUT / "NOTICE.txt")
-print("dangling/next fixes:", fixed, "| free guide files:", len(free_files), "| our guide files:", len(mine),
+print("dangling/next fixes:", fixed, "| path points dropped:", STRAIGHTENED[0], "| free guide files:", len(free_files),
+      "| our guide files:", len(mine),
       "| attunement guides:", len(att_names), "+", len(att_list) - 1, "files")

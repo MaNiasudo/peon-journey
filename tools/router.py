@@ -92,6 +92,7 @@ class Router:
         db = self.db
         info = {q: self.quest_info(q, prefer_ui) for q in qids}
         info = {q: i for q, i in info.items() if i["start"] is not None}
+        requested = set(qids)   # a prerequisite we were asked to route but can't (no giver spot) blocks its follow-ups
         pending = set(info)
         accepted, objdone, done = [], set(), set(external_done)
         steps = []
@@ -100,8 +101,8 @@ class Router:
 
         def prereq_ok(q):
             group, single = db.prereqs(q)
-            group = [p for p in group if p in info or p in done]
-            single = [p for p in single if p in info or p in done]
+            group = [p for p in group if p in requested or p in done]
+            single = [p for p in single if p in requested or p in done]
             if any(p not in done for p in group):
                 return False
             if single and not any(p in done for p in single):

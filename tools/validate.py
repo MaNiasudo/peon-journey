@@ -41,9 +41,15 @@ for f in sys.argv[2:]:
             if tag == "goto":
                 if len(args) < 3 or not all(NUM.match(a) for a in args[:3]):
                     print(f, ln, "bad goto", line); errors += 1
-            if tag in ("accept", "turnin", "isOnQuest", "isQuestTurnedIn", "isQuestComplete", "use") and (not args or not args[0].isdigit()):
+            # -id on .turnin / .complete: RestedXP skips the element when the quest is not in the log
+            if tag in ("accept", "turnin", "isOnQuest", "isQuestTurnedIn", "isQuestComplete", "use") and (
+                    not args or not re.match(r"^-?\d+$" if tag == "turnin" else r"^\d+$", args[0])):
                 print(f, ln, "bad id", line); errors += 1
-            if tag == "complete" and (len(args) < 2 or not args[0].isdigit() or not args[1].isdigit()):
+            if tag == "accept" and len(args) >= 2 and (not args[1].isdigit() or (int(args[1]) & 2 and (len(args) < 3 or not args[2].isdigit()))):
+                print(f, ln, "bad accept flags", line); errors += 1
+            if tag == "maxlevel" and (not args or not args[0].isdigit()):
+                print(f, ln, "bad maxlevel", line); errors += 1
+            if tag == "complete" and (len(args) < 2 or not re.match(r"^-?\d+$", args[0]) or not args[1].isdigit()):
                 print(f, ln, "bad complete", line); errors += 1
             if tag == "skill" and (len(args) < 2 or not re.match(r"<?\d+", args[1])):
                 print(f, ln, "bad skill", line); errors += 1

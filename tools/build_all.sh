@@ -10,6 +10,7 @@ python3 -I tools/gen_class.py data_forever.json data/class_plan.json data/dungeo
 python3 -I tools/gen_attune.py data_forever.json data/dungeons_config.json data/research/attunements.json out_guides/attune
 python3 -I tools/build_standalone.py . rxp_free/RXPGuides PeonJourney
 # checks
-find PeonJourney/Guides -name "*.lua" ! -name Import.lua | sort > /tmp/pj_guides.txt
-python3 -I tools/check_chain.py $(cat /tmp/pj_guides.txt)
-python3 -I tools/audit_chains.py PeonJourney/Guides
+find PeonJourney/Guides -name "*.lua" ! -name Import.lua | sort > out_route/pj_guides.txt
+python3 -I tools/check_chain.py $(cat out_route/pj_guides.txt)
+# with the QuestieDB export and the free-start state: also "accepted before its prerequisites" (must be 0)
+python3 -I tools/audit_chains.py PeonJourney/Guides data_forever.json out_route/free_state.json

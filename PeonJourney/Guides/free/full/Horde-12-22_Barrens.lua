@@ -61,7 +61,6 @@ step << Tauren Warrior
 step << Tauren Warrior
     #completewith next
     .goto 1413/1,-2902.79,-276.55,30,0
-    .goto 1413/1,-3004.12,-298.17,30,0
     .goto 1413/1,-3110.52,-320.46,30 >>Travel to the top of the mountain
 step << Tauren Warrior
     .goto 1413/1,-3176.39,-437.35
@@ -225,8 +224,6 @@ step << !Tauren !Undead !Skyborne
     #completewith DemonSeed
     #label DemonMountain
     .goto 1413/1,-2554.2,80.18,40,0
-    .goto 1413/1,-2477.19,136.26,40,0
-    .goto 1413/1,-2363.7,232.87,40,0
     .goto 1413/1,-2205.62,314.62,100 >> Travel to the top of the mountain
     .isOnQuest 924
 step << !Tauren !Undead !Skyborne
@@ -504,12 +501,8 @@ step << Orc Shaman/Troll Shaman/Tauren Shaman
 step << Orc Shaman/Troll Shaman/Tauren Shaman
     #requires ShamanDurotar
     #completewith next
-    .goto 1411/1,-3905.13,-228.41,10,0
-    .goto 1411/1,-3899.31,-241.45,8,0
-    .goto 1411/1,-3899.31,-241.45,8,0
     .goto 1411/1,-3906.71,-270.71,8,0
     .goto 1411/1,-3910.94,-247.45,8,0
-    .goto 1411/1,-3931.56,-240.75,8,0
     .goto 1411/1,-3964.35,-242.51,8,0
     .goto 1411/1,-3974.39,-228.76,8,0
     .goto 1411/1,-4020.92,-219.95,8,0
@@ -1371,8 +1364,6 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     #completewith next
     .goto 1413/1,-1778.100,684.200,25,0
-    .goto 1413/1,-1741.700,721.400,25,0
-    .goto 1413/1,-1643.900,786.000,25,0
     .goto 1413/1,-1605.300,818.300,20 >>Travel up the mountain
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-1635.400,838.900
@@ -1392,7 +1383,6 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     #completewith next
     .goto 1413/1,-1736.900,650.300,25,0
     .goto 1413/1,-1741.700,721.400,25,0
-    .goto 1413/1,-1643.900,786.000,25,0
     .goto 1413/1,-1605.300,818.300,20 >>Travel up the mountain
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-1635.500,838.900
@@ -1574,10 +1564,7 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .unitscan Sludge Beast
 step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3104.44,1040.25,20,0
-    .goto 1413/1,-3086.20,1055.78,12,0
-    .goto 1413/1,-3063.91,1049.70,12,0
     .goto 1413/1,-3056.82,1038.89,12,0
-    .goto 1413/1,-3064.92,1034.16,12,0
     .goto 1413/1,-3086.20,1055.78
     >>Kill |cRXP_ENEMY_Supervisor Lugwizzle|r. Loot him for his |cRXP_LOOT_Key|r
     >>|cRXP_WARN_He patrols up and down the platform|r
@@ -1644,12 +1631,8 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3610.1,1313.2,0
     .goto 1413/1,-3605.03,1308.47,40,0
     .goto 1413/1,-3564.5,1367.25,40,0
-    .goto 1413/1,-3622.26,1384.81,40,0
     .goto 1413/1,-3673.94,1374.68,40,0
-    .goto 1413/1,-3653.67,1306.44,40,0
-    .goto 1413/1,-3644.55,1249.69,40,0
     .goto 1413/1,-3603.0,1236.85,40,0
-    .goto 1413/1,-3575.64,1271.31,40,0
     .goto 1413/1,-3610.1,1313.2,40,0
     >>Kill |cRXP_ENEMY_Venture Co. Overseers|r. Loot them for their |T132794:0|t[|cRXP_LOOT_Flask of Oil|r]
     .collect 814,5,103,1 --Flask of Oil (5)
@@ -1659,12 +1642,8 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1413/1,-3610.1,1313.2,0
     .goto 1413/1,-3605.03,1308.47,40,0
     .goto 1413/1,-3564.5,1367.25,40,0
-    .goto 1413/1,-3622.26,1384.81,40,0
     .goto 1413/1,-3673.94,1374.68,40,0
-    .goto 1413/1,-3653.67,1306.44,40,0
-    .goto 1413/1,-3644.55,1249.69,40,0
     .goto 1413/1,-3603.0,1236.85,40,0
-    .goto 1413/1,-3575.64,1271.31,40,0
     .goto 1413/1,-3610.1,1313.2,40,0
     >>Kill |cRXP_ENEMY_Venture Co. Overseers|r. Loot them for their |T132794:0|t[|cRXP_LOOT_Flask of Oil|r]
     >>|cRXP_WARN_You could also buy them from the auction house instead|r
@@ -2276,9 +2255,6 @@ step
     .zone Undercity >>Travel to Undercity
 step
     #completewith UCPickups
-    .goto 1458/0,239.14,1749.54,35,0
-    .goto 1458/0,255.64,1724.70,35,0
-    .goto 1458/0,240.68,1706.97,10,0
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15,0
@@ -2312,12 +2288,8 @@ step
     .target Theodore Griffs::11835
     .isQuestTurnedIn 451
 step
-    .goto 1458/0,415.400,1389.900,50,0
     .goto 1458/0,373.500,1362.200,50,0
-    .goto 1458/0,341.400,1434.800,50,0
     .goto 1458/0,369.400,1467.800,50,0
-    .goto 1458/0,427.900,1413.700,50,0
-    .goto 1458/0,438.100,1352.900,50,0
     .goto 1458/0,396.100,1308.800,50,0
     .goto 1458/0,316.000,1304.800
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Morbin Lightbane::266484|r
@@ -2340,7 +2312,6 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .goto 1458/0,439.17,1626.06,10,0
     .goto 1458/0,476.78,1632.150,10,0
     .goto 1458/0,482.34,1660.63,10,0
-    .goto 1458/0,539.33,1665.49,15,0
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0
@@ -2357,9 +2328,6 @@ step << Tauren/Hunter/Orc Shaman/Troll Shaman
     .isQuestAvailable 92401
     .isNotOnQuest 92401
     .subzoneskip 228
-    .goto 1421/0,1204.68,1290.07,50,0
-    .goto 1421/0,1359.66,864.19,50,0
-    .goto 1421/0,1359.66,741.27,50,0
     .goto 1421/0,1365.12,607.15,100,0
     .goto 1421/0,1538.58,511.39
     .subzone 228 >>Travel to The Sepulcher
@@ -2566,9 +2534,6 @@ step
     .goto 1420/0,240.75,1877.57
     .zone Undercity >>Return to Undercity
 step
-    .goto 1458/0,239.14,1749.54,35,0
-    .goto 1458/0,255.64,1724.70,35,0
-    .goto 1458/0,240.68,1706.97,10,0
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15,0
@@ -2824,10 +2789,7 @@ step << !Tauren !Hunter !Shaman/Skyborne
     .unitscan Sludge Beast
 step << !Tauren !Hunter !Shaman/Skyborne
     .goto 1413/1,-3104.44,1040.25,20,0
-    .goto 1413/1,-3086.20,1055.78,12,0
-    .goto 1413/1,-3063.91,1049.70,12,0
     .goto 1413/1,-3056.82,1038.89,12,0
-    .goto 1413/1,-3064.92,1034.16,12,0
     .goto 1413/1,-3086.20,1055.78
     >>Kill |cRXP_ENEMY_Supervisor Lugwizzle|r. Loot him for his |cRXP_LOOT_Key|r
     >>|cRXP_WARN_He patrols up and down the platform|r
@@ -3815,14 +3777,9 @@ step
     #label EnterDM
     >>|cRXP_WARN_Find a group now (Group Finder or /4 LookingForGroup).|r
     .goto 1415/0,1596.2,-11768.97,8,0
-    .goto 1415/0,1596.2,-11780.71,8,0
     .goto 1415/0,1606.76,-11797.13,8,0
     .goto 1415/0,1582.12,-11799.48,8,0
-    .goto 1415/0,1596.2,-11813.56,15,0
-    .goto 1415/0,1631.4,-11846.41,15,0
-    .goto 1415/0,1649.0,-11898.04,15,0
     .goto 1415/0,1659.56,-11919.16,15,0
-    .goto 1415/0,1698.28,-11891.0,15,0
     .goto 1415/0,1744.04,-11881.61
     .zone 291 >> Enter the Deadmines Instance portal. Zone in
     .dungeon DM
@@ -3979,7 +3936,6 @@ step
     .goto 1413/1,-2400.18,-2398.01,0
     .goto 1413/1,-2363.70,-2537.19,0
     .goto 1413/1,-1899.59,-2624.34,80,0
-    .goto 1413/1,-2016.12,-2650.02,80,0
     .goto 1413/1,-2363.70,-2537.19,80,0
     .goto 1413/1,-2400.18,-2398.01,80,0
     >>Kill |cRXP_ENEMY_Owatanka|r. Loot him for |T133723:0|t[|cRXP_LOOT_Owatanka's Tailspike|r]
@@ -4139,7 +4095,6 @@ step << Warrior
     .target Torm Ragetotem
 step
     #completewith next
-    .goto 1456/1,222.96,-1079.42,40,0
     .goto 1456/1,219.09,-1051.44,10 >> Travel to the Spirit Rise and enter the pools of vision
 step
     #sticky
@@ -4504,8 +4459,6 @@ step << Warlock
     .zoneskip Stonetalon Mountains
 step << Warlock
     #completewith DogranNews
-    .goto 1442/1,-786.33,-294.97,60,0
-    .goto 1442/1,-665.72,-280.97,40,0
     .goto 1442/1,-522.63,-294.32,40 >> Follow the path on the left upward
 step << Warlock
     #label DogranNews
@@ -4584,9 +4537,7 @@ step
 step
     #completewith next
     .goto 1413/1,-2134.68,-764.35,0
-    .goto 1413/1,-2134.68,-764.35,30,0
     .goto 1413/1,-2122.52,-734.62,20,0
-    .goto 1414/1,-2061.94,-781.68,20,0
     .goto 1414/1,-2028.82,-828.29,10,0
     .goto 1414/1,-2021.46,-816.030,10 >>Run up the mountain at the Wailing Caverns meeting stone
     >>|cRXP_WARN_Follow the arrow closely to reach the hidden cave|r
@@ -4813,7 +4764,6 @@ step
     #completewith next
     .goto 1413/1,-3257.300,-113.100,15,0
     .goto 1413/1,-3217.100,-147.700,10,0
-    .goto 1413/1,-3236.000,-178.100,10,0
     .goto 1413/1,-3259.700,-205.400,10,0
     .goto 1413/1,-3226.900,-237.900,10 >>Travel to |cRXP_ENEMY_Chol'aruk the Ravener|r in the back of the cave
 step
@@ -5016,7 +4966,6 @@ step
     #completewith next
     .goto 1413/1,-2493.40,-708.95,20,0
     .goto 1413/1,-2404.23,-721.11,20,0
-    .goto 1413/1,-2356.60,-685.98,20,0
     .goto 1413/1,-2259.32,-602.20,50 >> Travel up the mountain
 step
     .goto 1413/1,-2259.32,-602.20

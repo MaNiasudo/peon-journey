@@ -919,9 +919,6 @@ step << skip
     #label GnollPaws
     .goto 1436/0,1042.67,-9715.0,60,0
     .goto 1436/0,1517.97,-9743.000,60,0
-    .goto 1436/0,1412.62,-9720.83,60,0
-    .goto 1436/0,1184.07,-9745.80,60,0
-    .goto 1436/0,1026.57,-9715.70,60,0
     .goto 1436/0,1026.57,-9715.70,60,0
     .goto 1436/0,1517.97,-9743.000,60,0
     .goto 1436/0,1184.07,-9745.80,60,0
@@ -934,7 +931,6 @@ step << skip
     .mob Riverpaw Gnoll
     .mob Riverpaw Scout
 step
-    .goto 1436/0,1004.87,-9716.87,60,0
     .goto 1436/0,1013.62,-9861.53,60,0
     .goto 1436/0,1192.12,-10175.13,60,0
     .goto 1436/0,1019.57,-10204.30,60,0
@@ -1072,7 +1068,6 @@ step
     .goto 1436/0,1055.27,-10128.70
     .turnin 9 >> Turn in The Killing Fields
 step
-    .goto 1436/0,1179.52,-10382.57,75,0
     .goto 1436/0,1138.22,-10474.97,75,0
     .goto 1436/0,860.67,-10462.83,75,0
     .goto 1436/0,904.07,-10038.87,75,0
@@ -1261,7 +1256,6 @@ step << NightElf Druid
 step << Warlock
     #optional
     #completewith next
-    .goto 1453/0,988.44,-8942.15,20,0
     .goto 1453/0,1015.33,-8978.9,15 >> Travel to The Slaughtered Lamb and go downstairs
 step << Warlock
     .goto 1453/0,1029.89,-8971.06
@@ -2043,7 +2037,6 @@ step
     .goto 1439/1,537.75,6363.01--c:1439,36.701,45.122
     .subzone 442 >> Return to Auberdine
 step
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4722 >> Turn in Beached Sea Turtle
@@ -2187,7 +2180,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1439/1,-656.51,6904.52,20,0--c:1439,54.934,32.721
     .goto 1439/1,-667.91,6866.13,40 >> Travel to the Cliffspring River Cave--c:1439,55.108,33.600
 step << Druid
     .goto 1439/1,-660.18,6874.43
@@ -2279,7 +2271,6 @@ step
     >>Click the |cRXP_PICK_Wanted Poster|r
     .accept 4740 >> Accept WANTED: Murkdeep!
 step
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4725 >> Turn in Beached Sea Turtle
@@ -2432,7 +2423,6 @@ step << Rogue
     .zoneskip Ironforge
 step << Warrior
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Wu|r or |cRXP_FRIENDLY_Ilsa|r
-    .goto 1453/0,358.25,-8728.28,15,0
     .goto 1453/0,302.6,-8685.53,15,0
 	.goto 1453/0,323.3,-8689.29
     .trainer >> Train your class spells
@@ -2464,7 +2454,6 @@ step
     .zoneskip Ironforge
 step
     #completewith TramIF
-    .goto 1453/0,562.300,-8385.300,20,0
     .goto 1453/0,522.000,-8352.101
     .subzone 2257 >>Enter the Deeprun Tram
     .zoneskip Ironforge
@@ -2683,7 +2672,6 @@ step
     .target Afadra Dunwall
 step
     #completewith next
-    .goto 1455/0,-1030.200,-4831.000,10,0
     .goto 1455/0,-1090.900,-4830.400,10,0
     .goto 1455/0,-1079.600,-4884.100,10,0
     .goto 1455/0,-1058.000,-4842.500,10 >> Travel up to ramp to toward |cRXP_FRIENDLY_King Magni Bronzebeard|r
@@ -2713,14 +2701,12 @@ step << Priest/Paladin/Mage
 step << Warlock/Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Briarthorn|r << Warlock
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Fenthwick|r << Rogue
-    .goto 1455/0,-1117.60,-4615.14,15,0 << Warlock
     .goto 1455/0,-1111.62,-4599.09 << Warlock
     .goto 1455/0,-1120.72,-4650.120 << Rogue
     .trainer >> Train your class spells
     .target Briarthorn << Warlock
     .target Fenthwick << Rogue
 step << Warlock
-    .goto 1455/0,-1134.20,-4610.39,15,0
     .goto 1455/0,-1130.26,-4601.270
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Jubahl Corpseseeker|r
     .vendor >> |cRXP_BUY_Buy|r |T133738:0|t[Grimoire of Sacrifice (Rank 1)]
@@ -2766,10 +2752,7 @@ step
     .zoneskip Ironforge,1
 
 step
-    .goto 1426/0,-826.400,-5027.100,30,0
     .goto 1426/0,-721.900,-5078.900,30,0
-    .goto 1426/0,-426.500,-5181.000,70,0
-    .goto 1426/0,-230.400,-5154.600,80,0
     .goto 1426/0,-65.000,-5115.000,100 >> |cRXP_WARN_Exit Ironforge. Travel to the Dun Morogh -> Wetlands deathskip location|r
     .zoneskip Wetlands
     .zoneskip Hillsbrad Foothills
@@ -2777,12 +2760,6 @@ step
     .subzoneskip 16611 -- ruins of lordaeron
 step
     .goto 1426/0,288.09,-5002.25,15,0--c:1426,30.741,34.269
-    .goto 1426/0,284.59,-4978.58,15,0--c:1426,30.812,33.548
-    .goto 1426/0,272.38,-4945.58,15,0--c:1426,31.060,32.543
-    .goto 1426/0,253.71,-4939.44,15,0--c:1426,31.439,32.356
-    .goto 1426/0,242.09,-4850.13,15,0--c:1426,31.675,29.636
-    .goto 1426/0,215.79,-4821.93,15,0--c:1426,32.209,28.777
-    .goto 1426/0,194.32,-4787.88,15,0--c:1426,32.645,27.740
     .goto 1415/0,191.72,-4741.19,15,0--c:1415,44.910,52.022
     .goto 1415/0,191.72,-4743.07--c:1415,44.910,52.030
     .subzone 207 >>|cRXP_WARN_Climb the mountain, then walk down past the jagged pattern until your zone changes to the Wetlands|r
@@ -2829,11 +2806,7 @@ step
 step
     #label EnterRoL
     .enabledungeon ROL
-    .goto 1424/0,-47.400,-249.400,100,0
-    .goto 1416/0,68.400,-46.200,130,0
     .goto 1416/0,45.300,257.100,150,0
-    .goto 1416/0,-54.700,812.600,100,0
-    .goto 1420/0,7.600,1530.500,70,0
     .goto 1420/0,-21.800,1668.600,20,0
     .goto 1420/0,-56.600,1692.000,10,0
     .goto 1420/0,-55.200,1779.600,15,0
@@ -2966,8 +2939,6 @@ step << NightElf Rogue
     .xp <20,1
 step << NightElf Rogue
     #completewith next
-    .goto 1453/0,374.11,-8762.88,20,0
-    .goto 1453/0,326.66,-8818.01,20,0
     .goto 1453/0,323.43,-8817.83,5 >> Enter the SI:7 Headquarters. Travel up stairs toward |cRXP_FRIENDLY_Renzik "The Shiv"|r
 step << NightElf Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
@@ -3052,8 +3023,6 @@ step << !NightElf Rogue
     .xp <20,1
 step << !NightElf Rogue
     #completewith next
-    .goto 1453/0,374.11,-8762.88,20,0
-    .goto 1453/0,326.66,-8818.01,20,0
     .goto 1453/0,323.43,-8817.83,5 >> Enter the SI:7 Headquarters. Travel up stairs toward |cRXP_FRIENDLY_Renzik "The Shiv"|r
 step << !NightElf Rogue
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
@@ -3084,7 +3053,6 @@ step << Druid
 step << Warlock
     #optional
     #completewith next
-    .goto 1453/0,988.44,-8942.15,20,0
     .goto 1453/0,1015.33,-8978.9,15 >> Travel to The Slaughtered Lamb and go downstairs
 step << Warlock
     .goto 1453/0,1029.89,-8971.06
@@ -3276,7 +3244,6 @@ step
     #optional
     #completewith next
     .goto 1453/0,374.11,-8762.88,20,0
-    .goto 1453/0,326.66,-8818.01,20,0
     .goto 1453/0,323.43,-8817.83,10 >> Enter the SI:7 Headquarters. Travel up stairs toward |cRXP_FRIENDLY_Master Mathias Shaw|r
 step
     #label SWDB
@@ -3388,7 +3355,6 @@ step
     .mob Undead Excavator
 step
     .goto 1415/0,1504.68,-11259.75,25,0--c:1415,41.18,79.80
-    .goto 1415/0,1557.48,-11297.29,25,0--c:1415,41.03,79.96
     .goto 1415/0,1596.20,-11318.41,25,0--c:1415,40.92,80.05
     .goto 1415/0,1539.88,-11332.49--c:1415,41.08,80.11
     >>Kill |cRXP_ENEMY_Foreman Thistlenettle|r. Loot him for his |cRXP_LOOT_Badge|r
@@ -3397,7 +3363,6 @@ step
     .unitscan Foreman Thistlenettle
 step
     .goto 1415/0,1504.68,-11259.75,25,0--c:1415,41.18,79.80
-    .goto 1415/0,1557.48,-11297.29,25,0--c:1415,41.03,79.96
     .goto 1415/0,1596.20,-11318.41,25,0--c:1415,40.92,80.05
     .goto 1415/0,1539.88,-11332.49--c:1415,41.08,80.11
     >>Kill |cRXP_ENEMY_Skeletal Miners|r, |cRXP_ENEMY_Undead Dynamiters|r and |cRXP_ENEMY_Undead Excavators|r. Loot them for their |cRXP_LOOT_Cards|r
@@ -3410,7 +3375,6 @@ step
 step
     #label EnterDM
     .enabledungeon DM
-    .goto 1415/0,1589.16,-11250.36,25,0--c:1415,40.94,79.76
     .goto 1415/0,1617.32,-11217.51,20,0--c:1415,40.86,79.62
     .goto 1415/0,1681.38,-11207.65--c:1415,40.678,79.578
     .subzone 1581,2 >> Enter The Deadmines Dungeon
@@ -3657,7 +3621,6 @@ step << Rogue
     .target Dungar Longdrink
 step << !Dwarf Rogue
     .goto 1431/0,404.03,-11014.47,60,0
-    .goto 1431/0,432.11,-10878.75,50,0
     .goto 1431/0,551.72,-10688.13
     >>Kill |cRXP_ENEMY_Pygmy Venom Web Spiders|r and |cRXP_ENEMY_Venom Web Spiders|r. Loot them for a |cRXP_LOOT_Small Venom Sac|r and their |cRXP_LOOT_Gooey Spider Legs|r
     >>|cRXP_WARN_You need a |cRXP_LOOT_Small Venom Sac|r to make an|r |T134437:0|t[Anti-Venom] |cRXP_WARN_later to remove the|r |T136230:0|t[Touch of Zanzil] |cRXP_WARN_debuff later|r
@@ -3757,8 +3720,6 @@ step << !Dwarf Rogue
     #requires AntiVenomEnd
     #completewith FirstAidEnd
     .goto 1453/0,803.77,-8582.52,20,0--c:1453,42.938,33.878
-    .goto 1453/0,822.51,-8559.68,20,0--c:1453,41.544,31.330
-    .goto 1453/0,820.57,-8530.27,20,0--c:1453,41.688,28.049
     .goto 1453/0,801.99,-8513.29,15 >> Travel toward |cRXP_FRIENDLY_Shaina Fuller|r--c:1453,43.070,26.155
     .aura -9991
 step << !Dwarf Rogue
@@ -3812,8 +3773,6 @@ step << Rogue
     #optional
     #requires AntiVenomEnd2 << Rogue
     #completewith next
-    .goto 1453/0,374.11,-8762.88,20,0
-    .goto 1453/0,326.66,-8818.01,20,0
     .goto 1453/0,323.43,-8817.83,10 >> Enter the SI:7 Headquarters. Travel up stairs toward |cRXP_FRIENDLY_Master Mathias Shaw|r
 step << Rogue
     #label KlavenEnd
@@ -3861,7 +3820,6 @@ step
     .target Shoni the Shilent
 step << Shaman
     #completewith ShamTrain
-    .goto 1453/0,558.96,-8382.54,25,0
     .goto 1453/0,520.64,-8351.460
     .zone Ironforge >> Enter the Deeprun Tram. Take the Tram to Ironforge
 step << Shaman
@@ -3893,7 +3851,6 @@ step
 step << Warlock
     #optional
     #completewith next
-    .goto 1453/0,988.44,-8942.15,20,0
     .goto 1453/0,1015.33,-8978.9,15 >> Travel to The Slaughtered Lamb and go downstairs
 step << Warlock
     .goto 1453/0,1029.89,-8971.06
@@ -4217,7 +4174,6 @@ step
     .complete 4763,1 -- Talisman of Corruption (1)
     .mob Xabraxxis
 step
-    .goto 1439/1,-690.31,6751.29,12,0
     .goto 1439/1,-706.68,6748.23,12,0
     .goto 1439/1,-719.13,6787.530,12,0
     >>Loot the |cRXP_LOOT_Scaber Stalks|r and a |cRXP_LOOT_Death Cap|r on the ground
@@ -4291,7 +4247,6 @@ step
     .mob Greymist Oracle
 step
     .goto 1439/1,-699.48,7591.87,45,0
-    .goto 1439/1,-579.61,7505.41,45,0
     .goto 1439/1,-421.10,7372.67,45,0
     .goto 1439/1,-767.60,7805.84
     >>Kill |cRXP_ENEMY_Raging Reef Crawlers|r and |cRXP_ENEMY_Encrusted Tide Crawlers|r. Loot them for the |cRXP_LOOT_Bottom of Gelkak's Key|r
@@ -4304,7 +4259,6 @@ step
     #label foreststriders
     .goto 1439/1,-941.83,7756.06,55,0
     .goto 1439/1,-1080.03,7922.87,50,0
-    .goto 1439/1,-1087.24,7780.51,50,0
     .goto 1439/1,-1069.55,7661.74,50,0
     .goto 1439/1,-1080.03,7922.870
     >>Kill |cRXP_ENEMY_Giant Foreststriders|r. Loot them for the |cRXP_LOOT_Top of Gelkak's Key|r
@@ -4430,7 +4384,6 @@ step
 step
     #label ReturnAuberdine
     .isOnQuest 4727
-    .goto 1439/1,537.75,6363.01,8,0--c:1439,36.701,45.122
     .goto 1439/1,542.99,6342.31--c:1439,36.621,45.596
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4727 >> Turn in Beached Sea Turtle
@@ -4442,7 +4395,6 @@ step
     .isQuestTurnedIn 4681
 step
     .goto 1439/1,621.07,4989.95,0--c:1439,35.429,76.566
-    .goto 1439/1,621.07,4989.95,60,0--c:1439,35.429,76.566
     .goto 1439/1,541.75,4991.52
     >>|cRXP_WARN_Make sure you check if |cRXP_ENEMY_Murkdeep|r is already up in the water (if someone has previously failed the encounter or left the |cRXP_ENEMY_Greymist Hunter|r in the wave that he spawns with alive)|r
     >>Kill the |cRXP_ENEMY_Greymist Warriors|r and |cRXP_ENEMY_Greymist Hunters|r in the camp

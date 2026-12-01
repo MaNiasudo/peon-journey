@@ -17,37 +17,12 @@ step
     .goto 1453,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
     .accept 1793 >>Accept The Tome of Valor << Human/Dwarf
-    .accept 1650 >>Accept The Tome of Valor << Human/Dwarf
     .target Duthorian Rall
 step
     .goto 1453,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
     .turnin 1793 >>Turn in The Tome of Valor << Human/Dwarf
     .target Duthorian Rall
-step
-    .goto 1436,41.69,89.24
-    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1650 >>Turn in The Tome of Valor << Human/Dwarf
-    .accept 1651 >>Accept The Tome of Valor << Human/Dwarf
-    .target Daphne Stilwell
-step
-    .goto 1436,41.69,89.24
-    >>Talk to |cRXP_FRIENDLY_Daphne Stilwell|r
-    .turnin 1651 >>Turn in The Tome of Valor << Human/Dwarf
-    .accept 1652 >>Accept The Tome of Valor << Human/Dwarf
-    .target Daphne Stilwell
-step
-    .goto 1453,50.48,47.49
-    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1652 >>Turn in The Tome of Valor << Human/Dwarf
-    .accept 1653 >>Accept The Test of Righteousness << Human/Dwarf
-    .target Duthorian Rall
-step
-    .goto 1426,52.49,36.92
-    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1653 >>Turn in The Test of Righteousness << Human/Dwarf
-    .accept 1654 >>Accept The Test of Righteousness << Human/Dwarf
-    .target Jordan Stilwell
 step
     .goto 1455,23.13,6.14
     >>Talk to |cRXP_FRIENDLY_Brandur Ironhammer|r
@@ -59,34 +34,14 @@ step
     .turnin 1794 >>Turn in The Tome of Valor << Human/Dwarf
     .target Brandur Ironhammer
 step
-    .goto 1436,42.5,71.7
-    *|cRXP_WARN_Inside The Deadmines: bring a group.|r
-    >>Collect |cRXP_LOOT_[Whitestone Oak Lumber]|r from |cRXP_ENEMY_Goblin Woodcarver|r
-    *Using Jordan's Weapon Notes, find some Whitestone Oak Lumber, Bailor's Refined Ore Shipment, Jordan's Smithing Hammer, and a Kor Gem, and return them to Jordan Stilwell in Ironforge.
-    .complete 1654,1 << Human/Dwarf --The Test of Righteousness
-    .mob Goblin Woodcarver
-step
-    >>Collect |cRXP_LOOT_[Jordan's Refined Ore Shipment]|r. Collect |cRXP_LOOT_[Purified Kor Gem]|r
-    *Using Jordan's Weapon Notes, find some Whitestone Oak Lumber, Bailor's Refined Ore Shipment, Jordan's Smithing Hammer, and a Kor Gem, and return them to Jordan Stilwell in Ironforge.
-    .complete 1654,2 << Human/Dwarf --The Test of Righteousness
-    .complete 1654,4 << Human/Dwarf --The Test of Righteousness
-step
-    .goto 1421,44.8,67.8
-    *|cRXP_WARN_Inside Shadowfang Keep: bring a group.|r
-    >>Collect |cRXP_LOOT_[Jordan's Smithing Hammer]|r from |cRXP_PICK_Jordan's Hammer|r
-    *Using Jordan's Weapon Notes, find some Whitestone Oak Lumber, Bailor's Refined Ore Shipment, Jordan's Smithing Hammer, and a Kor Gem, and return them to Jordan Stilwell in Ironforge.
-    .complete 1654,3 << Human/Dwarf --The Test of Righteousness
-step
-    .goto 1426,52.49,36.92
-    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1654 >>Turn in The Test of Righteousness << Human/Dwarf
-    .accept 1806 >>Accept The Test of Righteousness << Human/Dwarf
-    .target Jordan Stilwell
-step
-    .goto 1426,52.49,36.92
-    >>Talk to |cRXP_FRIENDLY_Jordan Stilwell|r
-    .turnin 1806 >>Turn in The Test of Righteousness << Human/Dwarf
-    .target Jordan Stilwell
+    >>|cRXP_WARN_Also part of this chain (no known pick-up spot yet), do them if offered:|r
+    *The Tome of Valor
+    *The Tome of Valor
+    *The Tome of Valor
+    *The Test of Righteousness
+    *The Test of Righteousness
+    *The Test of Righteousness
+    +Done
 step
     +|cRXP_WARN_Done:|r Bastion of Stormwind. Enjoy the loot. Click to finish.
 ]])
@@ -177,7 +132,6 @@ step
     .goto 1453,50.48,47.49
     >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
     .accept 1641 >>Accept The Tome of Divinity << Human
-    .accept 1643 >>Accept The Tome of Divinity << Human
     .target Duthorian Rall
 step
     .goto 1453,50.48,47.49
@@ -185,64 +139,15 @@ step
     .turnin 1641 >>Turn in The Tome of Divinity << Human
     .target Duthorian Rall
 step
-    .goto 1453,63.84,72.21
-    >>Talk to |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1643 >>Turn in The Tome of Divinity << Human
-    .accept 1644 >>Accept The Tome of Divinity << Human
-    .target Stephanie Turner
-step
-    .goto 1429,60.71,52.8
-    >>Collect |cRXP_LOOT_[Linen Cloth]|r from |cRXP_ENEMY_Flesh Eater|r, |cRXP_ENEMY_Kobold Miner|r, |cRXP_ENEMY_Mine Spider|r
-    *Bring 10 Linen Cloth to Stephanie Turner in Stormwind.
-    .complete 1644,1 << Human --The Tome of Divinity
-    .mob Flesh Eater
-    .mob Kobold Miner
-step
-    .goto 1453,63.84,72.21
-    >>Talk to |cRXP_FRIENDLY_Stephanie Turner|r
-    .turnin 1644 >>Turn in The Tome of Divinity << Human
-    .accept 1780 >>Accept The Tome of Divinity << Human
-    .target Stephanie Turner
-step
-    .goto 1453,50.48,47.49
-    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1780 >>Turn in The Tome of Divinity << Human
-    .accept 1781 >>Accept The Tome of Divinity << Human
-    .target Duthorian Rall
-step
-    .goto 1453,49.53,44.99
-    >>Talk to |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1781 >>Turn in The Tome of Divinity << Human
-    .accept 1786 >>Accept The Tome of Divinity << Human
-    .target Gazin Tenorm
-step
-    .goto 1429,72.6,51.41
-    >>Kill |cRXP_ENEMY_Henze Faulk|r
-    *Take the Symbol of Life and resurrect Henze Faulk in Elwynn.
-    .complete 1786,1 << Human --The Tome of Divinity
-    .mob Henze Faulk
-step
-    .goto 1429,72.6,51.41
-    >>Talk to |cRXP_FRIENDLY_Henze Faulk|r
-    .turnin 1786 >>Turn in The Tome of Divinity << Human
-    .accept 1787 >>Accept The Tome of Divinity << Human
-    .target Henze Faulk
-step
-    >>Collect |cRXP_LOOT_[Defias Script]|r from |cRXP_ENEMY_Defias Bodyguard|r
-    *Retrieve a Defias Script from the Defias Rogue Wizards in Elwynn, and return to Gazin Tenorm in Stormwind.
-    .complete 1787,1 << Human --The Tome of Divinity
-    .mob Defias Bodyguard
-step
-    .goto 1453,49.53,44.99
-    >>Talk to |cRXP_FRIENDLY_Gazin Tenorm|r
-    .turnin 1787 >>Turn in The Tome of Divinity << Human
-    .accept 1788 >>Accept The Tome of Divinity << Human
-    .target Gazin Tenorm
-step
-    .goto 1453,50.48,47.49
-    >>Talk to |cRXP_FRIENDLY_Duthorian Rall|r
-    .turnin 1788 >>Turn in The Tome of Divinity << Human
-    .target Duthorian Rall
+    >>|cRXP_WARN_Also part of this chain (no known pick-up spot yet), do them if offered:|r
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    +Done
 step
     +|cRXP_WARN_Done:|r Redemption. Enjoy the loot. Click to finish.
 ]])
@@ -263,7 +168,6 @@ step
     .goto 1455,27.63,12.18
     >>Talk to |cRXP_FRIENDLY_Tiza Battleforge|r
     .accept 1645 >>Accept The Tome of Divinity << Dwarf
-    .accept 1647 >>Accept The Tome of Divinity << Dwarf
     .target Tiza Battleforge
 step
     .goto 1455,27.63,12.18
@@ -271,65 +175,15 @@ step
     .turnin 1645 >>Turn in The Tome of Divinity << Dwarf
     .target Tiza Battleforge
 step
-    .goto 1455,23.34,61.86
-    >>Talk to |cRXP_FRIENDLY_John Turner|r
-    .turnin 1647 >>Turn in The Tome of Divinity << Dwarf
-    .accept 1648 >>Accept The Tome of Divinity << Dwarf
-    .target John Turner
-step
-    .goto 1429,60.71,52.8
-    >>Collect |cRXP_LOOT_[Linen Cloth]|r from |cRXP_ENEMY_Flesh Eater|r, |cRXP_ENEMY_Kobold Miner|r, |cRXP_ENEMY_Mine Spider|r
-    *Bring 10 Linen Cloth to John Turner in Ironforge.
-    .complete 1648,1 << Dwarf --The Tome of Divinity
-    .mob Flesh Eater
-    .mob Kobold Miner
-step
-    .goto 1455,23.34,61.86
-    >>Talk to |cRXP_FRIENDLY_John Turner|r
-    .turnin 1648 >>Turn in The Tome of Divinity << Dwarf
-    .accept 1778 >>Accept The Tome of Divinity << Dwarf
-    .target John Turner
-step
-    .goto 1455,27.63,12.18
-    >>Talk to |cRXP_FRIENDLY_Tiza Battleforge|r
-    .turnin 1778 >>Turn in The Tome of Divinity << Dwarf
-    .accept 1779 >>Accept The Tome of Divinity << Dwarf
-    .target Tiza Battleforge
-step
-    .goto 1455,23.54,8.3
-    >>Talk to |cRXP_FRIENDLY_Muiredon Battleforge|r
-    .turnin 1779 >>Turn in The Tome of Divinity << Dwarf
-    .accept 1783 >>Accept The Tome of Divinity << Dwarf
-    .target Muiredon Battleforge
-step
-    .goto 1426,78.32,58.09
-    >>Kill |cRXP_ENEMY_Narm Faulk|r
-    *Take the Symbol of Life and resurrect Narm Faulk in Dun Morogh.
-    .complete 1783,1 << Dwarf --The Tome of Divinity
-    .mob Narm Faulk
-step
-    .goto 1426,78.32,58.09
-    >>Talk to |cRXP_FRIENDLY_Narm Faulk|r
-    .turnin 1783 >>Turn in The Tome of Divinity << Dwarf
-    .accept 1784 >>Accept The Tome of Divinity << Dwarf
-    .target Narm Faulk
-step
-    .goto 1426,76.96,60.93
-    >>Collect |cRXP_LOOT_[Dark Iron Script]|r from |cRXP_ENEMY_Dark Iron Spy|r
-    *Retrieve a Dark Iron Script from the Dark Iron dwarves near Helm's Bed, and return to Muiredon Battleforge in Ironforge.
-    .complete 1784,1 << Dwarf --The Tome of Divinity
-    .mob Dark Iron Spy
-step
-    .goto 1455,23.54,8.3
-    >>Talk to |cRXP_FRIENDLY_Muiredon Battleforge|r
-    .turnin 1784 >>Turn in The Tome of Divinity << Dwarf
-    .accept 1785 >>Accept The Tome of Divinity << Dwarf
-    .target Muiredon Battleforge
-step
-    .goto 1455,27.63,12.18
-    >>Talk to |cRXP_FRIENDLY_Tiza Battleforge|r
-    .turnin 1785 >>Turn in The Tome of Divinity << Dwarf
-    .target Tiza Battleforge
+    >>|cRXP_WARN_Also part of this chain (no known pick-up spot yet), do them if offered:|r
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    *The Tome of Divinity
+    +Done
 step
     +|cRXP_WARN_Done:|r Redemption. Enjoy the loot. Click to finish.
 ]])
@@ -399,7 +253,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
     .turnin 7638 >>Turn in Lord Grayson Shadowbreaker << Human/Dwarf
     .accept 7637 >>Accept Emphasis on Sacrifice << Human/Dwarf
-    .accept 7646 >>Accept The Divination Scryer << Human/Dwarf
     .target Lord Grayson Shadowbreaker
 step
     .goto 1455,24.73,8.16
@@ -431,33 +284,11 @@ step
     .accept 7642 >>Accept Collection of Goods << Human/Dwarf
     .target Grimand Elmore
 step
-    .goto 1444,59.2,45.1
-    *|cRXP_WARN_Inside Dire Maul: bring a group.|r
-    >>Collect |cRXP_LOOT_[Azerothian Diamond]|r from |cRXP_ENEMY_Cliff Breaker|r, |cRXP_ENEMY_Anubisath Guardian|r
-    *Bring an Azerothian Diamond and a Pristine Black Diamond to Lord Grayson Shadowbreaker in the Cathedral District of Stormwind.
-    .complete 7646,1 << Human/Dwarf --The Divination Scryer
-    .mob Cliff Breaker
-    .mob Anubisath Guardian
-step
     .goto 1423,26.52,10.36
     *|cRXP_WARN_Inside Stratholme: bring a group.|r
-    >>Collect |cRXP_LOOT_[Pristine Black Diamond]|r from |cRXP_ENEMY_Maleki the Pallid|r, |cRXP_ENEMY_Urok Doomhowl|r, |cRXP_ENEMY_Scarlet Magus|r. Collect |cRXP_LOOT_[Stratholme Holy Water]|r from |cRXP_PICK_Supply Crate|r, |cRXP_PICK_Stratholme Supply Crate|r
-    *Bring an Azerothian Diamond and a Pristine Black Diamond to Lord Grayson Shadowbreaker in the Cathedral District of Stormwind.
+    >>Collect |cRXP_LOOT_[Stratholme Holy Water]|r from |cRXP_PICK_Supply Crate|r, |cRXP_PICK_Stratholme Supply Crate|r
     *Bring 40 Runecloth, 6 Arcanite Bars, 10 Arthas' Tears, 5 Stratholme Holy Water vials, and 150 gold to Grimand Elmore in the Dwarven District of Stormwind.
-    .complete 7646,2 << Human/Dwarf --The Divination Scryer
     .complete 7642,1 << Human/Dwarf --Collection of Goods
-    .mob Maleki the Pallid
-    .mob Urok Doomhowl
-step
-    .goto 1453,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
-    .turnin 7646 >>Turn in The Divination Scryer << Human/Dwarf
-    .accept 7647 >>Accept Judgment and Redemption << Human/Dwarf
-    .target Lord Grayson Shadowbreaker
-step
-    >>Collect |cRXP_LOOT_[Charger's Redeemed Soul]|r
-    *Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger.
-    .complete 7647,1 << Human/Dwarf --Judgment and Redemption
 step
     .goto 1413,49,93.9
     *|cRXP_WARN_Inside Razorfen Downs: bring a group.|r
@@ -497,18 +328,10 @@ step
     .turnin 7643 >>Turn in Ancient Equine Spirit << Human/Dwarf
     .target Lord Grayson Shadowbreaker
 step
-    .goto 1422,69.7,73.2
-    *|cRXP_WARN_Inside Scholomance: bring a group.|r
-    >>Collect |cRXP_LOOT_[Blessed Arcanite Barding]|r from |cRXP_ENEMY_Risen Construct|r, |cRXP_ENEMY_Petrified Treant|r
-    *Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger.
-    .complete 7647,2 << Human/Dwarf --Judgment and Redemption
-    .mob Risen Construct
-    .mob Petrified Treant
-step
-    .goto 1453,48.43,50.22
-    >>Talk to |cRXP_FRIENDLY_Lord Grayson Shadowbreaker|r
-    .turnin 7647 >>Turn in Judgment and Redemption << Human/Dwarf
-    .target Lord Grayson Shadowbreaker
+    >>|cRXP_WARN_Also part of this chain (no known pick-up spot yet), do them if offered:|r
+    *The Divination Scryer
+    *Judgment and Redemption
+    +Done
 step
     +|cRXP_WARN_Done:|r Epic mount: Summon Charger. Enjoy the loot. Click to finish.
 ]])
@@ -550,7 +373,7 @@ step
     .accept 91285 >>Accept Murlocs at the Gates << Undead
     .target Breton Samuels
 step
-    .goto 1420,16.73,58.05
+    .goto 1420,15.87,57.51
     >>Kill |cRXP_ENEMY_Vile Fin Attacker|r. Kill |cRXP_ENEMY_Vile Fin Seer|r
     *Slay 8 Vile Fin Attackers and 8 Vile Fin Seers and report back to Breton Samuels when it is done.
     .complete 91285,1 << Undead --Murlocs at the Gates
@@ -608,7 +431,7 @@ step
     .accept 91285 >>Accept Murlocs at the Gates << Undead
     .target Breton Samuels
 step
-    .goto 1420,16.73,58.05
+    .goto 1420,15.87,57.51
     >>Kill |cRXP_ENEMY_Vile Fin Attacker|r. Kill |cRXP_ENEMY_Vile Fin Seer|r
     *Slay 8 Vile Fin Attackers and 8 Vile Fin Seers and report back to Breton Samuels when it is done.
     .complete 91285,1 << Undead --Murlocs at the Gates
@@ -661,51 +484,6 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Horde Paladin Orc/Horde Paladin Tauren/Horde Paladin Troll/Horde Paladin Skyborne
-#group Peon Journey - Class Quests
-#groupweight 75
-#subgroup Levels 01-19
-#name 19-22 Wolfsbane (Orc/Tauren/Troll/Skyborne)
-#displayname 19-22 Wolfsbane (Orc/Tauren/Troll/Skyborne)
-step
-    +|cRXP_WARN_ITEM: Wolfsbane|r. Click to start.
-    *Reward: Moonsilver Blade (ilvl 31 two-hander, intermediate step) then Wolfsbane: two-hand sword, ilvl 31, 25.6 DPS, +9 Sta, +10 Int, Blazewind Blast Holy proc (tripled vs wolves and worgen)
-    *Why: Horde paladin answer to Verigan's Fist; parts from Deadmines (Whitestone Oak Lumber), Shadowfang Keep (Enchanted Silver Ingot) and naga outside BFD; Old Fire-Eye is a level 25 elite (do at 22-24, solo
-    *|cRXP_WARN_Needs a group for part of it.|r
-    *Forever: new in Forever
-step
-    .goto 1420,22.09,44.66
-    >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
-    .accept 91858 >>Accept Diplomatic Incident
-    .target Danitha Morr
-step
-    .goto 1421,43.39,41.1
-    >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
-    .turnin 91858 >>Turn in Diplomatic Incident
-    .accept 91859 >>Accept A Curious Pair
-    .target Trevan Rol
-step
-    .goto 1421,45.81,41.88
-    >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r
-    .turnin 91859 >>Turn in A Curious Pair
-    .accept 91860 >>Accept A Grim Fate
-    .target Deathguard Baldren
-step
-    .goto 1421,65.02,34.1
-    >>Click |cRXP_PICK_Charred Remains|r
-    *Investigate Fenris Isle to the east and learn the fate of the Earthen Ring traveling party.
-    .complete 91860,1 --A Grim Fate
-step
-    .goto 1421,65.02,34.1
-    >>Click the |cRXP_PICK_Charred Remains|r
-    .turnin 91860 >>Turn in A Grim Fate
-step
-    +|cRXP_WARN_Done:|r Wolfsbane. Enjoy the loot. Click to finish.
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-#version 1
 << Horde Paladin Undead
 #group Peon Journey - Class Quests
 #groupweight 75
@@ -723,12 +501,12 @@ step
 step
     .goto 1420,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
-    .accept 91858 >>Accept Diplomatic Incident
+    .accept 91858 >>Accept Diplomatic Incident << Undead
     .target Danitha Morr
 step
-    .goto 1421,43.39,41.1
+    .goto 1421,43.4,41.1
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
-    .turnin 91858 >>Turn in Diplomatic Incident
+    .turnin 91858 >>Turn in Diplomatic Incident << Undead
     .accept 91859 >>Accept A Curious Pair
     .target Trevan Rol
 step
@@ -792,23 +570,20 @@ step
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead
     .target Lumina Windsinger
 step
-    .goto 1421,43.39,41.1
-    >>Kill |cRXP_ENEMY_Trevan Rol|r. Collect |cRXP_LOOT_[Trevan's Weapon Notes]|r. Collect |cRXP_LOOT_[Enchanted Silver Ingot]|r. Collect |cRXP_LOOT_[Purified Kor Gem]|r
+    >>Collect |cRXP_LOOT_[Trevan's Weapon Notes]|r. Collect |cRXP_LOOT_[Enchanted Silver Ingot]|r from |cRXP_PICK_Enchanted Silver Ingot|r. Collect |cRXP_LOOT_[Purified Kor Gem]|r
     *Speak with Trevan Rol in the Sepulcher and bring him the materials he requires.
     .complete 95036,1 << Undead --A Moon-Kissed Blade
-    .complete 95036,2 << Undead --A Moon-Kissed Blade
+    .complete 95036,3 << Undead --A Moon-Kissed Blade
     .complete 95036,4 << Undead --A Moon-Kissed Blade
-    .complete 95036,5 << Undead --A Moon-Kissed Blade
-    .mob Trevan Rol
 step
     .goto 1436,42.5,71.7
     *|cRXP_WARN_Inside The Deadmines: bring a group.|r
     >>Collect |cRXP_LOOT_[Whitestone Oak Lumber]|r from |cRXP_ENEMY_Goblin Woodcarver|r
     *Speak with Trevan Rol in the Sepulcher and bring him the materials he requires.
-    .complete 95036,3 << Undead --A Moon-Kissed Blade
+    .complete 95036,2 << Undead --A Moon-Kissed Blade
     .mob Goblin Woodcarver
 step
-    .goto 1421,43.39,41.1
+    .goto 1421,43.4,41.1
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
     .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead
     .accept 95111 >>Accept An Underrated Talent
@@ -832,7 +607,7 @@ step
     .accept 95126 >>Accept The Moonsilver Blade
     .target Ott
 step
-    .goto 1421,43.39,41.1
+    .goto 1421,43.4,41.1
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
     .turnin 95126 >>Turn in The Moonsilver Blade
     .target Trevan Rol
@@ -842,7 +617,7 @@ step
     .accept 95140 >>Accept Old Fire-Eye << Undead
     .target Lumina Windsinger
 step
-    .goto 1421,47.75,84.96
+    .goto 1421,47.27,84.96
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r
     *Use the Moonsilver Blade to destroy Old Fire-Eye in Silverpine Forest.
     *|cRXP_WARN_Elite targets here. Group up or skip.|r
@@ -899,7 +674,7 @@ step
     .accept 98601 >>Accept A Difficult Path << Undead
     .target Shadow Priest Sarvis
 step
-    .goto 1420,31.01,66.24
+    .goto 1420,31.1,66.41
     >>Talk to |cRXP_FRIENDLY_Aramis Hammerhand|r
     .turnin 98601 >>Turn in A Difficult Path << Undead
     .target Aramis Hammerhand
@@ -910,24 +685,24 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Horde Paladin
+<< Horde Paladin Undead/Horde Paladin Tauren
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 40-49
-#name 40 Level 40 mount
-#displayname 40 Level 40 mount
+#name 40 Level 40 mount (Undead/Tauren)
+#displayname 40 Level 40 mount (Undead/Tauren)
 step
     +|cRXP_WARN_MUST DO: Level 40 mount|r. Click to start.
     *Reward: Summon Warhorse; paladins skip the 100 gold riding cost this way (Icy Veins news)
 step
     .goto 1420,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
-    .accept 94971 >>Accept A Paladin's Steed
+    .accept 94971 >>Accept A Paladin's Steed << Undead/Tauren
     .target Danitha Morr
 step
     .goto 1420,22.09,44.66
     >>Talk to |cRXP_FRIENDLY_Danitha Morr|r
-    .turnin 94971 >>Turn in A Paladin's Steed
+    .turnin 94971 >>Turn in A Paladin's Steed << Undead/Tauren
     .target Danitha Morr
 step
     +|cRXP_WARN_Done:|r Level 40 mount. Enjoy the loot. Click to finish.

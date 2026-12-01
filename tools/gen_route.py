@@ -13,6 +13,7 @@ Usage: python -I gen_route.py <data_forever.json> <dungeons_config.json> <free_g
 PJ_SPEED_DEBUG=<bar>[,d] prints one Speed run per faction for that quest bar (",d" = with dungeons) and writes nothing.
 """
 import json
+import math
 import os
 import re
 import statistics
@@ -27,6 +28,10 @@ from emit import Emitter, guide, lua_safe  # noqa: E402
 from common import leveling_quest, drop_exclusive, objective_order_fixes, ROOT  # noqa: E402
 import gen_dungeons_lib as GD  # noqa: E402
 import timing as T  # noqa: E402
+import free_chain as FCH  # noqa: E402
+import geo as GEOM  # noqa: E402
+import travel as TR  # noqa: E402
+import emit as EMIT  # noqa: E402
 
 DATA, CFG, FREE, OUT, REPORT = sys.argv[1], sys.argv[2], Path(sys.argv[3]), Path(sys.argv[4]), Path(sys.argv[5])
 OUT.mkdir(parents=True, exist_ok=True)
@@ -35,10 +40,17 @@ if not os.environ.get("PJ_SPEED_DEBUG"):
         old.unlink()
 db = DB(DATA)
 FIX = objective_order_fixes()
-EM = Emitter(db)
+EMS = {f: Emitter(db, faction=f, safe=True) for f in ("Alliance", "Horde")}
 DCFG = json.loads(Path(CFG).read_text())["dungeons"]
 GD.init(db, FIX)
 UNITS = GD.units(DCFG)
+GEO = GEOM.Geo(db, FREE.parent.parent)   # zone places in the world, flight network (RestedXP Forever data)
+T.GEO = GEO
+for _e in json.loads((ROOT / "data" / "research" / "entrances.json").read_text())["entries"]:
+    _ui = GEO.zone_ui.get(_e["zone"])
+    if _ui:   # caves and cliff paths: the arrow goes through the entrance (Taha 12-01)
+        EMIT.PATHS.setdefault(_ui, []).append(dict(ui=_ui, entrance=_e["entrance"], inside=_e["inside"],
+                                                   radius=_e["radius"], path=_e.get("path") or [], name=_e["subzone"]))
 
 # ---------------------------------------------------------------- XP
 XP, TRACED = {}, set()
@@ -447,7 +459,13 @@ ZNAME.update({ui: k.replace("_", " ").title().replace(" Of ", " of ").replace("U
               .replace("Shen Dralas", "Shen'dralas") for k, ui in UI.items()})
 
 
-def flight_master(ui, faction):
+def flight_master(ui, faction, near=None):
+    """(npc id, npc name, (ui, x, y), flight point name) of the zone's flight point nearest to `near`"""
+    nodes = [n for n in GEO.nodes[faction].values() if n["pos"][0] == ui]
+    if nodes:
+        n = min(nodes, key=lambda n: math.hypot(n["pos"][1] - near[1], n["pos"][2] - near[2]) if near else 0)
+        npc = n["npc"] or (None, "the flight master")
+        return (npc[0], npc[1], n["pos"], n["short"])
     key = (ui, faction)
     if key in HUBS:
         return HUBS[key]
@@ -462,7 +480,7 @@ def flight_master(ui, faction):
             continue
         for s in db.spawns("npc", nid):
             if s[0] == ui:
-                best = (nid, db.g(n, 1), s)
+                best = (nid, db.g(n, 1), s, None)
                 break
         if best:
             break
@@ -472,43 +490,135 @@ def flight_master(ui, faction):
 
 # ---------------------------------------------------------------- free (RXP) 1-21 coverage
 _FREE = {}
+COPY_OF = {"speed": "dungeon", "speedq": "plain", "full": "dungeon"}   # which free start each route continues
 
 
-def free_done(faction):
-    if faction not in _FREE:
-        done = set()
-        for f in FREE.rglob("*.lua"):
-            for b in re.findall(r"RegisterGuide\(\[\[(.*?)\]\]\)", f.read_text(errors="replace"), re.S):
-                fac = re.search(r"^\s*<<\s*(Alliance|Horde)", b, re.M)
-                if fac and fac.group(1) != faction:
-                    continue
-                done |= {int(x) for x in re.findall(r"\.turnin (\d+)", b)}
-        _FREE[faction] = done
-    return set(_FREE[faction])
+def free_state():
+    """per (copy, faction): what every player of that faction has done when the free guides hand over
+    (tools/free_chain.py walks them per race, class and realm type)"""
+    if not _FREE:
+        _FREE.update(FCH.walk_all(FREE))
+    return _FREE
+
+
+def free_done(faction, copy):
+    """quests EVERY player of this faction turned in on this free start (a quest only some races or classes do, or
+    only the plain or only the dungeon version does, is not done: 2.1.1 counted any of them, which sent Horde to
+    accept Gerenzo Wrenchwhistle without the Super Reaper 6000 chain before it)"""
+    return set(free_state()[(copy, faction)]["done"])
+
+
+def new_trip(faction, copy):
+    """travel state at the hand-over from the free start: where most players stand, the flight points every player
+    has, and the hearthstone if every player set it in the same place"""
+    st = free_state()[(copy, faction)]
+
+    def zpos(g):
+        if not g:
+            return None
+        m, a, b, world = g
+        if world:
+            return GEO.zone_pos(m, b, a) if m in GEO.T else None
+        return (m, a, b)
+    hearth = None
+    if st.get("home"):
+        hp = zpos(st["home"][1])
+        if hp:
+            hearth = dict(pos=hp, name=st["home"][0], npc=None)
+    return TR.Trip(GEO, db, faction, known_names=st["fps"], pos=zpos(st.get("end")), hearth=hearth, zname=ZNAME)
+
+
+GOTO_RE = re.compile(r"^\s*\.goto (\d+),(-?[\d.]+),(-?[\d.]+)")
+
+
+def body_gotos(body):
+    return [(int(m.group(1)), float(m.group(2)), float(m.group(3))) for m in map(GOTO_RE.match, body) if m]
+
+
+# ---------------------------------------------------------------- the game's gray rule
+def gray_level(p):
+    """highest quest level that is gray (trivial) to a player of level p (Classic rule, same as mobs)"""
+    p = int(p)
+    if p <= 5:
+        return 0
+    if p < 40:
+        return p - p // 10 - 5
+    return p - p // 5 - 1
+
+
+def qlevel(q):
+    return db.g(db.Q.get(q), 5, 0) or 0
+
+
+def is_gray(q, p):
+    return qlevel(q) <= gray_level(p)
+
+
+def last_ok_level(q):
+    """the highest player level at which the quest is not gray yet"""
+    lv = qlevel(q)
+    return max([p for p in range(1, 61) if lv > gray_level(p)] or [1])
 
 
 # ---------------------------------------------------------------- one zone leg
+def needed_by(keep, pool):
+    """quests of pool that keep (transitively) needs as prerequisites"""
+    out, todo = set(), list(keep)
+    while todo:
+        g, s = db.prereqs(todo.pop())
+        for p in list(g) + list(s):
+            if p in pool and p not in out:
+                out.add(p)
+                todo.append(p)
+    return out
+
+
+def gray_at_turnin(steps, player, placed):
+    """quests that are gray at the level the sim expects you to be when you hand them in, minus the ones a quest that
+    is still worth it needs (Taha 12-01: no gray quests, also not ones that turn gray before the hand-in)"""
+    sim = Player(player.level, player.xp)
+    gray = set()
+    for st in steps:
+        if st["type"] == "turnin":
+            for q in st["quests"]:
+                if is_gray(q, sim.level):
+                    gray.add(q)
+                sim.add(quest_xp(q, sim.level) * KILL_FACTOR)
+    return gray - needed_by(placed - gray, placed)
+
+
 def plan_leg(zones, faction, player, done, cap, low, thr, min_quests=0):
     """route one leg without committing it"""
     lvl = player.level
+    low = max(low, gray_level(lvl) + 1)
     pool = zone_pool(zones, faction) - done
     cands = {q for q in pool
-             if (db.g(db.Q[q], 5, 0) or 0) <= cap + 1 and (db.g(db.Q[q], 4, 0) or 0) <= cap - 1
-             and (db.g(db.Q[q], 5, 0) or 0) >= low}
+             if qlevel(q) <= cap + 1 and (db.g(db.Q[q], 4, 0) or 0) <= cap - 1 and qlevel(q) >= low}
     cands = speed_filter(cands, pool, done, faction, lvl, thr)
     uis = {UI[z] for z in zones}
     extra = lead_ins(cands, done, faction, cap, uis, None if thr is None else thr * base_rate(lvl), lvl)
     cands = available_closure(cands | extra, done, faction)
-    cands = set(drop_exclusive(db, sorted(cands)))
-    if len(cands) < max(1, min_quests):
-        return None
+    # one side of an either/or pair (Magram or Gelkis): then the closure again, for what needed the other side
+    cands = available_closure(set(drop_exclusive(db, sorted(cands))), done, faction)
     ui = UI.get(zones[0])
-    fm = flight_master(ui, faction)
-    r = Router(db, faction, fixes=FIX)
-    early = {q for q in extra & cands if giver_ui(q) not in uis}
-    steps, info, left = r.route(sorted(cands), ui, lvl, cap, external_done=done, start_pos=fm[2] if fm else None,
-                                early=early)
-    placed = {q for q in info if q not in left}
+    locs = [qinfo(q, faction)["start"][2] for q in cands if qinfo(q, faction)["start"]]
+    locs = [p for p in locs if p[0] == ui]
+    near = (ui, sum(p[1] for p in locs) / len(locs), sum(p[2] for p in locs) / len(locs)) if locs else None
+    fm = flight_master(ui, faction, near)
+    for _ in range(4):
+        if len(cands) < max(1, min_quests):
+            return None
+        r = Router(db, faction, fixes=FIX)
+        early = {q for q in extra & cands if giver_ui(q) not in uis}
+        steps, info, left = r.route(sorted(cands), ui, lvl, cap, external_done=done,
+                                    start_pos=fm[2] if fm else None, early=early)
+        placed = {q for q in info if q not in left}
+        gray = gray_at_turnin(steps, player, placed)
+        if not gray:
+            break
+        cands = available_closure(cands - gray, done, faction)
+    if len(placed) < max(1, min_quests):
+        return None
     sim = Player(player.level, player.xp)
     for st in steps:
         if st["type"] == "turnin":
@@ -519,41 +629,178 @@ def plan_leg(zones, faction, player, done, cap, low, thr, min_quests=0):
                 xp=sum(quest_xp(q, lvl) * KILL_FACTOR for q in placed))
 
 
-def commit_leg(leg, label, faction, player, done, fp_known, lo_lbl, hi_lbl, prev_cont, tagline=None, title=None):
+def commit_leg(leg, label, faction, player, done, fp_known, lo_lbl, hi_lbl, prev_cont, tagline=None, title=None,
+               trip=None):
+    """apply a leg to the player; the guide text is written later by finalize(), once the whole route is known.
+    trip: the route's travel state (tools/travel.py): how you get there, hearthstone, death skips"""
+    start_lvl = player.level
     for st in leg["steps"]:
         if st["type"] == "turnin":
             for q in st["quests"]:
                 player.add(quest_xp(q, player.level) * KILL_FACTOR)
     done |= leg["placed"]
     ui, fm = leg["ui"], leg["fm"]
-    travel = TRAVEL[faction].get(label) or "Fly to the nearest flight path."
     steps = leg["steps"]
     k = 0   # lead-in quests outside the zone: on the way, before you travel in
     while k < len(steps) and steps[k].get("loc") and steps[k]["loc"][0] not in leg["uis"]:
         k += 1
+    new_fp = bool(fm) and (ui, faction) not in fp_known
+    if new_fp:
+        fp_known.add((ui, faction))
+    cont = T.continent(ui)
+    hop = 0.0 if prev_cont is None else (T.CONTINENT_HOP_MIN if cont != prev_cont else T.ZONE_HOP_MIN)
+    accepts = [q for st in steps if st["type"] == "accept" for q in st["quests"]]
+    pre, main, pre_travel, travel, summary = steps[:k], steps[k:], [], [], None
+    minutes = leg["minutes"] + hop
+    if trip is not None:
+        start = trip.pos
+        if pre:   # lead-ins first: get to the first one, they are on the way
+            pre_travel, _, _ = trip.go(pre[0]["loc"], start_lvl)
+            pre = trip.shortcuts(pre, start_lvl, 0.0)
+        target = fm[2] if fm and new_fp else next((st["loc"] for st in main if st.get("loc")), None)
+        if target:
+            travel, _, summary = trip.go(target, start_lvl)
+        if fm:
+            trip.learn(fm[2])
+        main = trip.shortcuts(main, start_lvl, leg["minutes"])
+        minutes = T.steps_minutes(pre_travel + pre + travel + main, start_lvl, start=start)
+    return dict(kind="zone", lo=lo_lbl, hi=hi_lbl, name=title or label, body=None, quests=len(leg["placed"]),
+                minutes=minutes, cont=cont, xp=leg["xp"], leg=leg, label=label, k=k, new_fp=new_fp,
+                tagline=tagline, accepts=accepts, lvl=start_lvl, end_lvl=int(player.f), faction=faction,
+                pre=pre, main=main, pre_travel=pre_travel, travel=travel, summary=summary)
+
+
+# ---------------------------------------------------------------- in-game skipping (written when the route is done)
+def route_followers(seq):
+    """quest -> quests of the route that need it (any prerequisite kind)"""
+    inroute = {q for it in seq for q in it.get("accepts", ())}
+    fol = {}
+    for f in inroute:
+        g, s = db.prereqs(f)
+        for p in set(g) | set(s):
+            if p in inroute:
+                fol.setdefault(p, set()).add(f)
+    return fol
+
+
+def keep_levels(seq, faction, thr):
+    """quest -> the highest level its accept step is still shown at (RestedXP .maxlevel). A quest stops being worth it
+    when it turns gray (Full Journey) or, on a Speed route, when its XP per minute falls under the route's bar; a
+    quest that a later quest of the route needs stays as long as that one does."""
+    plan = {}
+    for it in seq:
+        for q in it.get("accepts", ()):
+            plan.setdefault(q, int(it.get("lvl", it["lo"])))
+    fol = route_followers(seq)
+    own = {}
+    for q, lv in plan.items():
+        top = last_ok_level(q)
+        if thr is not None:
+            ok = [p for p in range(lv, top + 1) if value(q, faction, p) >= thr * base_rate(p)]
+            top = max(ok) if ok else lv
+        own[q] = max(top, lv)
+    memo = {}
+
+    def chain(q, seen=()):
+        if q in memo:
+            return memo[q]
+        v = own.get(q, 0)
+        for f in fol.get(q, ()):
+            if f not in seen:
+                v = max(v, chain(f, seen + (q,)))
+        memo[q] = v
+        return v
+    return {q: min(60, chain(q)) for q in plan}, fol
+
+
+def descendants(q, fol):
+    out, todo = set(), [q]
+    while todo:
+        for f in fol.get(todo.pop(), ()):
+            if f not in out:
+                out.add(f)
+                todo.append(f)
+    return out
+
+
+def leg_cap(it, keep, fol, where, idx, thr):
+    """(level above which the zone is skipped, lead-ins that stay): Taha 12-01, skip an out-levelled zone when it is
+    not worth the trip, but never the quests that open quests in a later part of the route"""
+    faction = it["faction"]
+    acc = [q for q in it["accepts"] if q in keep]
+    lead = {q for q in acc if any(where.get(d, -1) > idx for d in descendants(q, fol))}
+    rest = [q for q in acc if q not in lead]
+    if not rest:
+        return it["end_lvl"], lead
+    allmin = sum(quest_min(q, faction, it["end_lvl"]) for q in acc) or 1.0
+    cap = it["end_lvl"]
+    for p in range(it["end_lvl"], 61):
+        live = [q for q in rest if keep[q] >= p]
+        if not live:
+            break
+        if thr is not None:
+            xp = sum(quest_xp(q, p) for q in live) * KILL_FACTOR
+            mins = it["minutes"] * sum(quest_min(q, faction, p) for q in live) / allmin + T.ZONE_HOP_MIN
+            if xp / max(1.0, mins) < grind_rate(p):
+                break
+        cap = p
+    return cap, lead
+
+
+def render_zone(it, caps, lcap, lead):
+    faction, leg, label = it["faction"], it["leg"], it["label"]
+    em = EMS[faction]
+    info = leg["info"]
+    zone_cap = max([lcap] + [caps.get(q, 60) for q in lead]) if lcap else None
+    mx = [f"    .maxlevel {zone_cap}"] if zone_cap and zone_cap < 60 else []
+    for st in it["pre_travel"] + it["travel"]:
+        st["extra"] = list(mx)
     body = []
-    if tagline:
-        body += ["step", f"    +|cRXP_WARN_{lua_safe(tagline)}|r"]
-    if k:
-        where = ", ".join(dict.fromkeys(ZNAME.get(st["loc"][0], "another zone") for st in steps[:k]))
+    if it["tagline"]:
+        body += ["step", f"    +|cRXP_WARN_{lua_safe(it['tagline'])}|r"] + mx
+    if it["pre"]:
+        where = ", ".join(dict.fromkeys(ZNAME.get(st["loc"][0], "another zone") for st in it["pre"] if st.get("loc")))
+        body += em.render(it["pre_travel"], info)
         body += ["step", "    #completewith next", f"    +|cRXP_WARN_On the way: lead-in quests in {lua_safe(where)} "
                  f"that open quests in {lua_safe(label.split('/')[0])}|r"]
-        body += EM.render(steps[:k], leg["info"])
+        body += em.render(it["pre"], info, caps)
+    body += em.render(it["travel"], info)
+    prev = em.last
+    how = (it["summary"][0].upper() + it["summary"][1:] + ", then ride in (the steps above)." if it["summary"] else
+           TRAVEL[faction].get(label) or "Fly to the nearest flight path.")
+    ui, fm = leg["ui"], leg["fm"]
+    skip = f" Past level {zone_cap}? Most of it is gray or not worth the trip: the guide skips it." if mx else ""
     body += ["step", f"    .zone {ui} >>Travel to {lua_safe(label.split('/')[0])}",
-             f"    *How: {lua_safe(travel)}",
-             f"    *Level for this part: {lo_lbl}-{hi_lbl}. {len(leg['placed'])} quests, roughly {T.fmt_min(leg['minutes'])}."]
-    if fm and (ui, faction) not in fp_known:
-        fp_known.add((ui, faction))
+             f"    *How: {lua_safe(how)}",
+             f"    *Level for this part: {it['lo']}-{it['hi']}. {len(leg['placed'])} quests, roughly "
+             f"{T.fmt_min(it['minutes'])} with the travel.{skip}"] + mx
+    if it["new_fp"]:
         # completewith next: never blocks if you already know this flight path
+        fp = fm[3] or fm[1]
         body += ["step", "    #completewith next",
                  f"    .goto {fm[2][0]},{fmt(round(fm[2][1], 2))},{fmt(round(fm[2][2], 2))},15,0",
                  f"    >>Talk to |cRXP_FRIENDLY_{lua_safe(fm[1])}|r if you don't have this flight path yet",
-                 f"    .fp {lua_safe(fm[1])} >>Get the flight path", f"    .target {lua_safe(fm[1])}"]
-    body += EM.render(steps[k:], leg["info"])
-    cont = T.continent(ui)
-    hop = 0.0 if prev_cont is None else (T.CONTINENT_HOP_MIN if cont != prev_cont else T.ZONE_HOP_MIN)
-    return dict(kind="zone", lo=lo_lbl, hi=hi_lbl, name=title or label, body=body, quests=len(leg["placed"]),
-                minutes=leg["minutes"] + hop, cont=cont, xp=leg["xp"])
+                 f"    .fp {lua_safe(fp)} >>Get the {lua_safe(fp)} flight path", f"    .target {lua_safe(fm[1])}"] + mx
+    body += em.render(it["main"], info, caps, prev=prev)
+    return body
+
+
+def finalize(seq, faction, thr):
+    """write the zone guides: every accept gets its .maxlevel, an out-levelled zone skips as a whole"""
+    keep, fol = keep_levels(seq, faction, thr)
+    where = {}
+    for i, it in enumerate(seq):
+        for q in it.get("accepts", ()):
+            where.setdefault(q, i)
+    for i, it in enumerate(seq):
+        if it["kind"] != "zone":
+            continue
+        lcap, lead = leg_cap(it, keep, fol, where, i, thr)
+        caps = {q: (keep[q] if q in lead else min(keep[q], lcap)) for q in it["accepts"] if q in keep}
+        caps = {q: c for q, c in caps.items() if c < 60}
+        it["body"] = render_zone(it, caps, lcap, lead)
+        it["cap"] = lcap
+    return seq
 
 
 # ---------------------------------------------------------------- dungeons inside a route
@@ -570,23 +817,40 @@ def build_unit(u, faction, done, pre_ok=None, allow_empty=False, wings_done=None
     return res
 
 
-def dungeon_items(res, lo, hi):
+def dungeon_items(res, lo, hi, lvl=None):
     out = []
     if res["pre_body"]:
         out.append(dict(kind="dungeonpre", lo=lo, hi=hi, name=res["name"] + " pre-quests", body=res["pre_body"],
-                        quests=len(res["pre"]), minutes=res["pre_min"]))
+                        quests=len(res["pre"]), minutes=res["pre_min"], accepts=list(res["pre"]), lvl=lvl or lo))
     out.append(dict(kind="dungeon", lo=lo, hi=hi, name=res["name"], body=res["run_body"], quests=len(res["picked"]),
-                    minutes=res["run_min"]))
+                    minutes=res["run_min"], accepts=list(res["picked"]), lvl=lvl or lo))
     return out
 
 
-def take_dungeon(res, player, done, seq, report, faction, tag, lo=None, hi=None):
+def take_dungeon(res, player, done, seq, report, faction, tag, lo=None, hi=None, trip=None):
     before = player.f
+    lvl = player.level
     player.add(unit_xp(res, player.level))
     done |= set(res["pre"]) | set(res["handed"])
     lo_l = int(before) if lo is None else lo
     hi_l = max(lo_l, int(player.f)) if hi is None else hi
-    seq += dungeon_items(res, lo_l, hi_l)
+    items = dungeon_items(res, lo_l, hi_l, int(before))
+    if trip is not None:
+        first = body_gotos(items[0]["body"])
+        travel, tmin, summary = trip.go(first[0], lvl) if first else ([], None, None)
+        if travel:   # after the intro step: how to get to the first stop
+            b = items[0]["body"]
+            j = next((i for i in range(1, len(b)) if b[i] == "step"), len(b))
+            items[0]["body"] = b[:j] + EMS[faction].render(travel, {}) + b[j:]
+            items[0]["minutes"] += tmin or 0.0
+        gs = body_gotos(items[-1]["body"])
+        ent = tuple(res["unit"]["entrance"]) if res.get("unit") and res["unit"].get("entrance") else None
+        while len(gs) > 1 and ent and gs[-1][0] == ent[0] and abs(gs[-1][1] - ent[1]) < 0.5:
+            gs.pop()
+        if gs:
+            trip.pos = gs[-1]
+        trip.clock += sum(i["minutes"] for i in items)
+    seq += items
     report.append(f"  {faction[0]} {tag} DUNGEON {res['name']:<30} {before:5.1f} -> {player.f:5.1f}  pre {len(res['pre']):2} "
                   f"quests {len(res['handed']):2}  ~{(res['pre_min'] + res['run_min']) / 60:.1f} h")
 
@@ -599,7 +863,8 @@ def empty_ok(u, faction):
 
 def build_full(faction, report):
     player = Player(START[faction])
-    done = free_done(faction)
+    done = free_done(faction, COPY_OF["full"])
+    trip = new_trip(faction, COPY_OF["full"])
     seq, fp_known, used = [], set(), set()
     units = [u for u in UNITS if u["base"] not in FREE_DUNGEONS[faction] and (not u.get("faction") or u["faction"] == faction)]
     nominal = START[faction]
@@ -624,7 +889,7 @@ def build_full(faction, report):
             visits[lb] += 1
             before = player.f
             item = commit_leg(leg, lb, faction, player, done, fp_known, lo, hi, prev_cont, title=lb + ORD[visits[lb]],
-                              tagline=f"Back to {lb.split('/')[0]}: its quests that were too high last time")
+                              tagline=f"Back to {lb.split('/')[0]}: its quests that were too high last time", trip=trip)
             prev_cont = item["cont"]
             seq.append(item)
             report.append(f"  {faction[0]} J {lb + ORD[visits[lb]]:<30} quests {lo}-{hi}  sim {before:5.1f} -> {player.f:5.1f}  "
@@ -641,7 +906,7 @@ def build_full(faction, report):
             used.add(u["name"])
             res = build_unit(u, faction, done, allow_empty=empty_ok(u, faction))
             if res:
-                take_dungeon(res, player, done, seq, report, faction, "J", lo=u["lo"], hi=u["hi"])
+                take_dungeon(res, player, done, seq, report, faction, "J", lo=u["lo"], hi=u["hi"], trip=trip)
                 prev_cont = T.continent(u["entrance"][0])
         cap = max(to, player.level) + 3
         low = min(player.level, nominal) - 12
@@ -651,7 +916,7 @@ def build_full(faction, report):
             nominal = to
             continue
         before = player.f
-        item = commit_leg(leg, label, faction, player, done, fp_known, nominal, to, prev_cont)
+        item = commit_leg(leg, label, faction, player, done, fp_known, nominal, to, prev_cont, trip=trip)
         prev_cont = item["cont"]
         seq.append(item)
         visits[label] += 1
@@ -663,7 +928,7 @@ def build_full(faction, report):
         if u["name"] not in used:
             res = build_unit(u, faction, done, allow_empty=empty_ok(u, faction))
             if res:
-                take_dungeon(res, player, done, seq, report, faction, "J", lo=u["lo"], hi=u["hi"])
+                take_dungeon(res, player, done, seq, report, faction, "J", lo=u["lo"], hi=u["hi"], trip=trip)
     revisit(None, 6, 3, None)   # last pass: what is still left anywhere
     return seq, player
 
@@ -744,7 +1009,8 @@ SPEED_PLAN = {
     ],
 }
 ZONES_OF = {fac: {lbl: zs for lbl, zs, _ in plan} for fac, plan in FULL_PLAN.items()}
-SPEED_UP, SPEED_DOWN = 4, 8   # quest level window around your level (green quests still pay 60-80%)
+SPEED_UP, SPEED_DOWN = 4, 8   # quest level window around your level; plan_leg also never takes a quest that is
+                              # gray at its hand-in (gray_level), which is the tighter bound below level 40
 MIN_LEG = 12                  # fewer good quests than this: not worth the trip
 
 
@@ -764,7 +1030,8 @@ def build_speed(faction, with_dungeons, thr, report, dun_thr=0.8, write=True):
     tag = "S" if with_dungeons else "Q"
     log = report if write else []
     player = Player(START[faction])
-    done = free_done(faction)
+    done = free_done(faction, COPY_OF["speed" if with_dungeons else "speedq"])
+    trip = new_trip(faction, COPY_OF["speed" if with_dungeons else "speedq"])
     seq, fp_known, used, must, ran_units = [], set(), set(), set(), set()
     prev_cont, prev_label = "K", None
     units = [u for u in UNITS if u["base"] not in FREE_DUNGEONS[faction] and u["base"] not in SPEED_SKIP[faction]
@@ -791,19 +1058,21 @@ def build_speed(faction, with_dungeons, thr, report, dun_thr=0.8, write=True):
                 used.add(u["name"])
                 continue
             used.add(u["name"])
-            ran_units.add(u["name"])
+            ran_units.update(u.get("covers") or [u["name"]])
             picked += 1
-            take_dungeon(res, player, done, seq, log, faction, tag)
-            total += mins
+            n0 = len(seq)
+            take_dungeon(res, player, done, seq, log, faction, tag, trip=trip)
+            total += sum(i["minutes"] for i in seq[n0:])
             if u.get("wings") and res["core"] != res["handed"]:   # quests kept for a later wing: that wing must follow
-                must.update(w["name"] for w in u["wings"] if w["idx"] > u["wing"]["idx"])
+                must.update(x["name"] for x in units if x["base"] == u["base"] and x.get("wing")
+                            and min(x["idxs"]) > max(u["idxs"]))
         return picked
 
     def go(label, leg, note=""):
         nonlocal prev_cont, prev_label, total
         before = player.f
         item = commit_leg(leg, label, faction, player, done, fp_known, int(before), max(int(before), int(leg["end"])),
-                          prev_cont)
+                          prev_cont, trip=trip)
         prev_cont, prev_label = item["cont"], label
         seq.append(item)
         total += item["minutes"]
@@ -814,6 +1083,7 @@ def build_speed(faction, with_dungeons, thr, report, dun_thr=0.8, write=True):
         nonlocal total
         before = player.f
         mins = grind_level(player)
+        trip.clock += mins
         if seq and seq[-1]["kind"] == "grind":
             g0 = seq.pop()
             seq.append(grind_body(g0["lo"], player.level, g0["minutes"] + mins, where))
@@ -834,7 +1104,7 @@ def build_speed(faction, with_dungeons, thr, report, dun_thr=0.8, write=True):
                 continue
             pool = zone_pool(zones, faction) - done
             cands = {q for q in pool if (db.g(db.Q[q], 4, 0) or 0) <= lvl + SPEED_UP + 2
-                     and (db.g(db.Q[q], 5, 0) or 0) >= lvl - down}
+                     and qlevel(q) >= max(lvl - down, gray_level(lvl) + 1)}
             if len(cands) >= min_q:
                 opts.append((sum(value(q, faction, lvl) for q in cands), label))
         for _, label in sorted(opts, reverse=True)[:4]:
@@ -979,10 +1249,13 @@ for faction in ("Alliance", "Horde"):
     tag = "A" if faction == "Alliance" else "H"
     report.append(f"== {faction} Speed (with Dungeons)")
     sd, psd, msd = build_speed(faction, True, best_thr[True], report)
+    finalize(sd, faction, best_thr[True])
     report.append(f"== {faction} Speed (no Dungeons)")
     sq, psq, msq = build_speed(faction, False, best_thr[False], report)
+    finalize(sq, faction, best_thr[False])
     report.append(f"== {faction} Full Journey")
     fj, pfj = build_full(faction, report)
+    finalize(fj, faction, None)
     mfj = sum(s.get("minutes", 0) for s in fj)
     dun = []
     for (n, fac), res in sorted(dungeons_only.items(), key=lambda kv: (kv[1]["lo"], kv[1]["hi"],
@@ -1002,5 +1275,8 @@ for faction in ("Alliance", "Horde"):
 report.append("== totals from 21 (Alliance) / 22 (Horde); hours are the tools/timing.py estimate, not measured")
 report += summary
 (OUT / "route_meta.json").write_text(json.dumps(meta, indent=1))
+# what every player has done when the free start hands over (tools/audit_chains.py checks the routes against it)
+(OUT / "free_state.json").write_text(json.dumps(
+    {f"{c}|{f}": dict(done=sorted(v["done"]), fps=sorted(v["fps"])) for (c, f), v in free_state().items()}, indent=0))
 REPORT.write_text("\n".join(report) + "\n")
 print("\n".join(report))

@@ -49,10 +49,8 @@ step
     .accept 33 >> Accept Wolves Across The Border
 step
     .goto 1429/0,-64.64,-8881.62,40,0
-    .goto 1429/0,-68.11,-8809.87,40,0
     .goto 1429/0,-116.70,-8800.61,40,0
     .goto 1429/0,-64.64,-8881.62,40,0
-    .goto 1429/0,-68.11,-8809.87,40,0
     .goto 1429/0,-116.70,-8800.61,40,0
     >>Kill Young Wolves in the area for Meat
     .complete 33,1 --Collect Tough Wolf Meat (x8)
@@ -83,7 +81,6 @@ step
 step
     .xp 3 >> Grind to 3
 step
-    .goto 1429/0,-113.23,-8779.78,40,0
     .goto 1429/0,-81.99,-8684.88,40,0
     .goto 1429/0,-151.41,-8726.54,40,0
     .goto 1429/0,-113.23,-8779.78,40,0
@@ -105,8 +102,6 @@ step
     .accept 21 >> Accept Skirmish at Echo Ridge
 step
     >>Go upstairs
-    .goto 1429/0,-175.70,-8881.62,15,0
-    .goto 1429/0,-182.65,-8865.42,15,0
     .goto 1429/0,-188.23,-8851.58
 .target Khelden Bremen
 >>Talk to |cRXP_FRIENDLY_Khelden Bremen|r
@@ -119,10 +114,8 @@ step
     .accept 18 >> Accept Brotherhood of Thieves
 step
     .goto 1429/0,-328.42,-9147.80,60,0
-    .goto 1429/0,-397.84,-9036.70,60,0
     .goto 1429/0,-363.13,-8909.39,60,0
     .goto 1429/0,-328.42,-9147.80,60,0
-    .goto 1429/0,-397.84,-9036.70,60,0
     .goto 1429/0,-363.13,-8909.39,60,0
     >>Kill Defias Thugs. Loot them for Bandanas
     .complete 18,1 --Collect Red Burlap Bandana (x12)
@@ -223,7 +216,6 @@ step
 .target Marshal Dughan
     .accept 62 >> Accept The Fargodeep Mine
 step
-    .goto 1429/0,46.43,-9460.26,15,0
     >>On your close left as you go in the Inn
     .goto 1429/0,33.14,-9460.75
 .target William Pestle
@@ -238,7 +230,6 @@ step
 step
     .xp 6 >> Grind to 6
 step
-    .goto 1429/0,18.66,-9476.47,12,0
     .goto 1429/0,36.02,-9471.84
     .trainer >> Go Upstairs. Train your class spells
 step
@@ -391,7 +382,6 @@ step
     .goto 1429/0,8.25,-9464.89
     .vendor >>Buy a 6 slot bag from Brog
 step
-    .goto 1429/0,18.66,-9476.47,12,0
     .goto 1429/0,36.02,-9471.84
     .trainer >> Go Upstairs. Train your class spells
 step
@@ -399,10 +389,7 @@ step
     .vendor >>Buy level 5 Water up to 40
 step
     >>Grind Murlocs toward the east and loot them for Kelp Frond. kill mobs on the island if you still need some
-    .goto 1429/0,-116.70,-9404.71,60,0
-    .goto 1429/0,-248.59,-9434.80,50,0
     .goto 1429/0,-463.78,-9393.14,50,0
-    .goto 1429/0,-422.13,-9481.10,50,0
     .goto 1429/0,-331.89,-9485.73,50,0
     .complete 112,1 --Collect Crystal Kelp Frond (x4)
 step
@@ -513,14 +500,11 @@ step
     .collect 1972,1,184 --Collect Westfall Deed (x1)
     .accept 184 >> Accept Furlbrow's Deed
 step
+    .goto 1429/0,-828.22,-9733.39,60,0
+    .goto 1429/0,-831.69,-9823.65,60,0
     .goto 1429/0,-911.52,-9735.70,60,0
     .goto 1429/0,-828.22,-9733.39,60,0
     .goto 1429/0,-831.69,-9823.65,60,0
-    .goto 1429/0,-921.93,-9812.08,60,0
-    .goto 1429/0,-911.52,-9735.70,60,0
-    .goto 1429/0,-828.22,-9733.39,60,0
-    .goto 1429/0,-831.69,-9823.65,60,0
-    .goto 1429/0,-921.93,-9812.08,60,0
     .goto 1429/0,-911.52,-9735.70,60,0
     .goto 1429/0,-828.22,-9733.39,60,0
     .goto 1429/0,-831.69,-9823.65,60,0
@@ -754,11 +738,9 @@ step
     .accept 432 >> Accept Those Blasted Troggs!
 step
     .goto 1426/0,-1674.97,-5735.45,30,0
-    .goto 1426/0,-1684.82,-5627.10,30,0
     .goto 1426/0,-1738.99,-5541.73,30,0
     .goto 1426/0,-1788.24,-5620.53,30,0
     .goto 1426/0,-1674.97,-5735.45,30,0
-    .goto 1426/0,-1684.82,-5627.10,30,0
     .goto 1426/0,-1738.99,-5541.73,30,0
     .goto 1426/0,-1788.24,-5620.53,30,0
     >>Kill Troggs in the cave
@@ -882,7 +864,6 @@ step
     .accept 183 >> Accept The Boar Hunter
     .accept 234 >> Accept Coldridge Valley Mail Delivery
 step
-    .goto 1426/0,708.73,-6257.50,40,0
     .goto 1426/0,792.46,-6221.38,40,0
     .goto 1426/0,762.91,-6142.58,40,0
     .goto 1426/0,679.18,-6162.28,40,0
@@ -1008,7 +989,6 @@ step
 >>Talk to |cRXP_FRIENDLY_Hands Springsprocket|r
     .accept 2160 >> Accept Supplies to Tannok
 step
-    .goto 1426/0,122.66,-6227.95,20,0
     .goto 1426/0,43.86,-6044.08,20 >>Go through the tunnel
 step
     #sticky
@@ -1022,7 +1002,6 @@ step
     .collect 2886,6 --Collect Crag Boar Rib (x6)
 step
     >>grind boars north-east to Kharanos
-    .goto 1426/0,9.38,-5942.30,45,0
     .goto 1426/0,-54.64,-5863.50,45,0
     .goto 1426/0,-359.99,-5705.90
     .xp 5+2415 >> Grind to 2415/+2800xp
@@ -1132,16 +1111,12 @@ step
     >>You can buy a Skinning Knife outside the inn if you want, it's better than a staff until you get a +stats weapon
 step
     .goto 1426/0,-291.04,-5676.35,40,0
-    .goto 1426/0,-286.12,-5590.98,40,0
     .goto 1426/0,-217.17,-5499.05,40,0
     .goto 1426/0,-291.04,-5676.35,40,0
-    .goto 1426/0,-286.12,-5590.98,40,0
     .goto 1426/0,-217.17,-5499.05,40,0
     .goto 1426/0,-291.04,-5676.35,40,0
-    .goto 1426/0,-286.12,-5590.98,40,0
     .goto 1426/0,-217.17,-5499.05,40,0
     .goto 1426/0,-291.04,-5676.35,40,0
-    .goto 1426/0,-286.12,-5590.98,40,0
     .goto 1426/0,-217.17,-5499.05,40,0
     >> Go into the cave. Kill Wendigos. Loot them for their Manes
     .complete 313,1 --Collect Wendigo Mane (x8)
@@ -1191,12 +1166,10 @@ step
     .goto 1426/0,408.31,-5187.13,60,0
     .goto 1426/0,388.61,-5311.90,60,0
     .goto 1426/0,531.43,-5426.82,60,0
-    .goto 1426/0,531.43,-5426.82,60,0
     .goto 1426/0,324.58,-5577.85,60,0
     .goto 1426/0,250.71,-5154.30,60,0
     .goto 1426/0,408.31,-5187.13,60,0
     .goto 1426/0,388.61,-5311.90,60,0
-    .goto 1426/0,531.43,-5426.82,60,0
     .goto 1426/0,531.43,-5426.82,60,0
     .goto 1426/0,324.58,-5577.85,60,0
     >> Kill Bears, Boars and Leopards. Go from north->west->south
@@ -1225,7 +1198,6 @@ step
     .complete 384,2 --Collect Rhapsody Malt (x1)
     .collect 2686,1 --Collect Thunder Ale (x1)
 step
-    .goto 1426/0,-542.22,-5597.55,10,0
     .goto 1426/0,-547.63,-5607.07
     >>Go downstairs, then talk to Jarven, and give him the Thunder Ale
     >>Wait for the barrel mouseover to become "unguarded", then handin
@@ -1307,7 +1279,6 @@ step
 step
     #era/som
     #requires Stout
-    .goto 1426/0,462.48,-5288.92,40,0
     .goto 1426/0,580.68,-5167.43,40,0
     .goto 1426/0,541.28,-5302.05,40,0
     .goto 1426/0,605.31,-5321.75,40,0
@@ -1398,11 +1369,9 @@ step
     .accept 432 >> Accept Those Blasted Troggs!
 step
     .goto 1426/0,-1674.97,-5735.45,30,0
-    .goto 1426/0,-1684.82,-5627.10,30,0
     .goto 1426/0,-1738.99,-5541.73,30,0
     .goto 1426/0,-1788.24,-5620.53,30,0
     .goto 1426/0,-1674.97,-5735.45,30,0
-    .goto 1426/0,-1684.82,-5627.10,30,0
     .goto 1426/0,-1738.99,-5541.73,30,0
     .goto 1426/0,-1788.24,-5620.53,30,0
     >>Kill Troggs in the cave
@@ -1548,7 +1517,6 @@ step
     .vendor >> Buy food/water (try to have 40 level 5 drink, 20 level 5 food)
 step
     .goto 1432/0,-2892.97,-5405.45,80.0,0
-    .goto 1432/0,-3019.85,-5335.55,80.0,0
     .goto 1432/0,-3006.06,-5252.77
     >>Find Kadrell. He patrols along the Thelsamar road
 .target Mountaineer Kadrell
@@ -1600,9 +1568,7 @@ step
     .goto 1432/0,-2967.44,-4892.21,12,0
     .goto 1432/0,-2983.99,-4894.05,12,0
     .goto 1432/0,-2995.02,-4941.88,12,0
-    .goto 1432/0,-2978.47,-4934.52,12,0
     .goto 1432/0,-2956.41,-4945.56,12,0
-    .goto 1432/0,-2978.47,-4934.52,12,0
     .goto 1432/0,-2995.02,-4941.88,12,0
     .goto 1432/0,-2983.99,-4894.05,12,0
     .goto 1432/0,-2967.44,-4892.21,12,0
@@ -1651,13 +1617,11 @@ step
     .goto 1432/0,-2846.07,-4682.50,40,0
     .goto 1432/0,-2782.63,-4770.80,40,0
     .goto 1432/0,-2835.04,-4976.83,40,0
-    .goto 1432/0,-2915.03,-5044.89,40,0
     .goto 1432/0,-3080.53,-5100.08,40,0
     .goto 1432/0,-2735.74,-4684.34,40,0
     .goto 1432/0,-2846.07,-4682.50,40,0
     .goto 1432/0,-2782.63,-4770.80,40,0
     .goto 1432/0,-2835.04,-4976.83,40,0
-    .goto 1432/0,-2915.03,-5044.89,40,0
     .goto 1432/0,-3080.53,-5100.08,40,0
     .goto 1432/0,-2735.74,-4684.34
     >>Kill Bears. Loot them for Meat
@@ -1682,12 +1646,10 @@ step
     .goto 1432/0,-3041.92,-5129.51,40,0
     .goto 1432/0,-3017.09,-5219.65,40,0
     .goto 1432/0,-2815.73,-5147.91,40,0
-    .goto 1432/0,-2757.81,-4952.91,40,0
     .goto 1432/0,-2782.63,-4903.25,40,0
     .goto 1432/0,-3041.92,-5129.51,40,0
     .goto 1432/0,-3017.09,-5219.65,40,0
     .goto 1432/0,-2815.73,-5147.91,40,0
-    .goto 1432/0,-2757.81,-4952.91,40,0
     .goto 1432/0,-2782.63,-4903.25,40,0
     .goto 1432/0,-3041.92,-5129.51
     >>Kill Boars. Loot them for Intestines
@@ -1700,7 +1662,6 @@ step
     #label RatCatching
     #requires Ichor9
     .goto 1432/0,-2892.97,-5405.45,80.0,0
-    .goto 1432/0,-3019.85,-5335.55,80.0,0
     .goto 1432/0,-3006.06,-5252.77
     >>Find Kadrell. He patrols along the Thelsamar road
 .target Mountaineer Kadrell
@@ -1806,7 +1767,6 @@ step << Gnome
     .fly Thelsamar >> Fly to Thelsamar
 step << Gnome
     >>Go inside the building
-    .goto 1432/0,-3018.75,-5350.08,20,0
     .goto 1432/0,-3014.88,-5367.00
 .target Brock Stoneseeker
 >>Talk to |cRXP_FRIENDLY_Brock Stoneseeker|r
@@ -1825,24 +1785,15 @@ step
     .goto 1426/0,-1124.84,-5283.99,150 >> Travel to the skip spot
 step
     #hardcore
-    .goto 1426/0,-1128.29,-5282.35,40,0
-    .goto 1426/0,-1172.62,-5325.03,40,0
     .goto 1426/0,-1207.09,-5325.03,40,0
-    .goto 1426/0,-1212.02,-5265.93,40,0
     .goto 1426/0,-1192.32,-5219.97,40,0
     .goto 1426/0,-1103.67,-5174.0,40,0
-    .goto 1426/0,-1167.69,-5144.45,40,0
     .goto 1426/0,-1236.64,-5147.73,40,0
     .goto 1426/0,-1433.64,-4586.28,40,0
-    .goto 1426/0,-1438.57,-4287.50,40,0
     .goto 1426/0,-1428.72,-4231.68,40,0
-    .goto 1426/0,-1473.04,-4205.42,40,0
     .goto 1426/0,-1492.74,-4156.17,40,0
     .goto 1437/0,-1241.48,-4000.12,50,0
     .goto 1437/0,-1121.55,-4013.90,40,0
-    .goto 1437/0,-1084.33,-3947.75,40,0
-    .goto 1437/0,-1014.03,-3911.92,40,0
-    .goto 1437/0,-889.97,-3809.94,40,0
     >>Open this link and follow it on another screen.
     >>Do the Deathless Dun Morogh -> Wetlands skip
     >>Avoid the Crocodiles when crossing the sea
@@ -1859,7 +1810,6 @@ step
     .goto 1426/0,206.38,-4832.53,15 >>Follow it up to here
 step
     #softcore
-    .goto 1426/0,176.83,-4770.15,15,0
     .goto 1426/0,176.83,-4704.48,15,0
     .goto 1437/0,-869.29,-3344.13,60,0
     .deathskip >>Keep running straight north, drop down and die, then respawn
@@ -1869,9 +1819,7 @@ step
     .goto 1437/0,-914.78,-3435.09,60 >> Swim to shore
 step
     .money <0.08
-    .goto 1437/0,-819.67,-3691.42,15,0
     .goto 1437/0,-807.26,-3716.22,15,0
-    .goto 1437/0,-827.94,-3724.49,15,0
     .goto 1437/0,-834.55,-3711.29--c:1437,10.760,56.721
     .vendor >> If you have 8s, Check for Bronze Tube from Neal Allen and buy it if it's there
 step

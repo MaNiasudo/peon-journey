@@ -28,7 +28,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Levels 01-20
 --#groupid RXP-SRGCE-H1
 #defaultfor Undead
-#next 12-14 Silverpine Forest;Peon Journey - 1-60 Speed (with Dungeons)\22-24 Stonetalon/Barrens
+#next 12-14 Silverpine Forest;Peon Journey - 1-60 Speed (with Dungeons)\22-25 Stonetalon/Barrens
 
 step
 .enabledungeon ROL

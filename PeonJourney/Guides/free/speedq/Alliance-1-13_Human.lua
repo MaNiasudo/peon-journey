@@ -378,13 +378,9 @@ step << Mage
     #optional
     #completewith next
     .goto 1429/0,-158.00,-8901.99,12,0--c:1429,48.79,41.58
-    .goto 1429/0,-164.42,-8891.94,12,0--c:1429,48.975,41.146
-    .goto 1429/0,-174.39,-8880.07,12,0--c:1429,49.262,40.633
     .goto 1429/0,-182.99,-8867.62,6,0--c:1429,49.510,40.095
-    .goto 1429/0,-189.28,-8870.74,6,0--c:1429,49.691,40.230
     .goto 1429/0,-185.94,-8880.99,6,0--c:1429,49.595,40.673
     .goto 1429/0,-176.54,-8876.80,6,0--c:1429,49.324,40.492
-    .goto 1429/0,-180.42,-8862.66,10,0--c:1429,49.436,39.881
     .goto 1429/0,-188.23,-8851.58,12 >>Travel toward |cRXP_FRIENDLY_Khelden Bremen|r upstairs
 step << Mage
     #season 0,1
@@ -1908,8 +1904,6 @@ step
     .goto 1429/0,-604.49,-9180.39,15 >> Enter the Jasperlode Mine
 step
     #label JasperlodeExplore
-    .goto 1429/0,-588.73,-9130.67,15,0
-    .goto 1429/0,-572.07,-9116.55,15,0
     .goto 1429/0,-560.62,-9100.58
     >>Follow the path through middle to explore Jasperlode Mine
     .complete 76,1 --Scout through the Jasperlode Mine
@@ -1932,7 +1926,6 @@ step
     #completewith next
     .goto 1429/0,-590.300,-9208.101,10,0
     .goto 1429/0,-508.400,-9249.101,10,0
-    .goto 1429/0,-493.900,-9208.000,10,0
     .goto 1429/0,-493.000,-9157.400,18 >> |cRXP_WARN_Follow the arrow closely to return to Northshire to turn in the quest you just completed for a weapon reward|r
 step
     .isQuestComplete 91777
@@ -1944,8 +1937,6 @@ step
 step
     .isQuestTurnedIn 91777
     #completewith Find
-    .goto 1429/0,-439.500,-9118.500,25,0
-    .goto 1429/0,-468.400,-9147.200,10,0
     .goto 1429/0,-497.100,-9173.000,20 >>|cRXP_WARN_Travel back to the hills you just ran over for a shortcut to eastern Elwynn Forest|r
 step << Warrior/Paladin/Rogue
     #optional
@@ -2369,11 +2360,9 @@ step
     .goto 1429/0,-911.52,-9735.70,60,0
     .goto 1429/0,-828.22,-9733.39,60,0
     .goto 1429/0,-831.69,-9823.65,60,0
-    .goto 1429/0,-921.93,-9812.08,60,0
     .goto 1429/0,-911.52,-9735.70,60,0
     .goto 1429/0,-828.22,-9733.39,60,0
     .goto 1429/0,-831.69,-9823.65,60,0
-    .goto 1429/0,-921.93,-9812.08,60,0
     .goto 1429/0,-911.52,-9735.70,60,0
     .goto 1429/0,-828.22,-9733.39,60,0
     .goto 1429/0,-831.69,-9823.65,60,0
@@ -2860,18 +2849,10 @@ step << Warlock
     .mob Riverpaw Runt
     .mob Riverpaw Outrunner
 step << Warlock
-    .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
     .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
     .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
-    .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,636.47,-10112.98
     >>Kill |cRXP_ENEMY_Hogger|r. Loot him for his |cRXP_LOOT_Claw|r
     >>|cRXP_ENEMY_Hogger|r |cRXP_WARN_can spawn in multiple locations|r
@@ -2882,17 +2863,10 @@ step << Warlock
 step << Warlock
     #label GnollEnd
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
     .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
     .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
-    .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,636.47,-10112.98
     >>Kill |cRXP_ENEMY_Riverpaw Runts|r and |cRXP_ENEMY_Riverpaw Outrunners|r. Loot them for their |cRXP_LOOT_Armbands|r
     .complete 11,1 -- Painted Gnoll Armband (8)
@@ -3394,7 +3368,6 @@ step << Warlock
     .target Gakin the Darkbinder
 step << Warlock
     #completewith next
-    .goto 1453/0,1042.22,-9002.21,18,0
     .goto 1453/0,1069.1,-8991.45,18,0
     .goto 1453/0,1027.43,-8991.45,18,0
     .goto 1453/0,1042.83,-8972.68
@@ -3721,11 +3694,6 @@ step << Mage/Paladin
     #optional
     #completewith next
     .goto 1455/0,-1101.87,-4864.81,30,0
-    .goto 1455/0,-1062.10,-4815.100,20,0
-    .goto 1455/0,-1036.48,-4804.50,20,0
-    .goto 1455/0,-992.68,-4742.08,20,0
-    .goto 1455/0,-928.40,-4635.61,20,0 << Paladin
-    .goto 1455/0,-931.8,-4627.59,20,0 << Mage
     .goto 1455/0,-928.40,-4614.51,12 >>Travel toward |cRXP_FRIENDLY_Dink|r << Mage
     .goto 1455/0,-896.47,-4601.65,12 >>Travel toward |cRXP_FRIENDLY_Brandur Ironhammer|r << Paladin
 step << Mage
@@ -3831,7 +3799,6 @@ step
     #optional
     #label Dirt
     #completewith Rudra
-    .goto 1426/0,-1145.04,-5504.30,40,0
     .goto 1426/0,-1219.90,-5422.55,40 >>Go up the dirt path
     .isQuestAvailable 314
 step
@@ -4090,7 +4057,6 @@ step
     .turnin 95214 >> Turn in Stolen Blasting Powder
     .target Quarrymaster Thesten
 step
-    .goto 1426/0,-2197.02,-5279.07,45,0
     .goto 1426/0,-2329.60,-5163.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Pilot Hammerfoot|r
     .accept 419 >> Accept The Lost Pilot
@@ -4258,10 +4224,7 @@ step
     #label StormpikeO
     .line Loch Modan,36.72,41.97,37.24,43.19,37.33,45.63,36.77,46.20,35.19,46.88,32.67,49.71,35.19,46.88,36.77,46.20,37.33,45.63,37.24,43.19,36.72,41.97
     .goto 1432/0,-3006.61,-5259.57,15,0
-    .goto 1432/0,-3020.95,-5282.02,15,0
     .goto 1432/0,-3023.44,-5326.90,15,0
-    .goto 1432/0,-3007.99,-5337.390,15,0
-    .goto 1432/0,-2964.41,-5349.90,15,0
     .goto 1432/0,-2894.90,-5401.96,20,0
     .goto 1432/0,-3007.99,-5337.390
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
@@ -4407,8 +4370,6 @@ step
     .goto 1432/0,-2684.71,-5042.87,0
     .goto 1432/0,-2712.57,-5286.61,0
     .goto 1432/0,-3033.92,-4797.29,0
-    .goto 1432/0,-3033.92,-4797.29,50,0
-    .goto 1432/0,-2972.41,-4796.92,50,0
     .goto 1432/0,-2684.71,-5042.87,50,0
     .goto 1432/0,-2712.57,-5286.61,50,0
     .goto 1432/0,-3033.92,-4797.29,50,0
@@ -4533,7 +4494,6 @@ step
 step
     #optional
     #completewith FlintTinder
-    .goto 1432/0,-2966.70,-5365.90,10,0--c:1432,35.273,47.750
     .goto 1432/0,-2971.11,-5374.97,12 >> Enter the Stoutlager Inn--c:1432,35.433,48.243
 step
     .isQuestComplete 418
@@ -4545,10 +4505,7 @@ step
 step
     .line Loch Modan,36.72,41.97,37.24,43.19,37.33,45.63,36.77,46.20,35.19,46.88,32.67,49.71,35.19,46.88,36.77,46.20,37.33,45.63,37.24,43.19,36.72,41.97
     .goto 1432/0,-3006.61,-5259.57,15,0
-    .goto 1432/0,-3020.95,-5282.02,15,0
     .goto 1432/0,-3023.44,-5326.90,15,0
-    .goto 1432/0,-3007.99,-5337.390,15,0
-    .goto 1432/0,-2964.41,-5349.90,15,0
     .goto 1432/0,-2894.90,-5401.96,20,0
     .goto 1432/0,-3007.99,-5337.390
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
@@ -4575,7 +4532,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1432/0,-2677.26,-5778.34,10,0
     .goto 1432/0,-2648.30,-5876.75,15 >> |cRXP_WARN_Run up the dirt path then drop down into the bunker|r
 step
     .goto 1432/0,-2634.59,-5842.81
@@ -4735,7 +4691,6 @@ step << Warlock/Priest
 step << Warlock
     #optional
     #completewith next
-    .goto 1453/0,988.44,-8942.15,20,0
     .goto 1453/0,1015.33,-8978.9,15 >> Travel to The Slaughtered Lamb and go downstairs
 step << Warlock
     .goto 1453/0,1029.89,-8971.06

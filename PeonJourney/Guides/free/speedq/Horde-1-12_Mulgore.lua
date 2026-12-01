@@ -13,7 +13,7 @@ RXPGuides.RegisterGuide([[
 #subgroup Levels 01-20
 --#groupid RXP-SRGCE-H1
 #defaultfor Tauren
-#next 6-12 Mulgore;Peon Journey - 1-60 Speed (no Dungeons)\22-24 Stonetalon/Barrens
+#next 6-12 Mulgore;Peon Journey - 1-60 Speed (no Dungeons)\22-25 Stonetalon/Barrens
 
 step << !Tauren
     #completewith next
@@ -1082,7 +1082,6 @@ step
     .unitscan Snagglespear
 step
     #label LongWalkers
-    .goto 1412/1,297.800,-2398.500,20,0
     .goto 1412/1,395.800,-2339.300,20,0
     .goto 1412/1,442.300,-2439.100
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Perith Stormhoof|r
@@ -1371,7 +1370,6 @@ step
     .destroy 4823 >> |cRXP_WARN_You can delete|r |T134712:0|t[Water of the Seers] |cRXP_WARN_from your bags, as it's no longer needed|r
 step
     #completewith TBHome
-    .goto 1456/1,186.800,-1309.400,30,0
     .goto 1456/1,147.900,-1290.600,30 >>Take the elevator into Thunder Bluff
 step
     .goto 1456/1,104.500,-1308.400
@@ -2263,10 +2261,8 @@ step
 step
     #ssf
     #completewith Sewa
-    .goto 1456/1,35.18,-1208.98,12,0--c:Thunder Bluff,46.13,51.59
     .goto 1456/1,25.16,-1198.40,4,0--c:Thunder Bluff,47.09,50.07
     .goto 1456/1,31.43,-1192.07,4,0--c:Thunder Bluff,46.49,49.16
-    .goto 1456/1,36.02,-1196.11,4,0--c:Thunder Bluff,46.05,49.74
     .goto 1456/1,32.99,-1201.40,4,0--c:Thunder Bluff,46.34,50.50
     .goto 1456/1,-65.54,-1177.18,15 >>Travel toward |cRXP_FRIENDLY_Sewa Mistrunner|r--c:Thunder Bluff,55.78,47.02
 step
@@ -2324,7 +2320,6 @@ step
     .target Melor Stonehoof
 step
     #completewith next
-    .goto 1456/1,-141.400,-1432.700,10,0
     .goto 1456/1,-161.300,-1454.200,10,0
     .zone Mulgore >>Jump down the Hunter Rise onto the small hill to exit Thunder Bluff
     >>|cRXP_WARN_Follow the arrow precisely to avoid dying. Regain some health before the second jump|r
@@ -2492,11 +2487,8 @@ step << Shaman
 step << Shaman
     #completewith next
     .goto 1411/1,-3905.13,-228.41,10,0--c:Durotar,36.74,57.78
-    .goto 1411/1,-3899.31,-241.45,8,0--c:Durotar,36.63,58.15
-    .goto 1411/1,-3899.31,-241.45,8,0--c:Durotar,36.63,58.15
     .goto 1411/1,-3906.71,-270.71,8,0--c:Durotar,36.77,58.98
     .goto 1411/1,-3910.94,-247.45,8,0--c:Durotar,36.85,58.32
-    .goto 1411/1,-3931.56,-240.75,8,0--c:Durotar,37.24,58.13
     .goto 1411/1,-3964.35,-242.51,8,0--c:Durotar,37.86,58.18
     .goto 1411/1,-3974.39,-228.76,8,0--c:Durotar,38.05,57.79
     .goto 1411/1,-4020.92,-219.95,8,0--c:Durotar,38.93,57.54

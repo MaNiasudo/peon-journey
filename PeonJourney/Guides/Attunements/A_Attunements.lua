@@ -12,7 +12,7 @@ step
     *Chain: An Alarming Request > Heart of Disruption.
     *Heart of Disruption needs the Arcane Mote from inside the City of Dalaran: bring a group for that step.
 step
-    .goto 1424,48.33,60.04
+    .goto 1424,48.33,60.03
     >>Talk to |cRXP_FRIENDLY_Emissary Jacques|r
     .accept 92432 >>Accept An Alarming Request
     .target Emissary Jacques

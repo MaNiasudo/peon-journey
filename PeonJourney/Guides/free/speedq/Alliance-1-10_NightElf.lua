@@ -222,7 +222,6 @@ step
 step << Hunter/Druid
     .xp 4-40
 step << Druid
-    .goto 1438/1,871.6,10440.83,25,0
     .goto 1438/1,829.54,10464.01
     >>Ascend the Aldrassil Tree
     .target Mardant Strongoak
@@ -230,7 +229,6 @@ step << Druid
 	.turnin 3120 >> Turn in Verdant Sigil
 	.train 8921 >>Train |T136096:0|t[Moonfire]
 step << Hunter
-    .goto 1438/1,871.6,10440.83,25,0
     .goto 1438/1,827.86,10458.51
     >>Ascend the Aldrassil Tree
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Ayanna Everstride|r
@@ -242,7 +240,6 @@ step << Druid
     +|cRXP_WARN_Stop casting |T136006:0|t[|cRXP_LOOT_Wrath|r] altogether!|r Only use |T135158:0|t[|cRXP_LOOT_Melee|r] and |T136096:0|t[|cRXP_LOOT_Moonfire|r] from now on!
     >>Try to only Moonfire right after Meleeing |cRXP_WARN_to not reset your swing timer!|r
 step
-    .goto 1438/1,863.96,10534.840,10,0
     .goto 1438/1,873.64,10566.40,10,0
     .goto 1438/1,850.72,10595.920,10,0
     .goto 1438/1,820.17,10547.39,10,0
@@ -362,7 +359,6 @@ step
     .accept 920 >> Accept Tenaron's Summons
     .use 277190
 step
-    .goto 1438/1,871.6,10440.83,25,0
     .goto 1438/1,807.34,10492.48
     >>Ascend the Aldrassil Tree
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tenaron Stormgrip|r
@@ -712,10 +708,7 @@ step
     .accept 918 >> Accept Timberling Seeds
     .accept 919 >> Accept Timberling Sprouts
 step
-    .goto 1438/1,676.59,9493.30,55,0
-    .goto 1438/1,733.11,9439.67,55,0
     .goto 1438/1,808.46,9370.10,55,0
-    .goto 1438/1,877.20,9458.34,55,0
     .goto 1438/1,997.36,9549.97,55,0
     .goto 1438/1,867.02,9630.74,55,0
     .goto 1438/1,697.97,9581.87
@@ -952,7 +945,6 @@ step << Druid
     .isOnQuest 87288
 step << Druid
     #completewith next
-    .goto 1438/1,1030.46,10037.99,20,0
     .goto 1438/1,1043.70,10093.99,15 >> Travel to Fel Rock
 step << Druid
     #label Melenas
@@ -1233,7 +1225,6 @@ step
     .isOnQuest 87288
 step
     #completewith next
-    .goto 1438/1,1030.46,10037.99,20,0
     .goto 1438/1,1043.70,10093.99,15 >> Travel to Fel Rock
 step
     #optional
@@ -1826,10 +1817,7 @@ step << Hunter
 	.isOnQuest 6101
     .mob Nightsaber Stalker
 step << !Druid
-    .goto 1438/1,676.59,9493.30,55,0
-    .goto 1438/1,733.11,9439.67,55,0
     .goto 1438/1,808.46,9370.10,55,0
-    .goto 1438/1,877.20,9458.34,55,0
     .goto 1438/1,997.36,9549.97,55,0
     .goto 1438/1,867.02,9630.74,55,0
     .goto 1438/1,697.97,9581.87
@@ -1913,9 +1901,7 @@ step << Hunter
     .mob Nightsaber Stalker
 step << !Druid
     .goto 1438/1,676.59,9493.30,55,0
-    .goto 1438/1,733.11,9439.67,55,0
     .goto 1438/1,808.46,9370.10,55,0
-    .goto 1438/1,877.20,9458.34,55,0
     .goto 1438/1,997.36,9549.97,55,0
     .goto 1438/1,867.02,9630.74,55,0
     .goto 1438/1,697.97,9581.87

@@ -62,7 +62,6 @@ step << Tauren Warrior
 step << Tauren Warrior
     #completewith next
     .goto 1413/1,-2902.79,-276.55,30,0
-    .goto 1413/1,-3004.12,-298.17,30,0
     .goto 1413/1,-3110.52,-320.46,30 >>Travel to the top of the mountain
 step << Tauren Warrior
     .goto 1413/1,-3176.39,-437.35
@@ -226,8 +225,6 @@ step << !Tauren !Undead !Skyborne
     #completewith DemonSeed
     #label DemonMountain
     .goto 1413/1,-2554.2,80.18,40,0
-    .goto 1413/1,-2477.19,136.26,40,0
-    .goto 1413/1,-2363.7,232.87,40,0
     .goto 1413/1,-2205.62,314.62,100 >> Travel to the top of the mountain
     .isOnQuest 924
 step << !Tauren !Undead !Skyborne
@@ -505,12 +502,8 @@ step << Orc Shaman/Troll Shaman/Tauren Shaman
 step << Orc Shaman/Troll Shaman/Tauren Shaman
     #requires ShamanDurotar
     #completewith next
-    .goto 1411/1,-3905.13,-228.41,10,0
-    .goto 1411/1,-3899.31,-241.45,8,0
-    .goto 1411/1,-3899.31,-241.45,8,0
     .goto 1411/1,-3906.71,-270.71,8,0
     .goto 1411/1,-3910.94,-247.45,8,0
-    .goto 1411/1,-3931.56,-240.75,8,0
     .goto 1411/1,-3964.35,-242.51,8,0
     .goto 1411/1,-3974.39,-228.76,8,0
     .goto 1411/1,-4020.92,-219.95,8,0
@@ -1249,7 +1242,6 @@ step
 step
     #completewith HarpyTalons
     .goto 1413/1,-1594.58,30.19,0
-    .goto 1413/1,-1594.58,30.19,50,0
     .goto 1413/1,-1562.15,-29.94,50,0
     .goto 1413/1,-1483.11,66.67,50,0
     .goto 1413/1,-1531.75,180.85,50,0
@@ -1264,7 +1256,6 @@ step
     #optional
     #completewith HarpyTalons
     .goto 1413/1,-1594.58,30.19,0
-    .goto 1413/1,-1594.58,30.19,50,0
     .goto 1413/1,-1562.15,-29.94,50,0
     .goto 1413/1,-1483.11,66.67,50,0
     .goto 1413/1,-1531.75,180.85,50,0
@@ -1370,8 +1361,6 @@ step
 step
     #completewith next
     .goto 1413/1,-1778.100,684.200,25,0
-    .goto 1413/1,-1741.700,721.400,25,0
-    .goto 1413/1,-1643.900,786.000,25,0
     .goto 1413/1,-1605.300,818.300,20 >>Travel up the mountain
 step
     .goto 1413/1,-1635.400,838.900
@@ -1391,7 +1380,6 @@ step
     #completewith next
     .goto 1413/1,-1736.900,650.300,25,0
     .goto 1413/1,-1741.700,721.400,25,0
-    .goto 1413/1,-1643.900,786.000,25,0
     .goto 1413/1,-1605.300,818.300,20 >>Travel up the mountain
 step
     .goto 1413/1,-1635.500,838.900
@@ -1528,10 +1516,7 @@ step
     .unitscan Sludge Beast
 step
     .goto 1413/1,-3104.44,1040.25,20,0
-    .goto 1413/1,-3086.20,1055.78,12,0
-    .goto 1413/1,-3063.91,1049.70,12,0
     .goto 1413/1,-3056.82,1038.89,12,0
-    .goto 1413/1,-3064.92,1034.16,12,0
     .goto 1413/1,-3086.20,1055.78
     >>Kill |cRXP_ENEMY_Supervisor Lugwizzle|r. Loot him for his |cRXP_LOOT_Key|r
     >>|cRXP_WARN_He patrols up and down the platform|r
@@ -2376,39 +2361,9 @@ step
     .isQuestTurnedIn 851
 step
     .goto 1413/1,-2001.94,-965.69,0
-    .goto 1413/1,-2001.94,-965.69,50,0
-    .goto 1413/1,-2022.20,-945.42,50,0
-    .goto 1413/1,-2016.12,-915.01,50,0
-    .goto 1413/1,-2033.35,-894.74,50,0
-    .goto 1413/1,-2031.32,-881.23,50,0
-    .goto 1413/1,-2052.60,-877.18,50,0
-    .goto 1413/1,-2057.67,-879.21,50,0
-    .goto 1413/1,-2066.79,-877.85,50,0
-    .goto 1413/1,-2085.03,-898.80,50,0
     .goto 1413/1,-2097.19,-908.26,50,0
-    .goto 1413/1,-2102.26,-950.15,50,0
-    .goto 1413/1,-2114.42,-981.22,50,0
-    .goto 1413/1,-2167.11,-1021.09,50,0
-    .goto 1413/1,-2187.38,-1040.68,50,0
-    .goto 1413/1,-2261.35,-1060.95,50,0
-    .goto 1413/1,-2281.62,-1061.62,50,0
-    .goto 1413/1,-2301.88,-1056.89,50,0
-    .goto 1413/1,-2295.80,-1087.30,50,0
     .goto 1413/1,-2299.86,-1125.13,50,0
-    .goto 1413/1,-2268.44,-1145.40,50,0
-    .goto 1413/1,-2247.16,-1145.40,50,0
-    .goto 1413/1,-2226.90,-1166.35,50,0
-    .goto 1413/1,-2189.40,-1179.86,50,0
-    .goto 1413/1,-2174.20,-1198.78,50,0
-    .goto 1413/1,-2162.04,-1200.80,50,0
-    .goto 1413/1,-2124.55,-1228.50,50,0
-    .goto 1413/1,-2095.16,-1220.40,50,0
-    .goto 1413/1,-2065.78,-1208.91,50,0
-    .goto 1413/1,-2041.46,-1167.70,50,0
     .goto 1413/1,-2024.23,-1179.18,50,0
-    .goto 1413/1,-2047.54,-1156.21,50,0
-    .goto 1413/1,-2046.52,-1135.94,50,0
-    .goto 1413/1,-2009.03,-1127.84,50,0
     .goto 1413/1,-2001.94,-965.69,50,0
     >>Kill |cRXP_ENEMY_Kolkar|r around the oasis. Loot them for their |cRXP_LOOT_Bracers|r
     >>|cRXP_WARN_Feel free to skip this quest if you haven't had many drops yet so far|r
@@ -2564,7 +2519,7 @@ RXPGuides.RegisterGuide([[
 #group Peon Journey - 1-60 Speed (no Dungeons)
 #subgroup Levels 01-20
 --#groupid RXP-SRGCE-H1
-#next Peon Journey - 1-60 Speed (no Dungeons)\22-24 Stonetalon/Barrens
+#next Peon Journey - 1-60 Speed (no Dungeons)\22-25 Stonetalon/Barrens
 
 
 step
@@ -2641,8 +2596,6 @@ step
     .target Xen'Zilla
 step << Priest/Mage/Warlock
     #completewith next
-    .goto 1442/1,-103.64,40.10,100,0
-    .goto 1442/1,74.11,185.32,100,0
     .goto 1442/1,244.05,262.50,100,0
     >>Kill every |cRXP_ENEMY_Deepmoss Creeper|r you see
     .complete 6461,1 --Kill Deepmoss Creeper (x10)
@@ -2687,8 +2640,6 @@ step << Warlock/Priest/Mage
     .mob Deepmoss Creeper
     .group 0 << Priest/Mage
 step << !Warlock
-    .goto 1442/1,-44.56,84.05,80,0
-    .goto 1442/1,245.51,255.01,80,0
     .goto 1442/1,392.01,445.17,40,0
     .goto 1442/1,560.49,440.94
     >>Kill |cRXP_ENEMY_Deepmoss Creepers|r
@@ -2697,7 +2648,6 @@ step << !Warlock
     .mob Deepmoss Creeper
 step
     #completewith next
-    .goto 1442/1,735.8,925.8,50,0
     .goto 1442/1,806.12,929.05
     .subzone 460 >>Travel to Sun Rock Retreat
 step
@@ -3546,7 +3496,6 @@ step << Shaman
     .goto 1413/1,-2400.18,-2398.01,0
     .goto 1413/1,-2363.70,-2537.19,0
     .goto 1413/1,-1899.59,-2624.34,80,0
-    .goto 1413/1,-2016.12,-2650.02,80,0
     .goto 1413/1,-2363.70,-2537.19,80,0
     .goto 1413/1,-2400.18,-2398.01,80,0
     >>Kill |cRXP_ENEMY_Owatanka|r. Loot him for |T133723:0|t[|cRXP_LOOT_Owatanka's Tailspike|r]
@@ -3593,7 +3542,6 @@ step
     .goto 1413/1,-2400.18,-2398.01,0
     .goto 1413/1,-2363.70,-2537.19,0
     .goto 1413/1,-1899.59,-2624.34,80,0
-    .goto 1413/1,-2016.12,-2650.02,80,0
     .goto 1413/1,-2363.70,-2537.19,80,0
     .goto 1413/1,-2400.18,-2398.01,80,0
     >>Kill |cRXP_ENEMY_Owatanka|r. Loot him for |T133723:0|t[|cRXP_LOOT_Owatanka's Tailspike|r]
@@ -3752,7 +3700,6 @@ step << Warrior
     .target Torm Ragetotem
 step
     #completewith next
-    .goto 1456/1,222.96,-1079.42,40,0
     .goto 1456/1,219.09,-1051.44,10 >> Travel to the Spirit Rise and enter the pools of vision
 step
     #sticky
@@ -4147,8 +4094,6 @@ step
 step
     #completewith next
     .goto 1413/1,-1778.100,684.200,25,0
-    .goto 1413/1,-1741.700,721.400,25,0
-    .goto 1413/1,-1643.900,786.000,25,0
     .goto 1413/1,-1605.300,818.300,20 >>Travel up the mountain
 step
     .goto 1413/1,-1635.400,838.900
@@ -4168,7 +4113,6 @@ step
     #completewith next
     .goto 1413/1,-1736.900,650.300,25,0
     .goto 1413/1,-1741.700,721.400,25,0
-    .goto 1413/1,-1643.900,786.000,25,0
     .goto 1413/1,-1605.300,818.300,20 >>Travel up the mountain
 step
     .goto 1413/1,-1635.500,838.900
@@ -4217,8 +4161,6 @@ step << Hunter
     .accept 6544 >> Accept Torek's Assault
     .target Torek
 step << Hunter
-    .goto 1440/1,-2110.61,1809.320,60,0
-    .goto 1440/1,-2052.37,1776.27,20,0
     .goto 1440/1,-2006.81,1777.42,10,0
     .goto 1440/1,-2037.38,1777.04
     >>Follow |cRXP_FRIENDLY_Torek|r
@@ -4342,8 +4284,6 @@ step
     .target Seereth Stonebreak
 step
     #completewith BloodFeedersTI
-    .goto 1442/1,-786.33,-294.97,60,0
-    .goto 1442/1,-665.72,-280.97,40,0
     .goto 1442/1,-522.63,-294.32,40 >> Follow the path on the left upward
 step
     .goto 1442/1,-394.20,-272.50
@@ -4375,7 +4315,6 @@ step << skip
     .link https://www.youtube.com/watch?v=cp2YI86AO4Y&ab >> |cRXP_WARN_CLICK HERE for an example|r
 step << skip
     #completewith ElderCroneTurnin
-    .goto 1456/1,-48.84,-1037.94,20,0
     .goto 1456/1,-13.04,-1107.95,40 >> Take the lift up to Thunder Bluff
 step << Hunter
     .goto 1442/1,360.76,451.690
@@ -4398,8 +4337,6 @@ step
 step
     #completewith next
     .goto 1442/1,834.44,908.21,30,0
-    .goto 1442/1,856.91,874.67,30,0
-    .goto 1442/1,896.46,836.57,30,0
     .goto 1442/1,940.41,831.04,30 >> Run up the path to the right
 step
     #label Tsunaman1
@@ -4447,25 +4384,7 @@ step
     .target Ziz Fizziks
 step
     .line Stonetalon Mountains,70.82,55.25,70.52,56.22,69.76,56.70,68.52,56.04,67.77,55.97,66.94,56.25,66.41,56.31,65.74,57.20,65.14,57.02,64.37,56.47,63.72,56.80,62.99,56.25,62.32,56.11,61.58,55.10,61.10,54.68,60.98,54.06,59.81,53.51,59.66,52.14,60.33,51.68
-    .goto 1442/1,265.54,1213.0,80,0
     .goto 1442/1,299.72,1233.84,80,0
-    .goto 1442/1,332.44,1218.86,80,0
-    .goto 1442/1,325.11,1174.25,80,0
-    .goto 1442/1,267.98,1156.34,80,0
-    .goto 1442/1,262.12,1136.15,80,0
-    .goto 1442/1,238.68,1122.47,80,0
-    .goto 1442/1,202.54,1089.58,80,0
-    .goto 1442/1,169.82,1085.03,80,0
-    .goto 1442/1,134.17,1067.12,80,0
-    .goto 1442/1,102.43,1077.86,80,0
-    .goto 1442/1,64.83,1059.95,80,0
-    .goto 1442/1,35.53,1054.09,80,0
-    .goto 1442/1,2.81,1083.07,80,0
-    .goto 1442/1,-23.07,1085.03,80,0
-    .goto 1442/1,-63.6,1094.14,80,0
-    .goto 1442/1,-100.23,1091.86,80,0
-    .goto 1442/1,-160.78,1070.37,80,0
-    .goto 1442/1,-197.89,1086.0,80,0
     .goto 1442/1,-212.54,1117.59,80,0
     .goto 1442/1,332.44,1218.86,80,0
     .goto 1442/1,-202.900,1088.600
@@ -4584,7 +4503,6 @@ step
     .isQuestComplete 98252
 step
 	#completewith ZoramFP
-    .goto 1440/1,-268.74,2612.28,50,0
     .goto 1440/1,637.2,3406.79,50,0
     .goto 1440/1,1010.31,3355.28,80 >>Travel toward the Zoram'gar Outpost
     >>|cRXP_WARN_Make sure to avoid Astranaar guards en route. Follow the waypoint for safety|r

@@ -78,7 +78,6 @@ step
     .goto 1439/1,421.88,5804.16
     .complete 2118,1 --Rabid Thistle Bear Captured (1)
 step
-    .goto 1439/1,543.71,5962.67,150,0
     .goto 1439/1,577.12,6393.66
     >> Kill Crawlers along the coast
     .complete 983,1 --Crawler Leg (6)
@@ -434,7 +433,6 @@ step
      >> Kill Reef Crawlers along the coast, don't go out of your way to complete this quest - Dont kill mobs 4 levels or more above
     .complete 1138,1 --Fine Crab Chunks (6)
 step
-    .goto 1439/1,-423.72,7277.04,25,0
     .goto 1439/1,-417.83,7262.19
     .turnin 1002 >> Turn in Buzzbox 323
     .accept 1003 >> Accept Buzzbox 525
@@ -781,11 +779,9 @@ step << Gnome
 step << Gnome
     #label FlyAndy
     >>Run into Stormwind and get the Flight Path
-    .goto 1453/0,606.4,-8812.0,50,0
     .goto 1453/0,490.12,-8835.76
     .fp Stormwind City >> Get the Stormwind City flight path
 step << Gnome
-    .goto 1453/0,493.08,-8867.22,12,0
     .goto 1453/0,507.6,-8885.59,18 >> Drop down to the small ledge by running into the white wall. Be careful. Run along it toward the exit of Stormwind
 step
     >> Run into the upstairs of the Goldshire Inn
@@ -884,12 +880,7 @@ step
     .accept 3741 >>Accept Hilary's Necklace
 step
     >>Look for Hilary's Necklace underwater. It's in a brown patch of dirt
-    .goto 1433/0,-2174.32,-9386.56,90,0
-    .goto 1433/0,-2147.41,-9308.08,90,0
-    .goto 1433/0,-2090.96,-9373.82,90,0
     .goto 1433/0,-1986.76,-9324.30,90,0
-    .goto 1433/0,-2246.40,-9359.92,90,0
-    .goto 1433/0,-2309.57,-9376.28,90,0
     .goto 1433/0,-2397.70,-9363.97,90,0
     .complete 3741,1 --Hilary's Necklace (1)
 step
@@ -998,10 +989,8 @@ step
     >>AoE the gnolls in the area. Refer to the AoE video if needed
     >>Deadzone the Poachers during the AoE pull so you don't get shot
     .goto 1433/0,-2211.45,-9793.71,50,0
-    .goto 1433/0,-2321.94,-9776.63,50,0
     .goto 1433/0,-2513.84,-9604.61,50,0
     .goto 1433/0,-2211.45,-9793.71,50,0
-    .goto 1433/0,-2321.94,-9776.63,50,0
     .goto 1433/0,-2513.84,-9604.61,50,0
     .complete 246,1 --Redridge Mongrel (10)
     .complete 246,2 --Redridge Poacher (6)
@@ -1116,7 +1105,6 @@ step
     >>Kill the nicely stacked groups of Orcs. Loot them to finish off the axes
     >>If you get unlucky after clearing the close groups, you have another opportunity later
     .goto 1433/0,-2375.13,-9228.73,50,0
-    .goto 1433/0,-2401.83,-9180.95,50,0
     .goto 1433/0,-2449.15,-9161.70,50,0
     .complete 20,1 --Blackrock Axe (10)
 step

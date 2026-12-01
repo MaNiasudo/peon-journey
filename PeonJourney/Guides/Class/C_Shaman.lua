@@ -43,7 +43,7 @@ step
     .accept 94467 >>Accept Call of Fire
     .target Braldir Ashmantle
 step
-    .goto 2521,50.99,85.11
+    .goto 2521,50.3,85.03
     >>Collect |cRXP_LOOT_[Glowing Ember]|r from |cRXP_ENEMY_Manifestation of Flames|r
     *Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
     .complete 94467,1 --Call of Fire
@@ -108,7 +108,7 @@ step
     .accept 94467 >>Accept Call of Fire
     .target Braldir Ashmantle
 step
-    .goto 2521,50.99,85.11
+    .goto 2521,50.3,85.03
     >>Collect |cRXP_LOOT_[Glowing Ember]|r from |cRXP_ENEMY_Manifestation of Flames|r
     *Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
     .complete 94467,1 --Call of Fire
@@ -202,7 +202,7 @@ step
     .accept 96135 >>Accept Heed My Call
     .target Veyric Thunderhame
 step
-    .goto 1441,37.18,40.39
+    .goto 1441,36.71,39.17
     >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
     *Use the Twisted Totems to put an end to the quilboar ritual.
     .complete 96135,1 --Heed My Call
@@ -361,7 +361,7 @@ step
     .accept 94494 >>Accept Call of Water
     .target Eldrun Stormbreaker
 step
-    .goto 1432,41.76,19.05
+    .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 94494 >>Turn in Call of Water
     .accept 94495 >>Accept Call of Water
@@ -403,7 +403,7 @@ step
     .accept 94501 >>Accept Call of Water
     .target Hervdana Saegrund
 step
-    .goto 1432,41.76,19.05
+    .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 94501 >>Turn in Call of Water
     .accept 94502 >>Accept Call of Water
@@ -440,7 +440,7 @@ step
     .accept 94494 >>Accept Call of Water
     .target Eldrun Stormbreaker
 step
-    .goto 1432,41.76,19.05
+    .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 94494 >>Turn in Call of Water
     .accept 94495 >>Accept Call of Water
@@ -482,7 +482,7 @@ step
     .accept 94501 >>Accept Call of Water
     .target Hervdana Saegrund
 step
-    .goto 1432,41.76,19.05
+    .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 94501 >>Turn in Call of Water
     .accept 94502 >>Accept Call of Water
@@ -634,7 +634,7 @@ step
     .accept 1526 >>Accept Call of Fire
     .target Telf Joolam
 step
-    .goto 2521,50.99,85.11
+    .goto 2521,50.3,85.03
     >>Collect |cRXP_LOOT_[Glowing Ember]|r from |cRXP_ENEMY_Manifestation of Flames|r
     *Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
     .complete 1526,1 --Call of Fire
@@ -672,6 +672,7 @@ step
     .goto 1411,54.42,42.59
     >>Talk to |cRXP_FRIENDLY_Swart|r
     .accept 2983 >>Accept Call of Fire
+    .accept 98517 >>Accept Call of Fire << Skyborne
     .target Swart
 step
     .goto 1413,56.03,19.89
@@ -680,51 +681,9 @@ step
     .accept 1524 >>Accept Call of Fire
     .target Kranal Fiss
 step
-    .goto 1411,38.55,58.96
-    >>Talk to |cRXP_FRIENDLY_Telf Joolam|r
-    .turnin 1524 >>Turn in Call of Fire
-    .accept 1525 >>Accept Call of Fire
-    .target Telf Joolam
-step
-    .goto 1412,47.4,62.54
-    >>Talk to |cRXP_FRIENDLY_Narm Skychaser|r
-    .accept 2984 >>Accept Call of Fire
-    .target Narm Skychaser
-step
-    .goto 1413,56.03,19.89
-    >>Talk to |cRXP_FRIENDLY_Kranal Fiss|r
-    .turnin 2984 >>Turn in Call of Fire
-    .target Kranal Fiss
-step
-    .goto 1413,59.14,25.06
-    >>Collect |cRXP_LOOT_[Fire Tar]|r from |cRXP_ENEMY_Tunnel Rat Geomancer|r, |cRXP_ENEMY_Razormane Seer|r, |cRXP_ENEMY_Razormane Geomancer|r
-    *Bring 1 Fire Tar and 1 Reagent Pouch to Telf Joolam in Durotar.
-    .complete 1525,1 --Call of Fire
-    .mob Tunnel Rat Geomancer
-    .mob Razormane Seer
-step
-    .goto 1454,37.96,37.73
-    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
-    .accept 1522 >>Accept Call of Fire
-    .target Searn Firewarder
-step
-    .goto 1413,56.03,19.89
-    >>Talk to |cRXP_FRIENDLY_Kranal Fiss|r
-    .turnin 1522 >>Turn in Call of Fire
-    .target Kranal Fiss
-step
-    .goto 1456,21.99,18.8
-    >>Talk to |cRXP_FRIENDLY_Beram Skychaser|r
-    .accept 1523 >>Accept Call of Fire
-    .target Beram Skychaser
-step
-    .goto 1413,56.03,19.89
-    >>Talk to |cRXP_FRIENDLY_Kranal Fiss|r
-    .turnin 1523 >>Turn in Call of Fire
-    .target Kranal Fiss
-step
     .goto 2521,58.31,78.51
     >>Talk to |cRXP_FRIENDLY_Sessaria Skystride|r
+    .turnin 98517 >>Turn in Call of Fire << Skyborne
     .accept 97243 >>Accept Call of Fire << Skyborne
     .target Sessaria Skystride
 step
@@ -775,6 +734,49 @@ step
     .turnin 97257 >>Turn in Call of Fire
     .target Sessaria Skystride
 step
+    .goto 1411,38.55,58.96
+    >>Talk to |cRXP_FRIENDLY_Telf Joolam|r
+    .turnin 1524 >>Turn in Call of Fire
+    .accept 1525 >>Accept Call of Fire
+    .target Telf Joolam
+step
+    .goto 1412,47.4,62.54
+    >>Talk to |cRXP_FRIENDLY_Narm Skychaser|r
+    .accept 2984 >>Accept Call of Fire
+    .target Narm Skychaser
+step
+    .goto 1413,56.03,19.89
+    >>Talk to |cRXP_FRIENDLY_Kranal Fiss|r
+    .turnin 2984 >>Turn in Call of Fire
+    .target Kranal Fiss
+step
+    .goto 1413,59.14,25.06
+    >>Collect |cRXP_LOOT_[Fire Tar]|r from |cRXP_ENEMY_Tunnel Rat Geomancer|r, |cRXP_ENEMY_Razormane Seer|r, |cRXP_ENEMY_Razormane Geomancer|r
+    *Bring 1 Fire Tar and 1 Reagent Pouch to Telf Joolam in Durotar.
+    .complete 1525,1 --Call of Fire
+    .mob Tunnel Rat Geomancer
+    .mob Razormane Seer
+step
+    .goto 1454,37.96,37.73
+    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
+    .accept 1522 >>Accept Call of Fire
+    .target Searn Firewarder
+step
+    .goto 1413,56.03,19.89
+    >>Talk to |cRXP_FRIENDLY_Kranal Fiss|r
+    .turnin 1522 >>Turn in Call of Fire
+    .target Kranal Fiss
+step
+    .goto 1456,21.99,18.8
+    >>Talk to |cRXP_FRIENDLY_Beram Skychaser|r
+    .accept 1523 >>Accept Call of Fire
+    .target Beram Skychaser
+step
+    .goto 1413,56.03,19.89
+    >>Talk to |cRXP_FRIENDLY_Kranal Fiss|r
+    .turnin 1523 >>Turn in Call of Fire
+    .target Kranal Fiss
+step
     .goto 1432,34.01,85.01
     >>Collect |cRXP_LOOT_[Reagent Pouch]|r from |cRXP_ENEMY_Stonesplinter Seer|r
     *Bring 1 Fire Tar and 1 Reagent Pouch to Telf Joolam in Durotar.
@@ -787,7 +789,7 @@ step
     .accept 1526 >>Accept Call of Fire
     .target Telf Joolam
 step
-    .goto 2521,50.99,85.11
+    .goto 2521,50.3,85.03
     >>Collect |cRXP_LOOT_[Glowing Ember]|r from |cRXP_ENEMY_Manifestation of Flames|r
     *Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
     .complete 1526,1 --Call of Fire
@@ -895,7 +897,7 @@ step
     .accept 79366 >>Accept Heed My Call
     .target Rau Cliffrunner
 step
-    .goto 1441,37.18,40.39
+    .goto 1441,36.71,39.17
     >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
     *Use the Twisted Totems to put an end to the quilboar ritual.
     .complete 79366,1 --Heed My Call
@@ -1017,7 +1019,7 @@ step
     +|cRXP_WARN_MUST DO: shaman starter|r. Click to start.
     *Reward: Leads to Call of Earth (Zephras Isle) with Windshaper Boro
 step
-    .goto 2521,42.82,23.39
+    .goto 2521,42.82,23.36
     >>Talk to |cRXP_FRIENDLY_Ailee Farheart|r
     .accept 92460 >>Accept Coming of Age
     .target Ailee Farheart
@@ -1028,7 +1030,7 @@ step
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
 step
-    .goto 2521,43.23,25.16
+    .goto 2521,42.71,25.7
     >>Kill |cRXP_ENEMY_Juvenile Vuldren|r
     *Slay 8 Vuldren Juveniles in Thendal Grove.
     .complete 92461,1 --Harmony in Balance
@@ -1082,6 +1084,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1517 >>Turn in Call of Earth
     .accept 1518 >>Accept Call of Earth
+    .accept 1521 >>Accept Call of Earth
     .target Minor Manifestation of Earth
 step
     .goto 1411,42.4,69.17
@@ -1091,19 +1094,14 @@ step
 step
     .goto 1412,44.35,76.77
     >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
+    .turnin 1521 >>Turn in Call of Earth
     .accept 1520 >>Accept Call of Earth
     .target Seer Ravenfeather
 step
     .goto 1411,44.03,76.2
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1520 >>Turn in Call of Earth
-    .accept 1521 >>Accept Call of Earth
     .target Minor Manifestation of Earth
-step
-    .goto 1412,44.35,76.77
-    >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
-    .turnin 1521 >>Turn in Call of Earth
-    .target Seer Ravenfeather
 step
     .goto 2521,42.79,23.58
     >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
@@ -1122,7 +1120,7 @@ step
     .turnin 92468 >>Turn in Call of Earth
     .target Windshaper Boro
 step
-    .goto 2521,35.42,33.74
+    .goto 2521,35.08,33.41
     >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
     *Bring a Signet of Akir to Windshaper Boro.
     .complete 92466,1 --Call of Earth
@@ -1171,6 +1169,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1517 >>Turn in Call of Earth
     .accept 1518 >>Accept Call of Earth
+    .accept 1521 >>Accept Call of Earth
     .target Minor Manifestation of Earth
 step
     .goto 1411,42.4,69.17
@@ -1180,7 +1179,9 @@ step
 step
     .goto 1412,44.35,76.77
     >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
+    .turnin 1521 >>Turn in Call of Earth
     .accept 1519 >>Accept Call of Earth << Tauren
+    .accept 1520 >>Accept Call of Earth
     .target Seer Ravenfeather
 step
     .goto 1412,62.17,78.12
@@ -1192,19 +1193,12 @@ step
     .goto 1412,44.35,76.77
     >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
     .turnin 1519 >>Turn in Call of Earth << Tauren
-    .accept 1520 >>Accept Call of Earth
     .target Seer Ravenfeather
 step
     .goto 1411,44.03,76.2
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1520 >>Turn in Call of Earth
-    .accept 1521 >>Accept Call of Earth
     .target Minor Manifestation of Earth
-step
-    .goto 1412,44.35,76.77
-    >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
-    .turnin 1521 >>Turn in Call of Earth
-    .target Seer Ravenfeather
 step
     .goto 2521,42.79,23.58
     >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
@@ -1223,7 +1217,7 @@ step
     .turnin 92468 >>Turn in Call of Earth
     .target Windshaper Boro
 step
-    .goto 2521,35.42,33.74
+    .goto 2521,35.08,33.41
     >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
     *Bring a Signet of Akir to Windshaper Boro.
     .complete 92466,1 --Call of Earth
@@ -1462,7 +1456,7 @@ step
     .accept 79366 >>Accept Heed My Call
     .target Rau Cliffrunner
 step
-    .goto 1441,37.18,40.39
+    .goto 1441,36.71,39.17
     >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
     *Use the Twisted Totems to put an end to the quilboar ritual.
     .complete 79366,1 --Heed My Call
@@ -1496,7 +1490,7 @@ step
     *Reward: Air Totem (no spell) and opens The Tempest's Weapons; Horde: Searn Firewarder / Xanis Flameweaver to Prate Cloudseer; Dwarf: Eldrun Stormbreaker to Veyric Thunderhame
     *|cff40ff40GOOD|r [Rage of the Storm]: Two-Hand Mace, 35.56 DPS, +16 Strength, +15 Stamina - rare ilvl 40 2H at req 30 for enhancement shaman; Stormstrike bonus needs the level 40 talent. json reqlevel 30 (jsonEquip says 1)
 step
-    .goto 1412,33.37,22.57
+    .goto 1412,33.38,22.57
     >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
     .accept 96136 >>Accept Call of Air << Skyborne
     .target Alaana Stormwalker
@@ -1588,7 +1582,7 @@ step
     .accept 79366 >>Accept Heed My Call
     .target Rau Cliffrunner
 step
-    .goto 1441,37.18,40.39
+    .goto 1441,36.71,39.17
     >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
     *Use the Twisted Totems to put an end to the quilboar ritual.
     .complete 79366,1 --Heed My Call

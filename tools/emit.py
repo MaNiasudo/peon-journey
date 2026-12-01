@@ -1,5 +1,38 @@
 """Render router steps as RXP guide text."""
+import math
+
 from router import fmt
+
+# cave / cliff-path regions (data/research/entrances.json, loaded by the route generator): ui -> [dict(entrance,
+# inside, radius, path, name)]. A step that goes into a region gets hidden waypoints through its entrance first, and
+# one that leaves it gets them in reverse, so the arrow walks the real path instead of pointing through the rock.
+PATHS = {}
+PATH_RADIUS = 20   # yards: close enough to count a waypoint as passed
+
+
+def region(loc):
+    if not loc:
+        return None
+    for e in PATHS.get(loc[0], ()):
+        if math.hypot(loc[1] - e["inside"][0], loc[2] - e["inside"][1]) <= e["radius"] + 0.5:
+            return e
+    return None
+
+
+def approach(prev, loc):
+    """hidden .goto lines from prev to loc through cave / cliff entrances"""
+    if not loc:
+        return []
+    r_old, r_new = region(prev), region(loc)
+    if r_old is r_new:
+        return []
+    pts = []
+    if r_old:
+        pts += [(r_old["ui"], p) for p in list(reversed(r_old["path"])) + [r_old["entrance"]]]
+    if r_new:
+        pts += [(r_new["ui"], p) for p in [r_new["entrance"]] + list(r_new["path"])]
+    return [f"    .goto {ui},{fmt(round(p[0], 2))},{fmt(round(p[1], 2))},{PATH_RADIUS},0" for ui, p in pts
+            if math.hypot(p[0] - loc[1], p[1] - loc[2]) > 0.8 or ui != loc[0]]
 
 COLORS = {"npc": "RXP_FRIENDLY_", "object": "RXP_PICK_", "item": "RXP_LOOT_", "enemy": "RXP_ENEMY_"}
 
@@ -31,8 +64,41 @@ RACE_TOKENS = [(1, "Human"), (4, "Dwarf"), (8, "NightElf"), (64, "Gnome"), (2 **
 
 
 class Emitter:
-    def __init__(self, db):
+    """safe=True (routes and dungeon guides): the guide copes with a player who skipped part of it or started it
+    late. An accept waits for its prerequisite (.accept q,2,p or .isQuestTurnedIn), .complete/.turnin use the
+    negative quest id (RestedXP skips the element when the quest is not in the log), and an accept step can carry
+    .maxlevel (skipped once the quest is not worth doing at your level)."""
+
+    def __init__(self, db, faction=None, safe=False):
         self.db = db
+        self.faction = faction
+        self.safe = safe
+        self.maxlevel = {}   # quest -> highest level the accept step is still shown at (set per render call)
+        self.last = None     # where the last rendered step left you (for cave entrances across render calls)
+        self._merged = False
+
+    def qid(self, q):
+        return f"-{q}" if self.safe else f"{q}"
+
+    def guard(self, q):
+        """(element suffix, step lines) that hold an accept back until its prerequisites are turned in"""
+        if not self.safe:
+            return "", []
+        db = self.db
+
+        def ok(p):
+            return p in db.Q and (self.faction is None or db.available_for(p, self.faction))
+        group, single = db.prereqs(q)
+        group = [p for p in group if ok(p)]
+        single = [p for p in single if ok(p)]
+        if len(group) == 1 and not single:
+            return f",2,{group[0]}", []
+        if not group and len(single) == 1:
+            return f",2,{single[0]}", []
+        lines = [f"    .isQuestTurnedIn {p}" for p in group]
+        if single:
+            lines.append("    .isQuestTurnedIn " + ",".join(str(p) for p in single))
+        return "", lines
 
     def rtag(self, q):
         """' << Orc/Troll' when only some races of the faction can take the quest"""
@@ -66,13 +132,23 @@ class Emitter:
         return [], []
 
     def accept(self, st, info):
-        out = ["step"]
-        out += goto(st["loc"])
-        talk, extra = self.giver_line(st["giver"])
-        out += talk
+        # one step per (level cap, step guards): .maxlevel and .isQuestTurnedIn act on the whole step
+        parts = {}
         for q in st["quests"]:
-            out.append(f"    .accept {q} >>Accept {lua_safe(info[q]['name'])}{self.rtag(q)}")
-        out += extra
+            suffix, lines = self.guard(q)
+            parts.setdefault((self.maxlevel.get(q), tuple(lines)), []).append((q, suffix))
+        out = []
+        for (cap, lines), qs in parts.items():
+            out.append("step")
+            out += goto(st["loc"])
+            talk, extra = self.giver_line(st["giver"])
+            out += talk
+            for q, suffix in qs:
+                out.append(f"    .accept {q}{suffix} >>Accept {lua_safe(info[q]['name'])}{self.rtag(q)}")
+            out += extra
+            out += list(lines)
+            if cap:
+                out.append(f"    .maxlevel {cap}")
         return out
 
     def turnin(self, st, info):
@@ -81,7 +157,7 @@ class Emitter:
         talk, extra = self.giver_line(st["giver"])
         out += talk
         for q in st["quests"]:
-            out.append(f"    .turnin {q} >>Turn in {lua_safe(info[q]['name'])}{self.rtag(q)}")
+            out.append(f"    .turnin {self.qid(q)} >>Turn in {lua_safe(info[q]['name'])}{self.rtag(q)}")
         out += [e for e in extra if not e.startswith("    .use") and not e.startswith("    .mob")]
         return out
 
@@ -139,7 +215,7 @@ class Emitter:
             allobjs = info[q]["objs"]
             for o in objs:
                 idx = allobjs.index(o) + 1
-                completes.append(f"    .complete {q},{idx}{self.rtag(q)} --{lua_safe(info[q]['name'])}")
+                completes.append(f"    .complete {self.qid(q)},{idx}{self.rtag(q)} --{lua_safe(info[q]['name'])}")
         out += completes
         for m in dict.fromkeys(mobs):
             out.append(f"    .mob {m}")
@@ -152,26 +228,95 @@ class Emitter:
         talk, extra = self.giver_line(st["giver"])
         out += talk
         for q in st["quests"]:
-            out.append(f"    .turnin {q} >>Turn in {lua_safe(info[q]['name'])}{self.rtag(q)}")
+            out.append(f"    .turnin {self.qid(q)} >>Turn in {lua_safe(info[q]['name'])}{self.rtag(q)}")
         for q in nxt["quests"]:
             out.append(f"    .accept {q} >>Accept {lua_safe(info[q]['name'])}{self.rtag(q)}")
         out += [e for e in extra if e.startswith("    .target")]
         return out
 
-    def render(self, steps, info):
+    # ------------------------------------------------------------ travel steps (tools/travel.py)
+    def fly(self, st, info):
+        out = ["step"] + goto(st["loc"])
+        npc = lua_safe(st["npc"]) if st.get("npc") else None
+        out.append(f"    >>Talk to {c('npc', npc)}" if npc else "    >>Talk to the flight master")
+        out.append(f"    .fly {lua_safe(st['dest'])} >>Fly to {lua_safe(st['dest'])}")
+        if npc:
+            out.append(f"    .target {npc}")
+        return out + st.get("extra", [])
+
+    def boat(self, st, info):
+        what = "zeppelin" if st["kind"] == "zeppelin" else "boat"
+        tip = (" (the zeppelin master on each platform says where it goes)" if what == "zeppelin"
+               else " (wait on the pier for the right one)")
+        return ["step"] + goto(st["loc"]) + [
+            f"    >>Take the {what} from {lua_safe(st['src'])} to {lua_safe(st['dest'])}{tip}",
+            f"    .zone {st['to'][0]} >>Ride to {lua_safe(st['dest'])}"] + st.get("extra", [])
+
+    def hs(self, st, info):
+        out = ["step"]
+        if st.get("optional"):
+            out.append("    #completewith next")
+            out.append(f"    .hs >>Hearth to {lua_safe(st['dest'])}: faster than walking back. Hearthstone on "
+                       "cooldown? Walk.")
+        else:
+            out.append(f"    .hs >>Hearth to {lua_safe(st['dest'])}")
+        return out + st.get("extra", [])
+
+    def home(self, st, info):
+        npc = lua_safe(st["npc"]) if st.get("npc") else None
+        out = ["step"] + goto(st["loc"])
+        out.append(f"    >>Talk to {c('npc', npc)}" if npc else "    >>Talk to the innkeeper")
+        out.append(f"    .home >>Set your Hearthstone to {lua_safe(st['dest'])}: this zone's quests bring you back here")
+        if npc:
+            out.append(f"    .target {npc}")
+        return out + st.get("extra", [])
+
+    def deathskip(self, st, info):
+        why = "next to the hand-in" if st.get("loc") is None and not st.get("travel") else "on your way"
+        return ["step", "    #softcore", "    #completewith next",
+                f"    .deathskip >>Faster: die on purpose and resurrect at the Spirit Healer by {lua_safe(st['dest'])}, "
+                f"{why} (resurrection sickness for a few minutes). Or walk."] + st.get("extra", [])
+
+    def render(self, steps, info, maxlevel=None, prev=None):
+        self.maxlevel = maxlevel or {}
         out = []
         i = 0
         while i < len(steps):
             st = steps[i]
             nxt = steps[i + 1] if i + 1 < len(steps) else None
+            if self.safe and st.get("loc") and st["type"] in ("accept", "turnin", "obj"):
+                way = approach(prev, st["loc"])
+                if way:
+                    start = len(out)
+                    out += self._one(st, nxt, info)
+                    out[start + 1:start + 1] = way
+                    i += 2 if self._merged else 1
+                    prev = st["loc"]
+                    self.last = prev
+                    continue
+            if st.get("loc"):
+                prev = st["loc"]
+            if st.get("to"):
+                prev = st["to"]
+            # one step for "turn in X, accept Y" at the same giver, unless Y is guarded or level capped: those
+            # conditions are checked when the step starts, before X is turned in
             if st["type"] == "turnin" and nxt and nxt["type"] == "accept" and nxt["giver"] == st["giver"] \
-                    and st["giver"][0] != "item":
+                    and st["giver"][0] != "item" \
+                    and not any(self.maxlevel.get(q) or self.guard(q) != ("", []) for q in nxt["quests"]):
                 out += self.merged(st, nxt, info)
                 i += 2
                 continue
             out += getattr(self, st["type"])(st, info)
             i += 1
+        self.last = prev
         return out
+
+    def _one(self, st, nxt, info):
+        """one step (or a merged turn-in + accept), the same choice render() makes"""
+        self._merged = bool(st["type"] == "turnin" and nxt and nxt["type"] == "accept" and nxt["giver"] == st["giver"]
+                            and st["giver"][0] != "item"
+                            and not any(self.maxlevel.get(q) or self.guard(q) != ("", []) for q in nxt["quests"]))
+        return self.merged(st, nxt, info) if self._merged else getattr(self, st["type"])(st, info)
 
 
 def guide(header, body):

@@ -19,15 +19,23 @@ class, profession and gold guides, the planner and the look are Peon Journey's o
 | **1-60 Speed (with Dungeons)** | The fastest way to 60 in our model: the best-XP quests, one visit per zone, and only the dungeons worth the trip. Ends at 60 |
 | **1-60 Speed (no Dungeons)** | The fastest solo questing to 60: weak quests and zones are skipped |
 | **1-60 Full Journey** | Everything: every zone, every dungeon and wing with its pre-quests, in level order and continent blocks, a second visit when a zone's higher quests come into level, Mount Hyjal last |
-| **Dungeon Quests Only** | All 28 dungeons (19 classic + 9 new Forever ones); Scarlet Monastery, Dire Maul, Blackrock Spire and Stratholme split into their wings. Pick any, at any level |
+| **Dungeon Quests Only** | All 28 dungeons (19 classic + 9 new Forever ones); Scarlet Monastery, Dire Maul, Blackrock Spire and Stratholme split into their wings. Pick any, at any level. In the 1-60 routes, Scarlet Monastery Library, Armory and Cathedral are one session at a level that suits all three |
 | **Class Quests** | Class quests worth doing: reward items with their Forever stats, must-do ability quests, level 60 chains |
 | **Attunements** | Onyxia (with Forever's new Horde quest Blood and Thunder), Molten Core and Blackwing Lair (not open yet), and the dungeon keys: UBRS, Scholomance, BRD, Dire Maul, Dalaran Sewer Key, Scepter of Celebras, Krol'dok, Mallet of Zul'Farrak, plus which keys drop where |
 | **Professions** | 1-300 for all 12 professions, with Forever's recipe changes, trainer waypoints and gathering loop routes |
 | **Gold** | The weekly "In Demand" quest, writs and crates, farm spots at 60 |
 
-Estimated play time from level 21 in our model (not measured in game): Speed (with Dungeons) about 82-84 hours,
-Speed (no Dungeons) about 87-89 hours, Full Journey about 240-250 hours. `data/route_report.txt` has the leg-by-leg numbers.
+Estimated play time from level 21 in our model (not measured in game): Speed (with Dungeons) about 87-97 hours,
+Speed (no Dungeons) about 90-98 hours, Full Journey about 250-256 hours. Since 2.2.0 the model counts real travel
+(distances, flights, boats), so these are higher than the 2.1 numbers. `data/route_report.txt` has the leg-by-leg numbers.
 
+- **It adapts in game (2.2.0):** a quest is skipped when it would be gray (or, on the Speed routes, no longer worth the
+  time) at your level; a whole zone is skipped when you out-level it, except quests that open a later zone; a quest whose
+  earlier part you never did is skipped, and so are its kill and hand-in steps. Start a route at any level.
+- **Travel (2.2.0):** between zones the guide plans the trip with the flight paths you have, zeppelins, boats (including
+  Forever's new ones) and your hearthstone; it sets your hearthstone in a zone you keep coming back to, hearths you back,
+  suggests a death skip where the graveyard is next to where you go (normal realms only), and arrows go through cave
+  entrances and up cliff paths instead of through the rock.
 - Quest chains that start in a capital or another zone are included: their lead-in quests are done on the way in.
 - Where no quest beats killing mobs at your level, the Speed routes say "grind to N" (rare; none at the moment).
 
@@ -65,7 +73,11 @@ Speed (no Dungeons) about 87-89 hours, Full Journey about 240-250 hours. `data/r
 - **Professions, gold, class rewards:** collected from public Forever guides and item pages (Wowhead Forever, ConquestCapped,
   wow-professions, wow.gg and others, listed in `data/research/`).
 - **Checks before every release:** guide grammar against the engine's parser, every guide-to-guide link, no step that can never finish,
-  no hand-in before its pick-up, quest log never above 18, and the planner code run against a mocked WoW API.
+  no hand-in before its pick-up, no quest taken before its prerequisites (counting only what every race and class does in the
+  free 1-21 start), quest log never above 18, and the planner code run against a mocked WoW API.
+- **Travel data:** flight times and spirit healers from RestedXP's free Forever data; boat and zeppelin stops and the new
+  zones' map frames from the Forever client tables (wago.tools); cave and cliff-path entrances from open guide texts
+  (`data/research/entrances.json`, with sources).
 
 This is generated from data, not walked by hand. Expect some detours. Reports make it better.
 

@@ -4,7 +4,7 @@ local ADDON = ...
 local PJ = _G.PeonJourney or {}
 _G.PeonJourney = PJ
 
-PJ.version = "2.1.1"
+PJ.version = "2.2.0"
 PJ.tex = "Interface/AddOns/" .. ADDON .. "/Textures/"
 
 PJ.colors = {
@@ -54,8 +54,9 @@ local function ApplyTheme()
     local rxp = RXP()
     if not (rxp and rxp.RegisterTheme and rxp.settings and rxp.settings.profile) then return false end
     rxp:RegisterTheme(ThemeTable())
-    -- first run only: switch from the stock theme to ours. A later manual pick in RXP wins.
-    if not PeonJourneyDB.themeApplied and rxp.UsesDefaultTheme and rxp:UsesDefaultTheme() then
+    -- a stock RestedXP theme is showing (also after the engine reset it to "RXP Blue V2"): switch to ours. A theme
+    -- the player picked that is not a stock one wins; /pj theme off keeps the stock look.
+    if not PeonJourneyDB.themeOff and rxp.UsesDefaultTheme and rxp:UsesDefaultTheme() then
         rxp.settings.profile.activeTheme = THEME_NAME
         PeonJourneyDB.themeApplied = true
     end
@@ -208,6 +209,7 @@ boot:SetScript("OnEvent", function(self, event, arg1)
         C_Timer.After(1, function()
             if not ApplyTheme() then C_Timer.After(3, ApplyTheme) end
         end)
+        C_Timer.After(6, ApplyTheme)   -- the new guide window can come up after the first try
         if not PeonJourneyDB.welcomed then
             PeonJourneyDB.welcomed = true
             C_Timer.After(4, function()
@@ -223,15 +225,25 @@ SlashCmdList.PEONJOURNEY = function(msg)
     msg = strlower(strtrim(msg or ""))
     if msg == "theme" then
         PeonJourneyDB.themeApplied = nil
+        PeonJourneyDB.themeOff = nil
         local rxp = RXP()
         if rxp and rxp.settings then rxp.settings.profile.activeTheme = THEME_NAME end
         ApplyTheme()
         Print("theme applied.")
+    elseif msg == "theme off" then
+        PeonJourneyDB.themeOff = true
+        local rxp = RXP()
+        if rxp and rxp.settings then
+            rxp.settings.profile.activeTheme = "Default"
+            pcall(rxp.LoadActiveTheme, rxp)
+            if rxp.RenderFrame then pcall(rxp.RenderFrame) end
+        end
+        Print("stock RestedXP theme. /pj theme brings the Peon theme back.")
     elseif msg == "minimap" then
         PeonJourneyDB.hideMinimap = not PeonJourneyDB.hideMinimap
         if PJ.minimapButton then PJ.minimapButton:SetShown(not PeonJourneyDB.hideMinimap) end
     elseif msg == "help" then
-        Print("/pj - planner, /pj theme - re-apply the Peon theme, /pj minimap - toggle the minimap button")
+        Print("/pj - planner, /pj theme - re-apply the Peon theme (/pj theme off - stock look), /pj minimap - toggle the minimap button")
     else
         PJ.TogglePlanner()
     end

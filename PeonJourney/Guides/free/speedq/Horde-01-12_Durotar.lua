@@ -45,7 +45,6 @@ step << Warrior/Shaman
     .money >0.01
 step
     .goto 1411/1,-4198.05,-605.59,12,0 << !Warrior !Shaman
-    .goto 1411/1,-4198.58,-602.41,12,0 << Warrior/Shaman
     .goto 1411/1,-4186.42,-599.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gornek|r
     .turnin 4641 >>Turn in Your Place In The World
@@ -54,7 +53,6 @@ step
     .target Gornek
     --97279 not worth doing, bad xp loot quest, no followup
 step << Warrior/Shaman
-    .goto 1411/1,-4198.05,-605.59,10,0
     .goto 1411/1,-4230.31,-639.43 << Warrior
     .goto 1411/1,-4203.87,-623.92 << Shaman
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Frang|r << Warrior
@@ -66,8 +64,6 @@ step << Warrior/Shaman
 step << Warlock
     #softcore
     #completewith Nartok
-    .goto 1411/1,-4157.87,-601.36,12,0
-    .goto 1411/1,-4143.06,-594.31,12,0
     .goto 1411/1,-4120.86,-589.72,12,0
     .goto 1411/1,-4111.87,-607.00,12 >>Travel toward |cRXP_FRIENDLY_Nartok|r
     .money <0.01
@@ -75,7 +71,6 @@ step << Warlock
     #softcore
     #completewith next
     .goto 1411/1,-4157.87,-601.36,12,0
-    .goto 1411/1,-4143.06,-594.31,12,0
     .goto 1411/1,-4120.86,-589.72,12,0
     .goto 1411/1,-4107.11,-604.18,12 >>Travel toward |cRXP_FRIENDLY_Hraug|r
     .money >0.01
@@ -83,7 +78,6 @@ step << Warlock
     #hardcore
     #completewith next
     .goto 1411/1,-4157.87,-601.36,12,0
-    .goto 1411/1,-4143.06,-594.31,12,0
     .goto 1411/1,-4120.86,-589.72,12,0
     .goto 1411/1,-4107.11,-604.18,12 >>Travel toward |cRXP_FRIENDLY_Hraug|r
 step << Warlock
@@ -159,7 +153,6 @@ step << Warlock
     .mob Vile Familiar
 step
     #completewith Sarkoth
-    .goto 1411/1,-4266.26,-563.29,35,0 << !Warlock
     .goto 1411/1,-4283.18,-512.53,45,0 << !Warlock
     >>Kill |cRXP_ENEMY_Mottled Boars|r
     .complete 788,1 --Mottled Boar (10)
@@ -273,7 +266,6 @@ step << Warlock
 step
     #label Gornek2
     .goto 1411/1,-4198.05,-605.59,12,0 << Warlock
-    .goto 1411/1,-4198.58,-602.41,12,0 << !Warlock
     .goto 1411/1,-4186.42,-599.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gornek|r
     .turnin 788,2 >>Turn in Cutting Teeth << Shaman
@@ -297,7 +289,6 @@ step
     .target Gornek
 step << Rogue
     #completewith Rwag
-    .goto 1411/1,-4157.87,-601.36,12,0
     .goto 1411/1,-4144.65,-588.67,12 >>Travel toward |cRXP_FRIENDLY_Rwag|r
 step << Rogue
     .goto 1411/1,-4144.65,-588.67
@@ -579,7 +570,6 @@ step
     .itemcount 2512,<600 << Hunter
 step
     #label Sting
-    .goto 1411/1,-4198.58,-602.41,12,0
     .goto 1411/1,-4186.42,-599.95
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gornek|r
     .turnin 789,2 >>Turn in Sting of the Scorpid << Shaman
@@ -746,7 +736,6 @@ step
 	#completewith Thazz
     #requires Cave
     .goto 1411/1,-4361.44,-144.16,15,0
-    .goto 1411/1,-4311.74,-113.14,15,0
     .goto 1411/1,-4274.19,-87.76,10 >>Travel toward |cRXP_LOOT_Thazz'ril's Pick|r
     .isOnQuest 6394
 step << Shaman
@@ -873,18 +862,12 @@ step
 step
     #softcore
     #completewith next
-    .goto 1411/1,-4617.88,290.47,12,0
     .goto 1411/1,-4611.01,293.64,8,0
-    .goto 1411/1,-4616.82,317.26,12,0
-    .goto 1411/1,-4604.13,364.49,12,0
     .goto 1411/1,-4588.80,383.53,10 >>Travel toward the tower
 step
     #softcore
     #completewith next
-    .goto 1411/1,-4593.03,384.94,6,0
-    .goto 1411/1,-4594.09,389.87,6,0
     .goto 1411/1,-4589.86,390.93,6,0
-    .goto 1411/1,-4589.33,387.760,6,0
     .goto 1411/1,-4594.62,386.35,6,0
     .goto 1411/1,-4595.15,399.74,6,0
     .goto 1411/1,-4585.1,396.92,8 >>Travel up the tower toward Furl
@@ -1008,8 +991,6 @@ step << Warrior
     .target Frang
 step << Rogue
     #completewith RogueTraining
-    .goto 1411/1,-4190.12,-603.12,15,0
-    .goto 1411/1,-4157.87,-601.36,12,0
     .goto 1411/1,-4144.65,-588.67,12 >>Travel toward |cRXP_FRIENDLY_Rwag|r
 step << Rogue
     .goto 1411/1,-4144.65,-588.67
@@ -1028,9 +1009,6 @@ step << Rogue
     .xp <6,1
 step << Warlock
     #completewith Hraug3
-    .goto 1411/1,-4190.12,-603.12,15,0
-    .goto 1411/1,-4157.87,-601.36,12,0
-    .goto 1411/1,-4143.06,-594.31,12,0
     .goto 1411/1,-4120.86,-589.72,12,0
     .goto 1411/1,-4107.11,-604.18,12 >>Travel toward |cRXP_FRIENDLY_Hraug|r
 step << Warlock
@@ -1059,11 +1037,8 @@ step << Warlock
 step << Shaman
     #completewith CallOE1
     #label Shrine
-    .goto 1411/1,-4255.16,-645.07,25,0
     .goto 1411/1,-4245.64,-691.95,25,0
-    .goto 1411/1,-4146.77,-787.12,12,0
     .goto 1411/1,-4120.86,-813.21,8,0
-    .goto 1411/1,-4220.79,-841.76,10,0
     .goto 1411/1,-4266.26,-853.39,15,0
     .goto 1411/1,-4295.87,-883.36,25 >>Travel toward the |cRXP_PICK_Shaman Shrine|r
     .isOnQuest 1517
@@ -1091,7 +1066,6 @@ step << Shaman
     .target Shikrik
 step
     #label Leave
-    .goto 1411/1,-4452.38,-631.32,25,0
     .goto 1411/1,-4554.43,-628.50,20,0
     .goto 1411/1,-4600.96,-603.82,25 >>Exit the Valley of Trials
     .isOnQuest 805
@@ -1151,7 +1125,6 @@ step
     .goto 1411/1,-4920.33,-825.55
 step
     #completewith next
-    .goto 1411/1,-4931.96,-815.32,8,0
     .goto 1411/1,-4939.89,-793.12,8 >> Enter the big hut
 step << !Rogue !Warrior
     .goto 1411/1,-4960.000,-791.300
@@ -1321,8 +1294,6 @@ step << Warrior/Rogue
 step
     #completewith next
     .goto 1411/1,-5057.80,-866.79,40,0
-    .goto 1411/1,-5014.97,-937.99,40,0
-    .goto 1411/1,-4908.69,-998.27,40,0
     .goto 1411/1,-4829.91,-1091.33,40,0
     .goto 1411/1,-4722.57,-1117.42,40,0
     >>Run down the beach. Kill |cRXP_ENEMY_Crawlers|r and |cRXP_ENEMY_Makruras|r. Loot them for their |cRXP_LOOT_Mucus|r and |cRXP_LOOT_Eyes|r. You do not have to finish this step here.
@@ -1667,18 +1638,12 @@ step
 step
     #hardcore
     #completewith next
-    .goto 1411/1,-4617.88,290.47,12,0
     .goto 1411/1,-4611.01,293.64,8,0
-    .goto 1411/1,-4616.82,317.26,12,0
-    .goto 1411/1,-4604.13,364.49,12,0
     .goto 1411/1,-4588.80,383.53,10 >>Travel toward the tower
 step
     #hardcore
     #completewith next
-    .goto 1411/1,-4593.03,384.94,6,0
-    .goto 1411/1,-4594.09,389.87,6,0
     .goto 1411/1,-4589.86,390.93,6,0
-    .goto 1411/1,-4589.33,387.760,6,0
     .goto 1411/1,-4594.62,386.35,6,0
     .goto 1411/1,-4595.15,399.74,6,0
     .goto 1411/1,-4585.1,396.92,8 >>Travel up the tower toward Furl
@@ -1780,7 +1745,6 @@ step
     .collect 4882,1,830,1 --Collect Benedict's Key (1)
     .mob Lieutenant Benedict
 step
-    .goto 1411/1,-5128.13,-231.58,5,0
     .goto 1411/1,-5126.01,-221.36,5,0
     .goto 1411/1,-5124.42,-229.82,5,0
     .goto 1411/1,-5131.83,-229.82,5,0
@@ -1987,17 +1951,11 @@ step
     .target Cook Torka
 step
     #completewith next
-    .goto 1411/1,-4617.88,290.47,12,0
     .goto 1411/1,-4611.01,293.64,8,0
-    .goto 1411/1,-4616.82,317.26,12,0
-    .goto 1411/1,-4604.13,364.49,12,0
     .goto 1411/1,-4588.80,383.53,10 >>Travel toward the tower
 step
     #completewith next
-    .goto 1411/1,-4593.03,384.94,6,0
-    .goto 1411/1,-4594.09,389.87,6,0
     .goto 1411/1,-4589.86,390.93,6,0
-    .goto 1411/1,-4589.33,387.760,6,0
     .goto 1411/1,-4594.62,386.35,6,0
     .goto 1411/1,-4595.15,399.74,6,0
     .goto 1411/1,-4585.1,396.92,8 >>Travel up the tower toward Furl
@@ -2866,8 +2824,6 @@ step
     .target Rezlak
 step
     #completewith next
-    .goto 1411/1,-4327.07,932.02,40,0
-    .goto 1411/1,-4198.05,911.22,30,0
     .goto 1411/1,-4165.27,903.11,20 >>Jump into Thunder Ridge << !Hunter !Warlock
     .goto 1411/1,-4165.27,903.11,20 >>|cRXP_WARN_Dismiss your|r |T136218:0|t[Imp] |cRXP_WARN_by right clicking its unit frame and clicking dismiss|r << Warlock
     .cast 2641 >>|cRXP_WARN_Cast|r |T136095:0|t[Dismiss Pet] |cRXP_WARN_and then jump into Thunder Ridge|r << Hunter
@@ -2950,7 +2906,6 @@ step << Hunter/Shaman
     .goto 1454/1,-4367.46,1405.44,50,0
     .zone Orgrimmar >> Enter Orgrimmar
 step << Hunter/Shaman
-    .goto 1454/1,-4460.600,1584.300,10,0
     .goto 1454/1,-4460.000,1598.600
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Thatog|r
     >>|cRXP_WARN_He is upstairs in the building|r
@@ -3226,11 +3181,8 @@ step << Shaman
 step << Shaman
     #completewith next
     .goto 1411/1,-3905.13,-228.41,10,0
-    .goto 1411/1,-3899.31,-241.45,8,0
-    .goto 1411/1,-3899.31,-241.45,8,0
     .goto 1411/1,-3906.71,-270.71,8,0
     .goto 1411/1,-3910.94,-247.45,8,0
-    .goto 1411/1,-3931.56,-240.75,8,0
     .goto 1411/1,-3964.35,-242.51,8,0
     .goto 1411/1,-3974.39,-228.76,8,0
     .goto 1411/1,-4020.92,-219.95,8,0
@@ -3270,7 +3222,6 @@ step << Shaman
     .mob Burning Blade Cultist
 step << !Shaman !Hunter
     #completewith next
-    .goto 1411/1,-4939.36,824.51,80,0
     .goto 1411/1,-4945.18,1101.92,50 >> Travel to |cRXP_FRIENDLY_Margoz|r
     .isQuestTurnedIn 806
 step << !Shaman !Hunter
@@ -3283,7 +3234,6 @@ step << !Shaman !Hunter
     .isQuestTurnedIn 806
 step << !Shaman !Hunter
     #completewith next
-    .goto 1411/1,-4949.41,925.67,50,0
     .goto 1411/1,-4929.32,823.45,50,0
     .goto 1411/1,-4774.39,780.80,50 >> Travel toward Dustwind Cave
     .isQuestTurnedIn 828
@@ -3333,7 +3283,6 @@ step
     #hardcore
     #completewith next
     .goto 1411/1,-4804.53,830.5,60,0
-    .goto 1411/1,-4698.78,842.48,60,0
     .goto 1411/1,-4414.31,999.70,60 >> Travel through the cave toward |cRXP_FRIENDLY_Rezlak|r
 step
     #label SecuringLinesTurnIn
@@ -3412,13 +3361,10 @@ step << Shaman/Hunter
 step << Shaman/Hunter
     #completewith Gazzuz
     .goto 1411/1,-4855.82,1498.84,15,0
-    .goto 1411/1,-4833.08,1494.96,15,0
     .goto 1411/1,-4805.59,1495.67,15,0
     .goto 1411/1,-4784.44,1535.85,15,0
-    .goto 1411/1,-4750.60,1531.62,15,0
     .goto 1411/1,-4734.21,1505.54,15,0
     .goto 1411/1,-4693.49,1519.64,15,0
-    .goto 1411/1,-4679.75,1501.31,15,0
     .goto 1411/1,-4684.50,1466.06,15,0
     >>Kill |cRXP_ENEMY_Burning Blade Orcs|r. Loot them for their |cRXP_LOOT_Collars|r and for a |cRXP_LOOT_Lieutenant's Insignia|r
     .complete 827,1 --Searing Collar (6)
@@ -3726,8 +3672,6 @@ step << Shaman/Hunter
     .target Rhinag
 step << Shaman/Hunter
     .goto 1411/1,-3802.55,650.72,50,0
-    .goto 1411/1,-3803.08,503.38,50,0
-    .goto 1411/1,-3783.51,238.65,50,0
     .goto 1411/1,-3774.53,150.88,50,0
     .goto 1411/1,-3797.79,317.260
     >>Travel south alongside the river toward Far Watch Post
@@ -4051,9 +3995,6 @@ step
     .zoneskip Undercity
 step
     #completewith UCflightpath1
-    .goto 1458/0,239.14,1749.54,35,0
-    .goto 1458/0,255.64,1724.70,35,0
-    .goto 1458/0,240.68,1706.97,10,0
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15 >> Take the lift down to the Undercity
@@ -4145,12 +4086,10 @@ step << Warlock
     .accept 1473 >> Accept Creature of the Void
     .isQuestAvailable 1504
 step << Warlock
-    .goto 1458/0,419.89,1627.54,50,0
     .goto 1458/0,428.52,1597.20,10,0
     .goto 1458/0,439.17,1626.06,10,0
     .goto 1458/0,476.78,1632.150,10,0
     .goto 1458/0,482.34,1660.63,10,0
-    .goto 1458/0,539.33,1665.49,15,0
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0
@@ -4171,9 +4110,7 @@ step << Warlock
 step << Warlock
     #completewith next
     .goto 1458/0,714.8,1604.24,35,0
-    .goto 1458/0,652.73,1623.44,35,0
     .goto 1458/0,634.02,1669.66,35,0
-    .goto 1458/0,539.52,1665.17,10,0
     .goto 1458/0,481.48,1659.8,10,0
     .goto 1458/0,476.49,1632.15,10,0
     .goto 1458/0,439.08,1627.02,10,0
@@ -4324,12 +4261,10 @@ step
     .abandon 375 >>Abandon The Chill of Death
 step
     #label LeaveUndercity3
-    .goto 1458/0,419.89,1627.54,50,0
     .goto 1458/0,428.52,1597.20,10,0
     .goto 1458/0,439.17,1626.06,10,0
     .goto 1458/0,476.78,1632.150,10,0
     .goto 1458/0,482.34,1660.63,10,0
-    .goto 1458/0,539.33,1665.49,15,0
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0

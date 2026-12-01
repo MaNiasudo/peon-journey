@@ -36,7 +36,6 @@ step
     .vendor >> Vendor Trash until you have 10+ copper
     .target Brother Danil
 step
-    .goto 1429/0,-139.61,-8910.09,15,0
     .goto 1429/0,-162.62,-8902.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_McBride|r inside
     .turnin 783 >> Turn in A Threat Within
@@ -44,10 +43,6 @@ step
     .target Marshal McBride
 step
     #completewith next
-    .goto 1429/0,-164.25,-8891.80,10,0
-    .goto 1429/0,-174.32,-8880.92,10,0
-    .goto 1429/0,-188.20,-8868.89,10,0
-    .goto 1429/0,-180.56,-8862.87,5,0
     >>Jump from the stairs to the rail
     .goto 1429/0,-188.20,-8851.76,10 >>Travel toward |cRXP_FRIENDLY_Khelden|r upstairs
 step
@@ -57,9 +52,6 @@ step
     .target Khelden Bremen
 step
     #completewith next
-    .goto 1429/0,-188.20,-8868.89,10,0
-    .goto 1429/0,-174.32,-8880.92,10,0
-    .goto 1429/0,-164.25,-8891.80,10,0
     .goto 1429/0,-136.52,-8933.53,10 >>Travel toward |cRXP_FRIENDLY_Willem|r
 step
     .goto 1429/0,-136.52,-8933.53
@@ -68,7 +60,6 @@ step
     .target Deputy Willem
 step
     #completewith next
-    .goto 1429/0,-64.64,-8924.9,70,0
     .goto 1429/0,-81.64,-8850.37
     +|cRXP_WARN_Kill |cRXP_ENEMY_Young Wolves|r. Loot them until you have 50 copper worth of vendor items (including your armor)|r
     .mob Young Wolf
@@ -181,10 +172,6 @@ step
     .target Marshal McBride
 step
     #completewith next
-    .goto 1429/0,-164.25,-8891.80,10,0
-    .goto 1429/0,-174.32,-8880.92,10,0
-    .goto 1429/0,-188.20,-8868.89,10,0
-    .goto 1429/0,-180.56,-8862.87,5,0
     >>Jump from the stairs to the rail
     .goto 1429/0,-188.20,-8851.76,10 >>Travel toward |cRXP_FRIENDLY_Khelden|r upstairs
 step
@@ -204,9 +191,6 @@ step
     .target Khelden Bremen
 step
     #completewith next
-    .goto 1429/0,-188.20,-8868.89,10,0
-    .goto 1429/0,-174.32,-8880.92,10,0
-    .goto 1429/0,-164.25,-8891.80,10,0
     .goto 1429/0,-136.52,-8933.53,10 >>Travel toward |cRXP_FRIENDLY_Willem|r
 step
     .goto 1429/0,-136.52,-8933.53
@@ -303,9 +287,6 @@ step
     .goto 1429/0,-122.25,-8671.45,40 >>Go inside the mine
 step
     #label Laborer
-    .goto 1429/0,-130.24,-8649.23,40,0
-    .goto 1429/0,-141.69,-8607.11,40,0
-    .goto 1429/0,-150.71,-8554.57,40,0
     .goto 1429/0,-198.26,-8535.36,40,0
     .goto 1429/0,-209.37,-8560.59
     >>Kill |cRXP_ENEMY_Kobold Laborers|r
@@ -398,9 +379,7 @@ step
     .target Marshal McBride
 step
     #completewith next
-    .goto 1429/0,-171.54,-8908.00,10,0
     .goto 1429/0,-184.38,-8901.52,10,0
-    .goto 1429/0,-178.83,-8888.10,10,0
     .goto 1429/0,-164.60,-8892.50,10,0
     .goto 1429/0,-172.23,-8907.31,10,0
     .goto 1429/0,-185.08,-8899.21,10,0
@@ -417,13 +396,9 @@ step << Human
     #optional
     #completewith next
     .goto 1429/0,-158.00,-8901.99,12,0--c:1429,48.79,41.58
-    .goto 1429/0,-164.42,-8891.94,12,0--c:1429,48.975,41.146
-    .goto 1429/0,-174.39,-8880.07,12,0--c:1429,49.262,40.633
     .goto 1429/0,-182.99,-8867.62,6,0--c:1429,49.510,40.095
-    .goto 1429/0,-189.28,-8870.74,6,0--c:1429,49.691,40.230
     .goto 1429/0,-185.94,-8880.99,6,0--c:1429,49.595,40.673
     .goto 1429/0,-176.54,-8876.80,6,0--c:1429,49.324,40.492
-    .goto 1429/0,-180.42,-8862.66,10,0--c:1429,49.436,39.881
     .goto 1429/0,-188.23,-8851.58,12 >>Go downstairs, then travel toward |cRXP_FRIENDLY_Khelden Bremen|r
     .isQuestComplete 77620
 step << Human
@@ -571,13 +546,11 @@ step
     .mob Kobold Miner
 step
     #label Mine
-    .goto 1429/0,179.36,-9811.39,12,0
     .goto 1429/0,157.15,-9789.40
     >>Enter one of the larger open spaces in Fargodeep Mine
     .complete 62,1 --Scout Through the Fargodeep Mine
 step
     #completewith next
-    .goto 1429/0,148.82,-9763.71,12,0
     .goto 1429/0,132.16,-9752.60,12,0
     .goto 1429/0,87.04,-9745.65,40 >>Travel toward |cRXP_ENEMY_Goldtooth|r
 step
@@ -653,13 +626,8 @@ step
     .money <0.05
 step
     #completewith next
-    .goto 1429/0,34.63,-9466.28,10,0
     .goto 1429/0,47.12,-9456.10,12 >> Exit the Inn
 step
-    .goto 1429/0,-215.62,-9390.60,50,0
-    .goto 1429/0,-237.83,-9438.28,50,0
-    .goto 1429/0,-292.32,-9442.91,50,0
-    .goto 1429/0,-342.3,-9391.75,50,0
     .goto 1429/0,-459.62,-9402.63,50,0
     .goto 1429/0,-421.09,-9478.780
     >>Kill |cRXP_ENEMY_Murloc Streamrunners|r and |cRXP_ENEMY_Murlocs|r. Loot them for |cRXP_LOOT_Crystal Kelp Frond|r
@@ -671,16 +639,12 @@ step
     #completewith next
     .goto 1429/0,-604.70,-9188.53,12 >>Enter the Jasperlode Mine
 step
-    .goto 1429/0,-588.39,-9130.90,12,0
-    .goto 1429/0,-570.68,-9116.32,12,0
     .goto 1429/0,-560.97,-9100.58
     >>Follow the middle path of the cave
     >>|cRXP_WARN_Be careful as |cRXP_ENEMY_Kobold Geomancers|r cast|r |T135812:0|t[Fireball] |cRXP_WARN_(Ranged Cast: Deals about 30 damage)|r
     .complete 76,1 --Scout through the Jasperlode Mine
 step
     #completewith next
-    .goto 1429/0,-570.68,-9116.32,12,0
-    .goto 1429/0,-588.39,-9130.90,12,0
     .goto 1429/0,-609.91,-9186.91,15 >>Exit the Jasperlode Mine
 step
     .goto 1429/0,-1032.06,-9610.23
@@ -692,7 +656,6 @@ step
 step
     #completewith next
     .goto 1429/0,-1063.89,-9494.980,45,0
-    .goto 1429/0,-984.06,-9457.950,45,0
     .goto 1429/0,-950.05,-9347.31,50,0
     >>Kill all |cRXP_ENEMY_Young Forest Bears|r you see and |cRXP_ENEMY_Prowlers|r
     .complete 52,2 --Kill Young Forest Bear (x5)
@@ -771,12 +734,10 @@ step
 step
     .goto 1429/0,-1069.44,-9618.58,0
     .goto 1429/0,-1063.89,-9494.980,45,0
-    .goto 1429/0,-1093.74,-9665.57,45,0
     .goto 1429/0,-1125.32,-9714.41,45,0
     .goto 1429/0,-1215.91,-9778.29,45,0
     .goto 1429/0,-1295.74,-9718.34,45,0
     .goto 1429/0,-1063.89,-9494.980,45,0
-    .goto 1429/0,-1093.74,-9665.57,45,0
     .goto 1429/0,-1125.32,-9714.41,45,0
     .goto 1429/0,-1215.91,-9778.29,45,0
     .goto 1429/0,-1295.74,-9718.34
@@ -982,8 +943,6 @@ step
     #completewith next
     .goto 1453/0,532.74,-8863.09,20,0
     .goto 1453/0,599.55,-8811.28,20,0
-    .goto 1453/0,613.93,-8833.07,20,0
-    .goto 1453/0,620.79,-8859.6,12,0
     .goto 1453/0,625.49,-8857.89,12 >>Travel toward |cRXP_FRIENDLY_Morgan|r
 step
     .goto 1453/0,625.49,-8857.890
@@ -999,7 +958,6 @@ step << skip
     #completewith next
     .goto 1453/0,686.25,-8815.41,8,0
     .goto 1453/0,684.24,-8820.34,4,0
-    .goto 1453/0,687.46,-8818.01,6,0
     .goto 1453/0,854.42,-8965.28,12,0
     >>|cRXP_WARN_Jump up onto the torch, then drop down to get under Stormwind|r
     >>|cRXP_WARN_With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward|r
@@ -1016,10 +974,8 @@ step << skip
     .goto 1453/0,893.0,-9021.93,6 >>Go through the green portal
 step
     #completewith next
-    .goto 1453/0,610.44,-8809.04,10,0
     .goto 1453/0,599.01,-8797.84,12,0
     .goto 1453/0,603.85,-8769.42,12,0
-    .goto 1453/0,573.74,-8741.37,12,0
     .goto 1453/0,473.05,-8699.06,12,0
     .goto 1453/0,426.4,-8714.66,12,0
     .goto 1453/0,382.04,-8702.11,12 >>Travel toward |cRXP_FRIENDLY_Osric|r
@@ -1031,11 +987,8 @@ step
     .target Osric Strang
 step
     #completewith next
-    .goto 1453/0,450.74,-8644.11,15,0
-    .goto 1453/0,479.91,-8639.81,15,0
     .goto 1453/0,514.05,-8608.26,15,0
     .goto 1453/0,507.6,-8541.66,15,0
-    .goto 1453/0,683.43,-8397.08,12,0
     .goto 1453/0,685.18,-8387.13,12 >>Travel toward |cRXP_FRIENDLY_Grimand|r
 step
     .goto 1453/0,685.18,-8387.13
@@ -1086,7 +1039,6 @@ step
 step
     #completewith next
     .goto 1455/0,-1266.48,-4749.31,30,0
-    .goto 1455/0,-1211.92,-4728.00,30,0
     .goto 1455/0,-1170.41,-4754.48,30,0
     .goto 1455/0,-1152.31,-4821.12,10 >>Travel toward |cRXP_FRIENDLY_Gryth|r
 step
@@ -1097,10 +1049,6 @@ step
 step
     #completewith next
     .goto 1455/0,-1101.87,-4864.81,30,0
-    .goto 1455/0,-1062.10,-4815.100,20,0
-    .goto 1455/0,-1036.48,-4804.50,20,0
-    .goto 1455/0,-992.68,-4742.08,20,0
-    .goto 1455/0,-931.8,-4627.59,20,0
     .goto 1455/0,-928.40,-4614.51,10 >>Travel toward |cRXP_FRIENDLY_Dink|r
 step
     .goto 1455/0,-928.40,-4614.51
@@ -1111,8 +1059,6 @@ step
     .target Dink
 step
     #completewith next
-    .goto 1455/0,-929.04,-4636.72,20,0
-    .goto 1455/0,-892.19,-4770.42,20,0
     .goto 1455/0,-874.88,-4849.87,20,0
     >>Go inside the building
     .goto 1455/0,-857.01,-4840.69,10 >>Travel toward |cRXP_FRIENDLY_Firebrew|r
@@ -1156,7 +1102,6 @@ RXPGuides.RegisterGuide([[
 step
     #completewith Rudra
     #label Dirt
-    .goto 1426/0,-1145.04,-5504.30,40,0
     .goto 1426/0,-1219.90,-5422.55,40 >>Go up the dirt path
     .isQuestAvailable 314
 step
@@ -1173,7 +1118,6 @@ step
     .target Rudra Amberstill
 step
     .goto 1426/0,-1279.49,-5392.01,0
-    .goto 1426/0,-1289.83,-5669.780,40,0
     .goto 1426/0,-1291.80,-5706.89
     >>Kill |cRXP_ENEMY_Vagash|r. Loot him for the |cRXP_LOOT_Fang of Vagash|r
     >>|cRXP_WARN_Kite |cRXP_ENEMY_Vagash|r down to the |cRXP_FRIENDLY_Dun Morogh Mountaineer|r south of the ranch. Make sure you do 51%+ damage to him|r
@@ -1190,7 +1134,6 @@ step
     +|cRXP_WARN_Remember to save|r |T133970:0|t|cRXP_LOOT_[Chunks of Boar Meat]|r |cRXP_WARN_you get for leveling|r |T133971:0|t[Cooking] |cRXP_WARN_to 50 later|r
 step
     #completewith next
-    .goto 1426/0,-1465.16,-5548.96,50,0
     .goto 1426/0,-1533.13,-5638.92,30,0
     +|cRXP_WARN_Kite the |cRXP_ENEMY_Ice Claw Bear|r to the |cRXP_FRIENDLY_Ironforge Mountaineer|r (make sure to deal 51%+ damage to get credit)|r
     >>|cRXP_WARN_Be careful as they cast|r |T135853:0|t[Ice Claw] |cRXP_WARN_(Melee Instant: Deals an additional 4 melee damage)|r
@@ -1203,7 +1146,6 @@ step
     .train 2550 >> Train |T133971:0|t[Cooking]
     .target Cook Ghilm
 step
-    .goto 1426/0,-1568.09,-5665.19,8,0
     .goto 1426/0,-1573.02,-5671.10
     >>Talk to |cRXP_FRIENDLY_Kazan|r
     >>|cRXP_BUY_Buy 15|r |T132815:0|t[Ice Cold Milk] |cRXP_BUY_from him|r
@@ -1246,10 +1188,7 @@ step
     .goto 1426/0,-1681.86,-5723.30,30 >>Enter the cave
 step
     #label Bonesnappers
-    .goto 1426/0,-1693.68,-5660.26,40,0
-    .goto 1426/0,-1686.29,-5622.83,40,0
     .goto 1426/0,-1740.96,-5534.51,40,0
-    .goto 1426/0,-1771.00,-5568.000,40,0
     .goto 1426/0,-1774.45,-5602.80
     >>Kill |cRXP_ENEMY_Rockjaw Bonesnappers|r inside the cave
     >>|cRXP_WARN_Be careful as they cast|r |T132154:0|t[Knockdown] |cRXP_WARN_(Melee Instant: Stuns for 2 seconds)|r
@@ -1301,14 +1240,12 @@ step
     #requires Shortcut1
     #label Shortcut2
     .goto 1426/0,-1693.19,-5541.730,50,0
-    .goto 1426/0,-1788.24,-5511.85,50,0
     .goto 1426/0,-1995.58,-5480.01,50 >>|cRXP_WARN_Kite the nearby |cRXP_ENEMY_Rockjaw Ambushers|r to the |cRXP_FRIENDLY_Ironforge Mountaineers|r that can patrol on the road (make sure to deal 51%+ damage to get credit)|r
     .mob Rockjaw Ambusher
     .unitscan Ironforge Mountaineer
 step
     #requires Shortcut2
     #completewith next
-    .goto 1426/0,-2198.49,-5277.75,50,0
     .goto 1426/0,-2286.16,-5200.59,30 >>Kite a |cRXP_ENEMY_Scarred Crag Boar|r through the tunnel
     >>|cRXP_WARN_Be careful as they cast|r |T132337:0|t[Charge] |cRXP_WARN_(Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range)|r
     .mob Scarred Crag Boar
@@ -1319,7 +1256,6 @@ step
     .accept 419 >> Accept The Lost Pilot
     .target Pilot Hammerfoot
 step
-    .goto 1426/0,-2205.39,-5092.57,30,0
     .goto 1426/0,-2121.66,-5064.66
     >>Click the |cRXP_PICK_Dwarven Corpse|r on the ground
     >>|cRXP_WARN_MAKE SURE You have a free inventory slot. |cRXP_ENEMY_Mangeclaw|r will not come down if you do not accept the next quest|r
@@ -1342,15 +1278,11 @@ step
 step
     #label Tunnel1
     #completewith Barleybrew
-    .goto 1426/0,-2286.16,-5200.59,30,0
     .goto 1426/0,-2198.49,-5277.75,30 >>Run back through the tunnel
 step
     #requires Tunnel1
     #completewith Barleybrew
     .goto 1426/0,-2118.71,-5516.78,20,0
-    .goto 1426/0,-2192.09,-5510.87,20,0
-    .goto 1426/0,-2216.72,-5519.08,20,0
-    .goto 1426/0,-2314.72,-5491.83,20,0
     >>Kite a |cRXP_ENEMY_Scarred Crag Boar|r en route
     .goto 1426/0,-2347.72,-5483.62,20 >>Do the Mountain Skip. Remember to drop down carefully
     .mob Scarred Crag Boar
@@ -1381,7 +1313,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1432/0,-2635.61,-5879.14,12,0
     .goto 1432/0,-2645.27,-5874.91,12,0
     .goto 1432/0,-2631.48,-5847.50,12 >> Enter the Bunker. Go to the top floor
 step
@@ -1392,8 +1323,6 @@ step
     .target Captain Rugelfuss
 step << skip
     #completewith next
-    .goto 1432/0,-2586.52,-5740.99,20,0
-    .goto 1432/0,-2569.14,-5673.30,20,0
     .goto 1432/0,-2531.62,-5638.34,30 >>Go back into the Tunnel
 step << skip
     .goto 1432/0,-2513.42,-5618.48
@@ -1404,10 +1333,7 @@ step
     #completewith next
     .subzone 144 >> Travel to Thelsamar
 step
-    .goto 1432/0,-2902.07,-5398.28,40,0
     .goto 1432/0,-2945.10,-5360.20,40,0
-    .goto 1432/0,-3015.71,-5335.73,40,0
-    .goto 1432/0,-3025.09,-5318.44,40,0
     .goto 1432/0,-3017.64,-5274.66
     >>Talk to |cRXP_FRIENDLY_Kadrell|r
     >>|cRXP_FRIENDLY_Kadrell|r |cRXP_WARN_patrols along the main Thelsamar road|r
@@ -1427,7 +1353,6 @@ step
 step << skip
     #completewith next
     .goto 1455/0,-1060.12,-4883.59,20,0
-    .goto 1455/0,-1016.16,-4946.11,20,0
     .goto 1455/0,-980.03,-4971.49,10 >>|cRXP_WARN_Travel toward the Logout Skip spot|r
 step << skip
     .goto 1455/0,-980.03,-4971.49
@@ -1465,12 +1390,7 @@ step
     .goto 1426/0,347.78,-6283.31,0--c:1426,29.529,73.286
     .goto 1426/0,417.32,-6342.47,0--c:1426,28.117,75.088
     .goto 1426/0,395.65,-6257.07,0--c:1426,28.557,72.487
-    .goto 1426/0,347.78,-6283.31,60,0--c:1426,29.529,73.286
-    .goto 1426/0,371.17,-6326.71,60,0--c:1426,29.054,74.608
     .goto 1426/0,395.60,-6365.23,60,0--c:1426,28.558,75.781
-    .goto 1426/0,417.32,-6342.47,60,0--c:1426,28.117,75.088
-    .goto 1426/0,444.65,-6317.62,60,0--c:1426,27.562,74.331
-    .goto 1426/0,433.28,-6277.96,60,0--c:1426,27.793,73.123
     .goto 1426/0,395.65,-6257.07,60,0--c:1426,28.557,72.487
     >>Kill |cRXP_ENEMY_Ragged Young Wolves|r. Loot them for their |cRXP_LOOT_Tough Wolf Meat|r
     .complete 179,1 --Collect Tough Wolf Meat (x8)
@@ -1651,15 +1571,10 @@ step
     .isOnQuest 182
 step
     .goto 1426/0,457.56,-6531.66,20,0
-    .goto 1426/0,408.80,-6498.83,20,0
     .goto 1426/0,357.09,-6473.87,30,0
-    .goto 1426/0,408.80,-6498.83,20,0
     .goto 1426/0,457.56,-6531.66,20,0
-    .goto 1426/0,408.80,-6498.83,20,0
     .goto 1426/0,357.09,-6473.87,30,0
-    .goto 1426/0,408.80,-6498.83,20,0
     .goto 1426/0,457.56,-6531.66,20,0
-    .goto 1426/0,408.80,-6498.83,20,0
     .goto 1426/0,357.09,-6473.87,30,0
     .goto 1426/0,408.80,-6498.83
     >>Kill |cRXP_ENEMY_Frostmane Troll Whelps|r inside the cave
@@ -1667,7 +1582,6 @@ step
     .complete 182,1,10 --Kill Frostmane Troll Whelp (x14)
     .mob Frostmane Troll Whelp
 step
-    .goto 1426/0,408.80,-6498.83,50,0
     .goto 1426/0,457.56,-6531.66,40,0
     .goto 1426/0,532.42,-6448.26,40,0
     .goto 1426/0,466.42,-6460.41,40,0
@@ -1700,7 +1614,6 @@ step
     .target +Grelin Whitebeard
 step
     .goto 1426/0,485.63,-6494.56,40,0
-    .goto 1426/0,357.09,-6473.87,30,0
     .goto 1426/0,340.84,-6493.24,10 >>|cRXP_WARN_Enter the Cave. Run through the path you cleared (without fighting if possible) toward the Frozen Lake inside|r
     .isOnQuest 218
 step
@@ -1729,7 +1642,6 @@ step
     #completewith Rybrad
     #requires LogoutSkip1
     #label LogoutSkip2
-    .goto 1426/0,384.18,-6143.90,20,0
     .goto 1426/0,392.06,-6123.87,10 >>Enter Anvilmar
     .isOnQuest 218,3364
 step
@@ -1815,7 +1727,6 @@ step
     #completewith StockingJ
     .abandon 170 >> Abandon A New Threat
 step
-    .goto 1426/0,111.82,-6206.61,15,0
     .goto 1426/0,46.32,-6037.19,15 >> Travel through Coldridge Pass
     .subzoneskip 800,1
     .isOnQuest 2160
@@ -1828,7 +1739,6 @@ step
     .collect 2886,6,384,1 --Collect Crag Boar Rib (x6)
     .mob Crag Boar
 step
-    .goto 1426/0,-67.94,-5908.48,30,0
     .goto 1426/0,-162.50,-5822.79,45 >> |cRXP_WARN_Deal 51%+ damage to nearby |cRXP_ENEMY_Juvenile Snow Leopards|r and |cRXP_ENEMY_Young Black Bears|r, then pull them to the |cRXP_FRIENDLY_Ironforge Mountaineer|r to kill them more efficiently|r
     .mob Juvenile Snow Leopard
     .mob Young Black Bear
@@ -1836,8 +1746,6 @@ step
     .isOnQuest 2160
 step
     #completewith next
-    .goto 1426/0,-337.34,-5703.93,50,0
-    .goto 1426/0,-371.81,-5605.43,50,0
     .goto 1426/0,-464.45,-5573.78,20 >>Travel toward |cRXP_FRIENDLY_Tharek|r
 step
     .goto 1426/0,-464.45,-5573.78
@@ -1875,23 +1783,17 @@ step
     .mob Crag Boar
     .mob Large Crag Boar
 step
-    .goto 1426/0,-679.62,-5573.58,50,0
     .goto 1426/0,-678.64,-5618.89,50,0
-    .goto 1426/0,-620.03,-5550.60,50,0
     .goto 1426/0,-432.39,-5502.330,50,0
     .goto 1426/0,-349.65,-5586.06,50,0
-    .goto 1426/0,-423.03,-5662.56,50,0
     .goto 1426/0,-422.05,-5775.18,50,0
     .goto 1426/0,-679.62,-5573.58,50,0
     .goto 1426/0,-678.64,-5618.89,50,0
-    .goto 1426/0,-620.03,-5550.60,50,0
     .goto 1426/0,-432.39,-5502.330,50,0
     .goto 1426/0,-349.65,-5586.06,50,0
-    .goto 1426/0,-423.03,-5662.56,50,0
     .goto 1426/0,-422.05,-5775.18,50,0
     .goto 1426/0,-679.62,-5573.58,50,0
     .goto 1426/0,-678.64,-5618.89,50,0
-    .goto 1426/0,-620.03,-5550.60,50,0
     .goto 1426/0,-432.39,-5502.330,50,0
     .goto 1426/0,-349.65,-5586.06,50,0
     .goto 1426/0,-423.03,-5662.56
@@ -1979,7 +1881,6 @@ step
     .target Ragnar Thunderbrew
 step
     #completewith next
-    .goto 1426/0,-511.19,-5584.09,10,0
     .goto 1426/0,-537.29,-5587.04,12 >>Go inside
 step
     .goto 1426/0,-523.35,-5590.82
@@ -2182,9 +2083,7 @@ step
     .isQuestAvailable 312
 step
     #completewith TundraOne
-    .goto 1426/0,-68.43,-5909.470,50,0
     .goto 1426/0,72.92,-5741.36,45,0
-    .goto 1426/0,47.80,-5674.05,50,0
     .goto 1426/0,10.37,-5600.51,40,0
     >>|cRXP_WARN_Deal 51%+ damage to nearby |cRXP_ENEMY_Juvenile Snow Leopards|r and |cRXP_ENEMY_Young Black Bears|r, then pull them to the |cRXP_FRIENDLY_Ironforge Mountaineer|r to kill them more efficiently|r
     >>Kill |cRXP_ENEMY_Large Crag Boars|r and |cRXP_ENEMY_Crag Boars|r en route. Loot them for their |cRXP_LOOT_Crag Boar Ribs|r
@@ -2200,7 +2099,6 @@ step
     #completewith next
     .goto 1426/0,-68.43,-5909.470,50,0
     .goto 1426/0,72.92,-5741.36,45,0
-    .goto 1426/0,47.80,-5674.05,50,0
     .goto 1426/0,10.37,-5600.51,40,0
     >>|cRXP_WARN_Deal 51%+ damage to nearby |cRXP_ENEMY_Juvenile Snow Leopards|r and |cRXP_ENEMY_Young Black Bears|r, then pull them to the |cRXP_FRIENDLY_Ironforge Mountaineer|r to kill them more efficiently|r
     >>Kill |cRXP_ENEMY_Large Crag Boars|r and |cRXP_ENEMY_Crag Boars|r en route
@@ -2320,7 +2218,6 @@ step
     .itemcount 2886,<6
 step
     #completewith next
-    .goto 1426/0,-537.29,-5597.55,8,0
     .goto 1426/0,-548.13,-5598.54,8 >>Go Downstairs
 step
     #completewith next
@@ -2349,7 +2246,6 @@ step
     .target Innkeeper Belm
     .money <0.0125
 step
-    .goto 1426/0,-522.02,-5585.07,12,0
     .goto 1426/0,-511.19,-5584.09,10,0
     .goto 1426/0,-504.29,-5596.24,20 >>Exit the Inn
     .isOnQuest 287
@@ -2369,7 +2265,6 @@ step
     .mob Young Black Bear
     .target Ironforge Mountaineer
 step
-    .goto 1426/0,-311.23,-5360.16,25,0
     .goto 1426/0,-282.18,-5363.45,45 >> Run up the ramp toward the |cRXP_ENEMY_Frostmane Seers|r
     .isOnQuest 315
 step
@@ -2383,13 +2278,8 @@ step
 step
     #label ShimmerB
     .goto 1426/0,-269.86,-5370.34,40,0
-    .goto 1426/0,-271.83,-5342.43,40,0
     .goto 1426/0,-250.16,-5306.32,40,0
-    .goto 1426/0,-230.46,-5333.90,20,0
-    .goto 1426/0,-240.81,-5354.91,30,0
-    .goto 1426/0,-221.11,-5349.99,30,0
     .goto 1426/0,-224.06,-5372.31,40,0
-    .goto 1426/0,-184.66,-5283.66,40,0
     .goto 1426/0,-151.66,-5186.15,20,0
     .goto 1426/0,-164.96,-5114.900,20,0
     .goto 1426/0,-258.54,-5046.93
@@ -2436,14 +2326,10 @@ step
 step
     .goto 1426/0,220.67,-5509.56,40,0
     .goto 1426/0,355.12,-5644.50,40,0
-    .goto 1426/0,378.27,-5520.39,40,0
-    .goto 1426/0,402.40,-5359.18,40,0
     .goto 1426/0,381.22,-5247.87,40,0
     .goto 1426/0,260.56,-5163.16,40,0
     .goto 1426/0,220.67,-5509.56,40,0
     .goto 1426/0,355.12,-5644.50,40,0
-    .goto 1426/0,378.27,-5520.39,40,0
-    .goto 1426/0,402.40,-5359.18,40,0
     .goto 1426/0,381.22,-5247.87,40,0
     .goto 1426/0,260.56,-5163.16
     >>Kill |cRXP_ENEMY_Ice Claw Bears|r, |cRXP_ENEMY_Elder Crag Boars|r, and |cRXP_ENEMY_Snow Leopards|r. Loot the |cRXP_ENEMY_Elder Crag Boars|r for |cRXP_LOOT_Crag Boar Ribs|r
@@ -2462,14 +2348,10 @@ step
 step
     .goto 1426/0,220.67,-5509.56,40,0
     .goto 1426/0,355.12,-5644.50,40,0
-    .goto 1426/0,378.27,-5520.39,40,0
-    .goto 1426/0,402.40,-5359.18,40,0
     .goto 1426/0,381.22,-5247.87,40,0
     .goto 1426/0,260.56,-5163.16,40,0
     .goto 1426/0,220.67,-5509.56,40,0
     .goto 1426/0,355.12,-5644.50,40,0
-    .goto 1426/0,378.27,-5520.39,40,0
-    .goto 1426/0,402.40,-5359.18,40,0
     .goto 1426/0,381.22,-5247.87,40,0
     .goto 1426/0,260.56,-5163.16
     >>Kill |cRXP_ENEMY_Ice Claw Bears|r, |cRXP_ENEMY_Elder Crag Boars|r, and |cRXP_ENEMY_Snow Leopards|r
@@ -2509,14 +2391,10 @@ step
 step
     .goto 1426/0,220.67,-5509.56,40,0
     .goto 1426/0,355.12,-5644.50,40,0
-    .goto 1426/0,378.27,-5520.39,40,0
-    .goto 1426/0,402.40,-5359.18,40,0
     .goto 1426/0,381.22,-5247.87,40,0
     .goto 1426/0,260.56,-5163.16,40,0
     .goto 1426/0,220.67,-5509.56,40,0
     .goto 1426/0,355.12,-5644.50,40,0
-    .goto 1426/0,378.27,-5520.39,40,0
-    .goto 1426/0,402.40,-5359.18,40,0
     .goto 1426/0,381.22,-5247.87,40,0
     .goto 1426/0,260.56,-5163.16
     >>Kill |cRXP_ENEMY_Elder Crag Boars|r. Loot them for their |cRXP_LOOT_Crag Boar Ribs|r
@@ -2525,10 +2403,8 @@ step
     .mob Elder Crag Boar
 step
     #completewith Explore
-    .goto 1426/0,564.92,-5503.65,35,0
     .goto 1426/0,573.79,-5538.78,12 >>Enter the cave from the north side
 step
-    .goto 1426/0,605.80,-5545.020,40,0
     .goto 1426/0,654.07,-5563.40
     >>Kill |cRXP_ENEMY_Frostmane Headhunters|r inside the cave
     >>|cRXP_WARN_Be careful as they cast|r |T132222:0|t[Shoot] |cRXP_WARN_(Ranged Cast: Deals 8-15 damage)|r
@@ -2537,7 +2413,6 @@ step
     .mob Frostmane Headhunter
 step
     #label Explore
-    .goto 1426/0,668.84,-5585.73,8,0
     .goto 1426/0,674.26,-5587.37
     >>|cRXP_WARN_Carefully WALK down onto the nook below (do NOT fall down). Walk carefully down the nook until you get credit|r
     >>|cRXP_WARN_Be careful of the |cRXP_ENEMY_Frostmane Hideskinner|r below, as he may be able to attack you on the nook if he's close to it|r
@@ -2615,7 +2490,6 @@ step
     .target Rudra Amberstill
 step
     .goto 1426/0,-1279.49,-5392.01,0
-    .goto 1426/0,-1289.83,-5669.780,40,0
     .goto 1426/0,-1291.80,-5706.89
     >>Kill |cRXP_ENEMY_Vagash|r. Loot him for the |cRXP_LOOT_Fang of Vagash|r
     >>|cRXP_WARN_Kite |cRXP_ENEMY_Vagash|r down to the |cRXP_FRIENDLY_Dun Morogh Mountaineer|r south of the ranch. Make sure you do 51%+ damage to him|r
@@ -2633,7 +2507,6 @@ step << skip
     +|cRXP_WARN_Remember to save|r |T133970:0|t|cRXP_LOOT_[Chunks of Boar Meat]|r |cRXP_WARN_you get for leveling|r |T133971:0|t[Cooking] |cRXP_WARN_to 50 later|r
 step
     #completewith next
-    .goto 1426/0,-1465.16,-5548.96,50,0
     .goto 1426/0,-1533.13,-5638.92,30,0
     +|cRXP_WARN_Kite the |cRXP_ENEMY_Ice Claw Bear|r to the |cRXP_FRIENDLY_Ironforge Mountaineer|r (make sure to deal 51%+ damage to get credit)|r
     >>|cRXP_WARN_Be careful as they cast|r |T135853:0|t[Ice Claw] |cRXP_WARN_(Melee Instant: Deals an additional 4 melee damage)|r
@@ -2646,7 +2519,6 @@ step
     .train 2550 >> Train |T133971:0|t[Cooking]
     .target Cook Ghilm
 step
-    .goto 1426/0,-1568.09,-5665.19,8,0
     .goto 1426/0,-1573.02,-5671.10
     >>Talk to |cRXP_FRIENDLY_Kazan|r
     >>|cRXP_BUY_Buy 15|r |T132815:0|t[Ice Cold Milk] |cRXP_BUY_from him|r
@@ -2689,10 +2561,7 @@ step
     .goto 1426/0,-1681.86,-5723.30,30 >>Enter the cave
 step
     #label Bonesnappers
-    .goto 1426/0,-1693.68,-5660.26,40,0
-    .goto 1426/0,-1686.29,-5622.83,40,0
     .goto 1426/0,-1740.96,-5534.51,40,0
-    .goto 1426/0,-1771.00,-5568.000,40,0
     .goto 1426/0,-1774.45,-5602.80
     >>Kill |cRXP_ENEMY_Rockjaw Bonesnappers|r inside the cave
     >>|cRXP_WARN_Be careful as they cast|r |T132154:0|t[Knockdown] |cRXP_WARN_(Melee Instant: Stuns for 2 seconds)|r
@@ -2743,14 +2612,12 @@ step
     #requires Shortcut1
     #label Shortcut2
     .goto 1426/0,-1693.19,-5541.730,50,0
-    .goto 1426/0,-1788.24,-5511.85,50,0
     .goto 1426/0,-1995.58,-5480.01,50 >>|cRXP_WARN_Kite the nearby |cRXP_ENEMY_Rockjaw Ambushers|r to the |cRXP_FRIENDLY_Ironforge Mountaineers|r that can patrol on the road (make sure to deal 51%+ damage to get credit)|r
     .mob Rockjaw Ambusher
     .unitscan Ironforge Mountaineer
 step
     #requires Shortcut2
     #completewith next
-    .goto 1426/0,-2198.49,-5277.75,50,0
     .goto 1426/0,-2286.16,-5200.59,30 >>Kite a |cRXP_ENEMY_Scarred Crag Boar|r through the tunnel
     >>|cRXP_WARN_Be careful as they cast|r |T132337:0|t[Charge] |cRXP_WARN_(Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range)|r
     .mob Scarred Crag Boar
@@ -2762,7 +2629,6 @@ step
     .target Pilot Hammerfoot
     .isQuestAvailable 419
 step
-    .goto 1426/0,-2205.39,-5092.57,30,0
     .goto 1426/0,-2121.66,-5064.66
     >>Click the |cRXP_PICK_Dwarven Corpse|r on the ground
     >>|cRXP_WARN_MAKE SURE You have a 1 free inventory slot for this turnin|r
@@ -2785,7 +2651,6 @@ step
 step
     #label Tunnel1
     #completewith Barleybrew
-    .goto 1426/0,-2286.16,-5200.59,30,0
     .goto 1426/0,-2198.49,-5277.75,30 >>Run back through the tunnel
 step
     .goto 1426/0,-2075.37,-5511.20
@@ -2798,10 +2663,6 @@ step
     #requires Tunnel1
     #label Tunnel2
     #completewith Barleybrew
-    .goto 1426/0,-2118.71,-5516.78,20,0
-    .goto 1426/0,-2192.09,-5510.87,20,0
-    .goto 1426/0,-2216.72,-5519.08,20,0
-    .goto 1426/0,-2314.72,-5491.83,20,0
     >>Kite a |cRXP_ENEMY_Scarred Crag Boar|r en route
     >>|cRXP_WARN_Be careful as they cast|r |T132337:0|t[Charge] |cRXP_WARN_(Self Instant: Increases movespeed for 3 seconds, dealing 40-100 melee damage on hit. Only castable at range)|r
     .goto 1426/0,-2347.72,-5483.62,20 >>Do the Mountain Skip. Remember to drop down carefully
@@ -2863,7 +2724,6 @@ step
     .target Mountaineer Cobbleflint
 step
     #completewith next
-    .goto 1432/0,-2635.61,-5879.14,12,0
     .goto 1432/0,-2645.27,-5874.91,12,0
     .goto 1432/0,-2631.48,-5847.50,12 >> Enter the Bunker. Go to the top floor
 step
@@ -2874,8 +2734,6 @@ step
     .target Captain Rugelfuss
 step << skip
     #completewith next
-    .goto 1432/0,-2586.52,-5740.99,20,0
-    .goto 1432/0,-2569.14,-5673.30,20,0
     .goto 1432/0,-2531.62,-5638.34,30 >>Go back into the Tunnel
 step << skip
     .goto 1432/0,-2513.42,-5618.48
@@ -2883,10 +2741,7 @@ step << skip
     .goto 1432/0,-2881.66,-5351.18,30 >>|cRXP_WARN_Jumping Logout Skip from the Brazier inside the tunnel to Thelsamar|r
     .isOnQuest 414
 step
-    .goto 1432/0,-2902.07,-5398.28,40,0
     .goto 1432/0,-2945.10,-5360.20,40,0
-    .goto 1432/0,-3015.71,-5335.73,40,0
-    .goto 1432/0,-3025.09,-5318.44,40,0
     .goto 1432/0,-3017.64,-5274.66
     >>Talk to |cRXP_FRIENDLY_Kadrell|r
     >>|cRXP_FRIENDLY_Kadrell|r |cRXP_WARN_patrols along the main Thelsamar road|r
@@ -2895,7 +2750,6 @@ step
     .accept 1339 >> Accept Mountaineer Stormpike's Task
     .target Mountaineer Kadrell
 step
-    .goto 1432/0,-3019.30,-5354.50,10,0
     .goto 1432/0,-3014.88,-5366.820
     >>Talk to |cRXP_FRIENDLY_Brock|r
     >>|cRXP_WARN_He can be inside or outside the building|r
@@ -2921,7 +2775,6 @@ step
 step
     #completewith next
     .goto 1455/0,-1154.84,-4771.58,30,0
-    .goto 1455/0,-1123.37,-4726.31,15,0
     .goto 1455/0,-1106.29,-4718.18,12,0
     >>Go inside the building
     .goto 1455/0,-1121.08,-4708.000,10 >>Travel toward |cRXP_FRIENDLY_Golnir|r
@@ -2936,7 +2789,6 @@ step
 step
     #completewith next
     .goto 1455/0,-1106.29,-4718.18,12,0
-    .goto 1455/0,-1154.84,-4771.58,30,0
     >>Exit the building
     .goto 1455/0,-1152.31,-4821.12,10 >>Travel toward |cRXP_FRIENDLY_Gryth|r
 step
@@ -2948,9 +2800,7 @@ step
     .target Gryth Thurden
 step
     #completewith next
-    .goto 1455/0,-1148.99,-4840.22,30,0
     .goto 1455/0,-1101.87,-4864.81,30,0
-    .goto 1455/0,-1082.58,-4836.00,20,0
     .goto 1455/0,-1062.42,-4835.00,20,0
     .goto 1455/0,-1026.28,-4872.56,10 >>Travel toward |cRXP_FRIENDLY_Barin|r
 step
@@ -2960,11 +2810,7 @@ step
     .target Senator Barin Redstone
 step
     #completewith next
-    .goto 1455/0,-1064.87,-4828.19,20,0
     .goto 1455/0,-1062.10,-4815.100,20,0
-    .goto 1455/0,-1036.48,-4804.50,20,0
-    .goto 1455/0,-992.68,-4742.08,20,0
-    .goto 1455/0,-931.8,-4627.59,20,0
     .goto 1455/0,-928.40,-4614.51,10 >>Travel toward |cRXP_FRIENDLY_Dink|r
 step
     .goto 1455/0,-928.40,-4614.51
@@ -3013,28 +2859,18 @@ step
 step
     #completewith next
     .goto 1426/0,-831.81,-5108.330,30,0
-    .goto 1426/0,-859.39,-5144.450,30,0
     .goto 1426/0,-1124.84,-5283.99,150 >> Travel to the skip spot. Hug the left side of the mountain en route
 step
     #label DeathlessSkip
     .goto 1426/0,-1161.78,-5289.24,12,0
-    .goto 1426/0,-1173.60,-5313.54,12,0
     .goto 1426/0,-1187.88,-5327.66,4,0
     .goto 1426/0,-1199.70,-5327.00,6,0
     .goto 1426/0,-1224.33,-5245.58,10,0
     .goto 1426/0,-1239.60,-5239.670,4,0
     .goto 1426/0,-1243.54,-5243.93,4,0
     .goto 1426/0,-1251.91,-5233.100,8,0
-    .goto 1426/0,-1241.07,-5180.89,15,0
-    .goto 1426/0,-1225.81,-5086.99,12,0
-    .goto 1426/0,-1224.82,-4952.70,15,0
-    .goto 1426/0,-1220.88,-4826.62,30,0
-    .goto 1426/0,-1197.73,-4626.34,30,0
-    .goto 1426/0,-1178.03,-4408.980,5,0
     .goto 1426/0,-1178.53,-4396.18,5,0
-    .goto 1426/0,-1189.36,-4374.84,15,0
     .goto 1426/0,-1173.11,-4348.24,8,0
-    .goto 1426/0,-1184.44,-4333.14,6,0
     .goto 1426/0,-1221.87,-4312.78,10,0
     .goto 1426/0,-1227.78,-4290.13,8,0
     >>|cRXP_WARN_Do the Deathless Dun Morogh -> Wetlands skip|r
@@ -3043,16 +2879,8 @@ step
     .goto 1426/0,-1184.93,-4250.73,20 >>Carefully drop down the mountain side
     .isQuestAvailable 983
 step
-    .goto 1426/0,-1192.32,-4216.25,10,0
-    .goto 1426/0,-1182.96,-4196.55,8,0
-    .goto 1437/0,-1166.63,-4147.02,12,0
-    .goto 1437/0,-1162.91,-4104.03,12,0
     .goto 1437/0,-1154.64,-4060.48,12,0
-    .goto 1437/0,-1118.24,-4031.81,15,0
-    .goto 1437/0,-1092.6,-4013.35,12,0
-    .goto 1437/0,-1049.60,-3998.74,12,0
     .goto 1437/0,-1012.79,-3978.34,20,0
-    .goto 1437/0,-1022.72,-3952.43,20,0
     .goto 1437/0,-1014.03,-3904.2,12,0
     >>|cRXP_WARN_Do the Deathless Dun Morogh -> Wetlands skip|r
     >>|cRXP_WARN_Be careful of |cRXP_ENEMY_Sludginn|r (rare) before you drop down toward the coast (if he's up)|r
@@ -3066,7 +2894,6 @@ step
     .isQuestAvailable 983
 step
     #completewith next
-    .goto 1437/0,-836.21,-3796.15,10,0
     .goto 1437/0,-829.18,-3804.420,10 >>Go inside the Inn
 step
     .goto 1437/0,-823.8,-3807.180
@@ -3130,7 +2957,6 @@ step
     #requires Darkshoreshore
     #completewith next
     .goto 1439/1,536.51,6389.29,20,0
-    .goto 1439/1,528.65,6404.14,10,0
     .goto 1439/1,537.16,6417.68,10,0
     >>Go upstairs to the top floor
     .goto 1439/1,519.48,6405.89,8 >>Travel toward |cRXP_FRIENDLY_Wizbang|r
@@ -3147,7 +2973,6 @@ step
     .mob Pygmy Tide Crawler
 step
     #completewith next
-    .goto 1439/1,489.35,6450.43,20,0
     .goto 1439/1,470.35,6525.530,20,0
     .goto 1439/1,492.62,6580.99,10 >>Travel toward |cRXP_FRIENDLY_Thundris|r
 step
@@ -3179,9 +3004,6 @@ step
 step
     #requires DalmondBags
     #completewith next
-    .goto 1439/1,462.49,6525.97,20,0
-    .goto 1439/1,414.68,6472.70,20,0
-    .goto 1439/1,383.89,6445.62,20,0
     .goto 1439/1,362.93,6434.27,12 >>Travel toward |cRXP_FRIENDLY_Terenthis|r
 step
     #requires DalmondBags
@@ -3202,10 +3024,6 @@ step
     .itemcount 4592,<20
 step
     #completewith next
-    .goto 1439/1,569.26,6373.14,50,0
-    .goto 1439/1,596.11,6334.27,50,0
-    .goto 1439/1,592.84,6265.72,50,0
-    .goto 1439/1,600.70,6228.600,50,0
     .goto 1439/1,567.29,6154.370,50,0
     >>Kill |cRXP_ENEMY_Pygmy Tide Crawlers|r. Loot them for their |cRXP_LOOT_Crawler Legs|r
     .complete 983,1 --Crawler Leg (6)
@@ -3224,9 +3042,6 @@ step
     >>|cRXP_WARN_Do not attempt to fight the|r |cRXP_ENEMY_Blackwood Windtalker|r
     .complete 984,1 --Find a corrupt furbolg camp (1)
 step
-    .goto 1439/1,411.40,5873.15,60,0
-    .goto 1439/1,400.27,5788.0,60,0
-    .goto 1439/1,427.78,5680.58,60,0
     .goto 1439/1,415.33,5434.30
     >>|cRXP_WARN_Use|r |T134335:0|t[Tharnariun's Hope] |cRXP_WARN_on a |cRXP_ENEMY_Rabid Thistle Bear|r. It has a 50-yard range|r
     >>|cRXP_WARN_Be careful as they cast|r |T135914:0|t[Rabies] |cRXP_WARN_(Instant Melee: Reduces ALL health regen by 50% for 10 Minutes)|r
@@ -3267,12 +3082,8 @@ step
     .target Sentinel Tysha Moonblade
 step
     #label Relics
-    .goto 1439/1,206.39,5802.41,50,0
-    .goto 1439/1,117.96,5820.32,50,0
     .goto 1439/1,71.46,5788.00,50,0
-    .goto 1439/1,87.18,5713.77,50,0
     .goto 1439/1,93.07,5585.83,50,0
-    .goto 1439/1,165.78,5564.870,50,0
     .goto 1439/1,242.41,5641.72,50,0
     .goto 1439/1,206.39,5802.41
     >>Kill |cRXP_ENEMY_Cursed Highbornes|r and |cRXP_ENEMY_Writhing Highbornes|r
@@ -3320,20 +3131,11 @@ step
     .accept 956 >> Accept Bashal'Aran
     .target Asterion
 step
-    .goto 1439/1,-38.58,6739.5,45,0
-    .goto 1439/1,-66.75,6683.61,45,0
     .goto 1439/1,-67.40,6672.25,45,0
     .goto 1439/1,-34.00,6601.51,45,0
-    .goto 1439/1,-115.22,6626.40,45,0
-    .goto 1439/1,-160.41,6690.16,45,0
     .goto 1439/1,-187.27,6708.930,45,0
-    .goto 1439/1,-165.65,6728.15,45,0
     .goto 1439/1,-38.58,6739.5,45,0
-    .goto 1439/1,-66.75,6683.61,45,0
-    .goto 1439/1,-67.40,6672.25,45,0
     .goto 1439/1,-34.00,6601.51,45,0
-    .goto 1439/1,-115.22,6626.40,45,0
-    .goto 1439/1,-160.41,6690.16,45,0
     .goto 1439/1,-187.27,6708.930,45,0
     .goto 1439/1,-165.65,6728.15
     >>Kill |cRXP_ENEMY_Deth'ryll Satyrs|r. Loot them for the |cRXP_LOOT_Ancient Moonstone Seal|r
@@ -3412,10 +3214,6 @@ step
 step
     #requires Gwennyth
     #completewith Bones
-    .goto 1439/1,569.26,6373.14,50,0
-    .goto 1439/1,596.11,6334.27,50,0
-    .goto 1439/1,592.84,6265.72,50,0
-    .goto 1439/1,600.70,6228.600,50,0
     .goto 1439/1,567.29,6154.370,50,0
     >>Kill |cRXP_ENEMY_Pygmy Tide Crawlers|r and |cRXP_ENEMY_Young Reef Crawlers|r. Loot them for their |cRXP_LOOT_Crawler Legs|r
     .complete 983,1 --Crawler Leg (6)
@@ -3461,7 +3259,6 @@ step
     .collect 4592,40,4681,1 --Longjaw Mud Snapper (40)
     .target Laird
 step
-    .goto 1439/1,539.13,6409.82,12,0
     .goto 1439/1,600.70,6425.100
     >>Talk to |cRXP_FRIENDLY_Cerellean|r
     .accept 963 >>Accept For Love Eternal
@@ -3483,19 +3280,11 @@ step
     .complete 4681,1 --Sea Turtle Remains (1)
 step
     .goto 1439/1,575.81,6381.430,50,0
-    .goto 1439/1,596.77,6329.91,50,0
-    .goto 1439/1,581.05,6209.82,50,0
-    .goto 1439/1,575.15,6144.32,50,0
     .goto 1439/1,545.68,6010.270,50,0
-    .goto 1439/1,634.10,5983.63,50,0
     .goto 1439/1,634.76,5915.51,50,0
     .goto 1439/1,537.82,5840.4,50,0
     .goto 1439/1,575.81,6381.430,50,0
-    .goto 1439/1,596.77,6329.91,50,0
-    .goto 1439/1,581.05,6209.82,50,0
-    .goto 1439/1,575.15,6144.32,50,0
     .goto 1439/1,545.68,6010.270,50,0
-    .goto 1439/1,634.10,5983.63,50,0
     .goto 1439/1,634.76,5915.51,50,0
     .goto 1439/1,537.82,5840.40
     .xp 11+7825 >> Grind to 7825+/8800xp
@@ -3569,27 +3358,17 @@ step
 step
     #completewith next
     .goto 1426/0,-831.81,-5108.330,30,0
-    .goto 1426/0,-859.39,-5144.450,30,0
     .goto 1426/0,-1124.84,-5283.99,150 >> Travel to the skip spot. Hug the left side of the mountain en route
 step
     .goto 1426/0,-1161.78,-5289.24,12,0
-    .goto 1426/0,-1173.60,-5313.54,12,0
     .goto 1426/0,-1187.88,-5327.66,4,0
     .goto 1426/0,-1199.70,-5327.00,6,0
     .goto 1426/0,-1224.33,-5245.58,10,0
     .goto 1426/0,-1239.60,-5239.670,4,0
     .goto 1426/0,-1243.54,-5243.93,4,0
     .goto 1426/0,-1251.91,-5233.100,8,0
-    .goto 1426/0,-1241.07,-5180.89,15,0
-    .goto 1426/0,-1225.81,-5086.99,12,0
-    .goto 1426/0,-1224.82,-4952.70,15,0
-    .goto 1426/0,-1220.88,-4826.62,30,0
-    .goto 1426/0,-1197.73,-4626.34,30,0
-    .goto 1426/0,-1178.03,-4408.980,5,0
     .goto 1426/0,-1178.53,-4396.18,5,0
-    .goto 1426/0,-1189.36,-4374.84,15,0
     .goto 1426/0,-1173.11,-4348.24,8,0
-    .goto 1426/0,-1184.44,-4333.14,6,0
     .goto 1426/0,-1221.87,-4312.78,10,0
     .goto 1426/0,-1227.78,-4290.13,8,0
     >>|cRXP_WARN_Do the Deathless Dun Morogh -> Wetlands skip|r
@@ -3598,16 +3377,8 @@ step
     .goto 1426/0,-1184.93,-4250.73,20 >>Carefully drop down the mountain side
     .isQuestAvailable 983
 step
-    .goto 1426/0,-1192.32,-4216.25,10,0
-    .goto 1426/0,-1182.96,-4196.55,8,0
-    .goto 1437/0,-1166.63,-4147.02,12,0
-    .goto 1437/0,-1162.91,-4104.03,12,0
     .goto 1437/0,-1154.64,-4060.48,12,0
-    .goto 1437/0,-1118.24,-4031.81,15,0
-    .goto 1437/0,-1092.6,-4013.35,12,0
-    .goto 1437/0,-1049.60,-3998.74,12,0
     .goto 1437/0,-1012.79,-3978.34,20,0
-    .goto 1437/0,-1022.72,-3952.43,20,0
     .goto 1437/0,-1014.03,-3904.2,12,0
     >>|cRXP_WARN_Do the Deathless Dun Morogh -> Wetlands skip|r
     >>|cRXP_WARN_Be careful of |cRXP_ENEMY_Sludginn|r (rare) before you drop down toward the coast (if he's up)|r
@@ -3622,7 +3393,6 @@ step
 --VV Custom Video
 step
     #completewith next
-    .goto 1437/0,-836.21,-3796.15,10,0
     .goto 1437/0,-829.18,-3804.420,10 >>Go inside the Inn
 step
     .goto 1437/0,-823.8,-3807.180
@@ -3686,7 +3456,6 @@ step
     #requires Darkshoreshore
     #completewith next
     .goto 1439/1,536.51,6389.29,20,0
-    .goto 1439/1,528.65,6404.14,10,0
     .goto 1439/1,537.16,6417.68,10,0
     >>Go upstairs to the top floor
     .goto 1439/1,519.48,6405.89,8 >>Travel toward |cRXP_FRIENDLY_Wizbang|r
@@ -3713,8 +3482,6 @@ step << skip
     #requires DalmondBags
     #completewith next
     .goto 1439/1,462.49,6525.97,20,0
-    .goto 1439/1,414.68,6472.70,20,0
-    .goto 1439/1,383.89,6445.62,20,0
     .goto 1439/1,362.93,6434.27,12 >>Travel toward |cRXP_FRIENDLY_Terenthis|r
 step
     >>Talk to |cRXP_FRIENDLY_Terenthis|r and |cRXP_FRIENDLY_Tharnariun|r
@@ -3803,20 +3570,11 @@ step
     .accept 956 >> Accept Bashal'Aran
     .target Asterion
 step
-    .goto 1439/1,-38.58,6739.5,45,0
-    .goto 1439/1,-66.75,6683.61,45,0
     .goto 1439/1,-67.40,6672.25,45,0
     .goto 1439/1,-34.00,6601.51,45,0
-    .goto 1439/1,-115.22,6626.40,45,0
-    .goto 1439/1,-160.41,6690.16,45,0
     .goto 1439/1,-187.27,6708.930,45,0
-    .goto 1439/1,-165.65,6728.15,45,0
     .goto 1439/1,-38.58,6739.5,45,0
-    .goto 1439/1,-66.75,6683.61,45,0
-    .goto 1439/1,-67.40,6672.25,45,0
     .goto 1439/1,-34.00,6601.51,45,0
-    .goto 1439/1,-115.22,6626.40,45,0
-    .goto 1439/1,-160.41,6690.16,45,0
     .goto 1439/1,-187.27,6708.930,45,0
     .goto 1439/1,-165.65,6728.15
     >>Kill |cRXP_ENEMY_Deth'ryll Satyrs|r. Loot them for the |cRXP_LOOT_Ancient Moonstone Seal|r
@@ -3865,10 +3623,6 @@ step
 step
     #requires Gwennyth
     #completewith Bones
-    .goto 1439/1,569.26,6373.14,50,0
-    .goto 1439/1,596.11,6334.27,50,0
-    .goto 1439/1,592.84,6265.72,50,0
-    .goto 1439/1,600.70,6228.600,50,0
     .goto 1439/1,567.29,6154.370,50,0
     >>Kill |cRXP_ENEMY_Pygmy Tide Crawlers|r and |cRXP_ENEMY_Young Reef Crawlers|r. Loot them for their |cRXP_LOOT_Crawler Legs|r
     .complete 983,1 --Crawler Leg (6)
@@ -3946,12 +3700,8 @@ step
     .target Sentinel Tysha Moonblade
 step
     #label Relics
-    .goto 1439/1,206.39,5802.41,50,0
-    .goto 1439/1,117.96,5820.32,50,0
     .goto 1439/1,71.46,5788.00,50,0
-    .goto 1439/1,87.18,5713.77,50,0
     .goto 1439/1,93.07,5585.83,50,0
-    .goto 1439/1,165.78,5564.870,50,0
     .goto 1439/1,242.41,5641.72,50,0
     .goto 1439/1,206.39,5802.41
     >>Kill |cRXP_ENEMY_Cursed Highbornes|r and |cRXP_ENEMY_Writhing Highbornes|r
@@ -4029,7 +3779,6 @@ step
     .collect 4592,40,4681,1 --Longjaw Mud Snapper (40)
     .target Laird
 step
-    .goto 1439/1,539.13,6409.82,12,0
     .goto 1439/1,600.70,6425.100
     >>Talk to |cRXP_FRIENDLY_Cerellean|r
     .turnin 963 >>Turn in For Love Eternal
@@ -4051,19 +3800,11 @@ step
     .complete 4681,1 --Sea Turtle Remains (1)
 step
     .goto 1439/1,575.81,6381.430,50,0
-    .goto 1439/1,596.77,6329.91,50,0
-    .goto 1439/1,581.05,6209.82,50,0
-    .goto 1439/1,575.15,6144.32,50,0
     .goto 1439/1,545.68,6010.270,50,0
-    .goto 1439/1,634.10,5983.63,50,0
     .goto 1439/1,634.76,5915.51,50,0
     .goto 1439/1,537.82,5840.4,50,0
     .goto 1439/1,575.81,6381.430,50,0
-    .goto 1439/1,596.77,6329.91,50,0
-    .goto 1439/1,581.05,6209.82,50,0
-    .goto 1439/1,575.15,6144.32,50,0
     .goto 1439/1,545.68,6010.270,50,0
-    .goto 1439/1,634.10,5983.63,50,0
     .goto 1439/1,634.76,5915.51,50,0
     .goto 1439/1,537.82,5840.40
     .xp 11+7825 >> Grind to 7825+/8800xp
@@ -4142,7 +3883,6 @@ step
     .target Mountaineer Cobbleflint
 step
     #completewith next
-    .goto 1432/0,-2635.61,-5879.14,12,0
     .goto 1432/0,-2645.27,-5874.91,12,0
     .goto 1432/0,-2631.48,-5847.50,12 >> Enter the Bunker. Go to the top floor
 step
@@ -4182,7 +3922,6 @@ step
     .target Mountaineer Cobbleflint
 step
     #completewith next
-    .goto 1432/0,-2635.61,-5879.14,12,0
     .goto 1432/0,-2645.27,-5874.91,12,0
     .goto 1432/0,-2631.48,-5847.50,12 >> Enter the Bunker. Go to the top floor
 step
@@ -4193,8 +3932,6 @@ step
     .target Captain Rugelfuss
 step << skip
     #completewith next
-    .goto 1432/0,-2586.52,-5740.99,20,0
-    .goto 1432/0,-2569.14,-5673.30,20,0
     .goto 1432/0,-2531.62,-5638.34,30 >>Go back into the Tunnel
 step << skip
     .goto 1432/0,-2513.42,-5618.48
@@ -4260,7 +3997,6 @@ step
     .isOnQuest 307
 step
     #label Gear
-    .goto 1432/0,-2971.58,-4854.31,12,0
     .goto 1432/0,-2998.33,-4868.66,12,0
     .goto 1432/0,-2965.79,-4891.84,12,0
     .goto 1432/0,-2983.99,-4892.58,12,0
@@ -4383,7 +4119,6 @@ step
     .mob +Forest Lurker
     .xp >13+5500,1 << Gnome
 step
-    .goto 1432/0,-3019.30,-5354.50,10,0
     >>Talk to |cRXP_FRIENDLY_Brock|r and |cRXP_FRIENDLY_Jern|r
     >>|cRXP_WARN_They can be inside or outside the building|r
     .turnin 6392 >>Turn in Return to Brock << Gnome
@@ -4445,9 +4180,7 @@ step << Gnome
     .isOnQuest 6392
 step << Gnome
     #completewith next
-    .goto 1432/0,-3266.44,-5656.19,50,0
     .goto 1432/0,-3354.99,-5726.64,50,0
-    .goto 1432/0,-3425.60,-5738.42,50,0
     .goto 1432/0,-3781.98,-5702.54,20 >>Travel toward |cRXP_FRIENDLY_Aldren|r
 step << Gnome
     #completewith Boast
@@ -4474,7 +4207,6 @@ step << Gnome
 step << Gnome
     #completewith next
     .goto 1432/0,-3816.18,-5786.250,30,0
-    .goto 1432/0,-4013.68,-5791.58,40,0
     .goto 1432/0,-4124.56,-5742.100,40,0
     .goto 1432/0,-4258.62,-5650.48,15,0
     .goto 1432/0,-4296.41,-5694.63,20 >>Travel to |cRXP_FRIENDLY_Daryl|r
@@ -4568,16 +4300,12 @@ step
     #sticky
     #label Kadrell
     .goto 1432/0,-2902.07,-5398.28,40,0
-    .goto 1432/0,-2945.10,-5360.20,40,0
-    .goto 1432/0,-3015.71,-5335.73,40,0
-    .goto 1432/0,-3025.09,-5318.44,40,0
     .goto 1432/0,-3017.64,-5274.66
     >>Talk to |cRXP_FRIENDLY_Kadrell|r
     >>|cRXP_FRIENDLY_Kadrell|r |cRXP_WARN_patrols along the main Thelsamar road|r
     .turnin 416,2 >> Turn in Rat Catching
     .target Mountaineer Kadrell
 step << Gnome
-    .goto 1432/0,-3019.30,-5354.50,10,0
     >>Talk to |cRXP_FRIENDLY_Brock|r and |cRXP_FRIENDLY_Jern|r
     >>|cRXP_WARN_They can be inside or outside the building|r
     .turnin 6392 >>Turn in Return to Brock
@@ -4608,8 +4336,6 @@ step << Gnome
     .target Brock Stoneseeker
 step
     #completewith next
-    .goto 1432/0,-2966.06,-5365.72,12,0
-    .goto 1432/0,-2969.92,-5377.12,12,0
     >>Go inside the Inn
     .goto 1432/0,-2954.42,-5394.10,10 >>Travel toward |cRXP_FRIENDLY_Vidra|r
 step
@@ -4691,7 +4417,6 @@ step
 step
     #completewith next
     .goto 1453/0,574.95,-8388.30,20,0
-    .goto 1453/0,614.33,-8380.77,20,0
     .goto 1453/0,638.26,-8342.22,15 >>Travel toward |cRXP_FRIENDLY_Billibub|r
 step
     .goto 1453/0,638.26,-8342.22
@@ -4706,7 +4431,6 @@ step
     .target Furen Longbeard
 step
     #completewith next
-    .goto 1453/0,663.94,-8451.76,20,0
     .goto 1453/0,686.79,-8473.27,20,0
     .goto 1453/0,678.86,-8562.64,20,0
     .goto 1453/0,711.26,-8587.38,20,0
@@ -4721,13 +4445,8 @@ step
 step
     #completewith next
     .goto 1453/0,739.49,-8661.68,15,0
-    .goto 1453/0,720.67,-8699.06,15,0
-    .goto 1453/0,728.33,-8718.06,15,0
-    .goto 1453/0,699.16,-8743.88,15,0
     .goto 1453/0,674.29,-8775.79,15,0
-    .goto 1453/0,686.25,-8815.41,8,0
     .goto 1453/0,684.24,-8820.34,4,0
-    .goto 1453/0,687.46,-8818.01,6,0
     .goto 1453/0,854.42,-8965.28,12,0
     >>|cRXP_WARN_Jump up onto the torch, then drop down to get under Stormwind|r
     >>|cRXP_WARN_With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward|r
@@ -4745,14 +4464,12 @@ step
 step
     #completewith next
     .goto 1453/0,887.22,-9017.80,10,0
-    .goto 1453/0,871.36,-9013.14,10,0
     .goto 1453/0,868.8,-9004.27,8,0
     .goto 1453/0,877.00,-9008.03,6,0
     .goto 1453/0,863.96,-9001.40,8,0
     .goto 1453/0,928.62,-9010.10,15,0
     .goto 1453/0,962.63,-8990.73,15,0
     .goto 1453/0,949.86,-9009.380,10,0
-    .goto 1453/0,942.34,-9001.49,8,0
     >>Exit the Mage Tower
     .goto 1453/0,948.65,-8994.50,10 >>Travel toward |cRXP_FRIENDLY_Charys|r
 step
@@ -4764,12 +4481,9 @@ step
     .target Charys Yserian
 step
     #completewith next
-    .goto 1453/0,852.40,-8920.10,20,0
     .goto 1453/0,829.01,-8901.28,20,0
-    .goto 1453/0,789.22,-8904.59,20,0
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
-    .goto 1453/0,827.54,-8850.19,15,0
     .goto 1453/0,822.16,-8865.60,10 >>Travel toward |cRXP_FRIENDLY_Adair|r
     .money <0.0090
 step
@@ -4784,7 +4498,6 @@ step << skip
     .goto 1453/0,661.38,-8858.16,12,0
     .goto 1453/0,680.61,-8829.39,12,0
     .goto 1453/0,717.44,-8847.32,12,0
-    .goto 1453/0,693.24,-8891.51,12,0
     .goto 1453/0,681.28,-8888.01,10 >>Travel toward |cRXP_FRIENDLY_Roberto|r
 step << skip
     .goto 1453/0,681.28,-8888.01
@@ -4969,7 +4682,6 @@ step
    .goto 1439/1,292.85,7083.16,50,0
    .goto 1439/1,592.18,6666.14,50,0
    .goto 1439/1,565.33,6925.96,50,0
-   .goto 1439/1,478.21,6985.78,50,0
    .goto 1439/1,292.85,7083.16,50,0
    .goto 1439/1,592.18,6666.14,50,0
    .goto 1439/1,565.33,6925.96,50,0
@@ -5092,10 +4804,8 @@ step
     .goto 1439/1,161.19,5684.51,50,0
     .goto 1439/1,108.79,5608.10,50,0
     .goto 1439/1,155.95,5757.00,50,0
-    .goto 1439/1,161.19,5684.51,50,0
     .goto 1439/1,108.79,5608.10,50,0
     .goto 1439/1,155.95,5757.00,50,0
-    .goto 1439/1,161.19,5684.51,50,0
     .goto 1439/1,108.79,5608.10
     >>Kill |cRXP_ENEMY_Anaya Dawnrunner|r. Loot her for |cRXP_LOOT_Anaya's Pendant|r
     .complete 963,1 --Anaya's Pendant (1)
@@ -5195,7 +4905,6 @@ step
     .target Laird
     .isOnQuest 982
 step
-    .goto 1439/1,539.13,6409.82,12,0
     .goto 1439/1,600.70,6425.100
     >>Talk to |cRXP_FRIENDLY_Cerellean|r
     .turnin 963 >>Turn in For Love Eternal
@@ -5229,8 +4938,6 @@ step
     .money <0.0500
 step
     #completewith next
-    .goto 1439/1,488.69,6451.300,20,0
-    .goto 1439/1,487.38,6481.870,20,0
     .goto 1439/1,489.35,6506.32,15 >>Travel toward |cRXP_FRIENDLY_Hollee|r
 step
     .goto 1439/1,489.35,6506.32
@@ -5271,8 +4978,6 @@ step
     .target Gorbold Steelhand
 step
     #completewith next
-    .goto 1439/1,476.25,6479.25,15,0
-    .goto 1439/1,478.21,6446.50,15,0
     .goto 1439/1,473.63,6439.07,20 >>Travel toward Glynda
 step
     .goto 1439/1,473.63,6439.07
@@ -5406,7 +5111,6 @@ step
     #completewith next
     .goto 1439/1,-578.30,6956.96,60,0
     .goto 1439/1,-629.39,7042.98,60,0
-    .goto 1439/1,-538.35,7099.75,60,0
     .goto 1439/1,-499.70,7221.14,60,0
     .goto 1439/1,-674.59,7333.80,60,0
     .goto 1439/1,-637.91,7415.02,60,0
@@ -5421,13 +5125,11 @@ step
 step
     .goto 1439/1,-578.30,6956.96,60,0
     .goto 1439/1,-629.39,7042.98,60,0
-    .goto 1439/1,-538.35,7099.75,60,0
     .goto 1439/1,-499.70,7221.14,60,0
     .goto 1439/1,-674.59,7333.80,60,0
     .goto 1439/1,-637.91,7415.02,60,0
     .goto 1439/1,-578.30,6956.96,60,0
     .goto 1439/1,-629.39,7042.98,60,0
-    .goto 1439/1,-538.35,7099.75,60,0
     .goto 1439/1,-499.70,7221.14,60,0
     .goto 1439/1,-674.59,7333.80,60,0
     .goto 1439/1,-637.91,7415.02
@@ -5446,7 +5148,6 @@ step
     .accept 966 >>Accept The Tower of Althalaxx
     .target Balthule Shadowstrike
 step
-    .goto 1439/1,-684.41,7176.60,50,0
     .goto 1439/1,-749.91,7153.90,50,0
     .goto 1439/1,-875.02,7228.570,50,0
     .goto 1439/1,-684.41,7176.60,50,0
@@ -5478,7 +5179,6 @@ step
     >>|cRXP_WARN_This has a 5 second cast time|r
     .complete 947,1,4 --Scaber Stalk (5)
 step
-    .goto 1439/1,-690.31,6751.29,12,0
     .goto 1439/1,-706.68,6748.23,12,0
     .goto 1439/1,-719.13,6787.530,12,0
     >>Stay on the upper level of the cave. Drop down if there's no |cRXP_LOOT_Death Cap|r on the upper level
@@ -5601,7 +5301,6 @@ step
     #completewith next
     .goto 1453/0,686.25,-8815.41,8,0
     .goto 1453/0,684.24,-8820.34,4,0
-    .goto 1453/0,687.46,-8818.01,6,0
     .goto 1453/0,854.42,-8965.28,12,0
     >>|cRXP_WARN_Jump up onto the torch, then drop down to get under Stormwind|r
     >>|cRXP_WARN_With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward|r
@@ -5624,7 +5323,6 @@ step
     .money <0.14
 step
     #completewith next
-    .goto 1453/0,618.90,-8796.58,12,0
     .goto 1453/0,612.99,-8795.96,10 >>Travel toward |cRXP_FRIENDLY_Woo Ping|r
 step
     .goto 1453/0,612.99,-8795.96
@@ -5633,8 +5331,6 @@ step
     .target Woo Ping
 step
     #completewith next
-    .goto 1453/0,612.45,-8806.18,12,0
-    .goto 1453/0,528.43,-8850.28,20,0
     .goto 1453/0,532.20,-8863.72,15,0
     .goto 1453/0,490.12,-8835.67,10 >>Travel toward |cRXP_FRIENDLY_Dungar|r
 step << Human
@@ -5654,8 +5350,6 @@ step
 step << Gnome
     #completewith next
     #label Stormwind1
-    .goto 1453/0,494.56,-8865.78,12,0
-    .goto 1453/0,495.77,-8870.44,8,0
     .goto 1453/0,504.24,-8956.31,40 >>Drop down to the ledge below |cRXP_FRIENDLY_Dungar|r
 step << Gnome
     #completewith next
@@ -5858,13 +5552,10 @@ step
     .complete 399,1 --A Simple Compass (1)
 step
     #label Oil
-    .goto 1436/0,1708.02,-10578.80,60,0
     .goto 1436/0,1772.07,-10493.63,60,0
     .goto 1436/0,1839.27,-10496.90,60,0
     .goto 1436/0,1863.07,-10251.20,60,0
     .goto 1436/0,1635.92,-10621.27,60,0
-    .goto 1436/0,1708.02,-10578.80,60,0
-    .goto 1436/0,1772.07,-10493.63,60,0
     .goto 1436/0,1839.27,-10496.90,60,0
     .goto 1436/0,1863.07,-10251.20,60,0
     .goto 1436/0,1635.92,-10621.27
@@ -5881,7 +5572,6 @@ step
     .goto 1436/0,1952.67,-10751.7,60,0
     .goto 1436/0,1991.52,-10927.40,60,0
     .goto 1436/0,1874.97,-10996.000,60,0
-    .goto 1436/0,1929.22,-11019.80,60,0
     .goto 1436/0,1917.67,-11086.77,30 >> AoE the Gnoll Camps
     >>AoE |cRXP_ENEMY_Riverpaw Herbalists|r, |cRXP_ENEMY_Riverpaw Mongrels|r, and |cRXP_ENEMY_Riverpaw Brutes|r. Loot them for their |cRXP_LOOT_Gnoll Paws|r
     >>If you find |cRXP_ENEMY_Old Murk-Eye|r, skip this step
@@ -5900,31 +5590,9 @@ step
     .accept 104 >> Accept The Coastal Menace
     .target Captain Grayson
 step
-    .goto 1436/0,1829.47,-11357.20,70,0
-    .goto 1436/0,1795.87,-11402.47,70,0
     .goto 1436/0,1778.37,-11374.70,70,0
-    .goto 1436/0,1829.47,-11357.20,70,0
-    .goto 1436/0,1900.52,-11319.87,70,0
-    .goto 1436/0,1955.12,-11284.17,70,0
-    .goto 1436/0,1984.17,-11236.33,70,0
-    .goto 1436/0,1999.57,-11160.50,70,0
-    .goto 1436/0,2009.37,-11093.53,70,0
-    .goto 1436/0,2042.27,-11064.37,70,0
-    .goto 1436/0,2062.22,-11032.40,70,0
-    .goto 1436/0,2076.57,-10959.13,70,0
     .goto 1436/0,2097.22,-10934.40,70,0
-    .goto 1436/0,1829.47,-11357.20,70,0
     .goto 1436/0,1795.87,-11402.47,70,0
-    .goto 1436/0,1778.37,-11374.70,70,0
-    .goto 1436/0,1829.47,-11357.20,70,0
-    .goto 1436/0,1900.52,-11319.87,70,0
-    .goto 1436/0,1955.12,-11284.17,70,0
-    .goto 1436/0,1984.17,-11236.33,70,0
-    .goto 1436/0,1999.57,-11160.50,70,0
-    .goto 1436/0,2009.37,-11093.53,70,0
-    .goto 1436/0,2042.27,-11064.37,70,0
-    .goto 1436/0,2062.22,-11032.40,70,0
-    .goto 1436/0,2076.57,-10959.13,70,0
     .goto 1436/0,2097.22,-10934.40
     >>AoE |cRXP_ENEMY_Old Murk-Eye|r. Loot him for the |cRXP_LOOT_Scale of Old Murk-Eye|r
     .complete 104,1 --Scale of Old Murk-Eye
@@ -5951,8 +5619,6 @@ step
     .target Grimbooze Thunderbrew
 step
     #completewith next
-    .goto 1436/0,1309.72,-11213.000,60,0
-    .goto 1436/0,1206.12,-11142.30,60,0
     .goto 1436/0,1177.07,-11100.30,60,0
     >>AoE |cRXP_ENEMY_Defias Knuckledusters|r and |cRXP_ENEMY_Defias Highwaymen|r. Loot them for their |cRXP_LOOT_Red Leather Bandanas|r
     >>|cRXP_WARN_Be careful as the |cRXP_ENEMY_Defias Highwaymen|r cast|r |T132090:0|t[Backstab] |cRXP_WARN_(deals double damage from behind)|r
@@ -5992,8 +5658,6 @@ step
     #label AoE1
     .goto 1436/0,1383.92,-10636.43,60,0
     .goto 1436/0,1328.97,-10454.90,60,0
-    .goto 1436/0,1414.72,-10314.43,60,0
-    .goto 1436/0,1389.52,-10270.330,60,0
     .goto 1436/0,1457.77,-10209.90,150 >> Travel toward The Molsen Farm
     .isOnQuest 153
 step
@@ -6015,7 +5679,6 @@ step
     .mob +Young Fleshripper
 step
     .goto 1436/0,1471.77,-10022.07,60,0
-    .goto 1436/0,1402.12,-10018.80,60,0
     .goto 1436/0,1310.77,-9885.10
     >>AoE |cRXP_ENEMY_Defias Trappers|r and |cRXP_ENEMY_Defias Smugglers|r. Loot them for their |cRXP_LOOT_Red Leather Bandanas|r
     >>|cRXP_WARN_Be careful as the |cRXP_ENEMY_Defias Trappers|r cast|r |T132090:0|t[Backstab] |cRXP_WARN_and|r |T132149:0|t[Net]
@@ -6043,7 +5706,6 @@ step
     .complete 64,1 --Furlbrow's Pocket Watch (1)
 step
     #completewith Oats
-    .goto 1436/0,1249.17,-9898.87,60,0
     .goto 1436/0,1207.17,-9940.4,60,0
     >>AoE |cRXP_ENEMY_Harvest Watchers|r
     .complete 9,1 --Harvest Watcher (20)
@@ -6057,7 +5719,6 @@ step
     .mob Riverpaw Gnoll
 step
     .goto 1436/0,1184.07,-9623.77,60,0
-    .goto 1436/0,1133.67,-9649.43,60,0
     .goto 1436/0,1058.07,-9591.80
     >>AoE |cRXP_ENEMY_Murloc Coastrunners|r and |cRXP_ENEMY_Murloc Raiders|r. Loot them for their |cRXP_LOOT_Murloc Eyes|r
     .collect 730,3,38,1 --Murloc Eye (3)
@@ -6086,7 +5747,6 @@ step
     .goto 1436/0,919.82,-9852.90
     .target +Verna Furlbrow
 step
-    .goto 1436/0,926.47,-10207.80,80,0
     .goto 1436/0,908.27,-10506.000
     >>AoE |cRXP_ENEMY_Goretusks|r and |cRXP_ENEMY_Young Goretusks|r. Loot them for their |cRXP_LOOT_Goretusk Livers|r and |cRXP_LOOT_Goretusk Snouts|r
     >>AoE |cRXP_ENEMY_Fleshrippers|r and |cRXP_ENEMY_Young Fleshrippers|r. Loot them for their |cRXP_LOOT_Stringy Vulture Meat|r
@@ -6100,7 +5760,6 @@ step
     .mob +Fleshripper
     .mob +Young Fleshripper
 step
-    .goto 1436/0,1167.27,-10110.73,60,0
     .goto 1436/0,1207.17,-9940.40
     >>AoE |cRXP_ENEMY_Harvest Watchers|r
     .complete 9,1 --Harvest Watcher (20)
@@ -6155,7 +5814,6 @@ step
     #completewith next
     .goto 1453/0,686.25,-8815.41,8,0
     .goto 1453/0,684.24,-8820.34,4,0
-    .goto 1453/0,687.46,-8818.01,6,0
     .goto 1453/0,854.42,-8965.28,12,0
     >>|cRXP_WARN_Jump up onto the torch, then drop down to get under Stormwind|r
     >>|cRXP_WARN_With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward|r
@@ -6173,14 +5831,12 @@ step
 step
     #completewith next
     .goto 1453/0,887.22,-9017.80,10,0
-    .goto 1453/0,871.36,-9013.14,10,0
     .goto 1453/0,868.8,-9004.27,8,0
     .goto 1453/0,877.00,-9008.03,6,0
     .goto 1453/0,863.96,-9001.40,8,0
     .goto 1453/0,928.62,-9010.10,15,0
     .goto 1453/0,962.63,-8990.73,15,0
     .goto 1453/0,949.86,-9009.380,10,0
-    .goto 1453/0,942.34,-9001.49,8,0
     >>Exit the Mage Tower
     .goto 1453/0,948.65,-8994.50,10 >>Travel toward |cRXP_FRIENDLY_Charys|r
 step
@@ -6191,13 +5847,8 @@ step
     .target Charys Yserian
 step
     #completewith next
-    .goto 1453/0,958.74,-8987.870,20,0
-    .goto 1453/0,941.80,-8918.49,20,0
     .goto 1453/0,916.79,-8891.960,20,0
-    .goto 1453/0,948.65,-8816.30,20,0
-    .goto 1453/0,946.64,-8803.31,20,0
     .goto 1453/0,970.57,-8772.740,20,0
-    .goto 1453/0,1030.92,-8747.20,20,0
     .goto 1453/0,1049.34,-8750.330,20,0
     .goto 1453/0,1093.16,-8779.020,10 >>Travel toward |cRXP_FRIENDLY_Argos|r
 step
@@ -6216,7 +5867,6 @@ step
     .goto 1453/0,661.38,-8858.16,12,0
     .goto 1453/0,680.61,-8829.39,12,0
     .goto 1453/0,717.44,-8847.32,12,0
-    .goto 1453/0,693.24,-8891.51,12,0
     .goto 1453/0,681.28,-8888.01,10 >>Travel toward |cRXP_FRIENDLY_Roberto|r
 step
     .goto 1453/0,681.28,-8888.01
@@ -6499,9 +6149,7 @@ step
     .use 13536
     .isOnQuest 950
 step
-    .goto 1439/1,626.24,4633.89,40,0
     .goto 1439/1,569.26,4572.76,40,0
-    .goto 1439/1,626.24,4633.89,40,0
     .goto 1439/1,602.01,4678.87,40,0
     .goto 1439/1,892.83,4517.30
     >>Escort |cRXP_FRIENDLY_Remtravel|r
@@ -6589,9 +6237,6 @@ step
    .isOnQuest 950
 step
     #completewith next
-    .goto 1439/1,586.29,5048.73,60,0
-    .goto 1439/1,583.01,5124.71,60,0
-    .goto 1439/1,647.86,5180.600,60,0
     .goto 1439/1,621.66,5210.29,60,0
     >>AoE |cRXP_ENEMY_Reef Crawlers|r. Loot them for their |cRXP_LOOT_Fine Crab Chunks|r
     .complete 1138,1 --Fine Crab Chunks (6)
@@ -6604,11 +6249,7 @@ step
     .accept 4728 >>Accept Beached Sea Creature
     .isOnQuest 950
 step
-    .goto 1439/1,621.66,5210.29,60,0
     .goto 1439/1,647.86,5180.600,60,0
-    .goto 1439/1,583.01,5124.71,60,0
-    .goto 1439/1,586.29,5048.73,60,0
-    .goto 1439/1,609.21,4921.66,60,0
     .goto 1439/1,631.48,4858.78,60,0
     .goto 1439/1,702.88,4809.00
     >>AoE |cRXP_ENEMY_Reef Crawlers|r. Loot them for their |cRXP_LOOT_Fine Crab Chunks|r
@@ -6644,9 +6285,7 @@ step
     .accept 4728 >>Accept Beached Sea Creature
 step
     #completewith next
-    .goto 1439/1,621.66,5210.29,60,0
     .goto 1439/1,647.86,5180.600,60,0
-    .goto 1439/1,583.01,5124.71,60,0
     .goto 1439/1,586.29,5048.73,60,0
     >>AoE |cRXP_ENEMY_Reef Crawlers|r. Loot them for their |cRXP_LOOT_Fine Crab Chunks|r
     .complete 1138,1 --Fine Crab Chunks (6)
@@ -6660,8 +6299,6 @@ step
     .unitscan Murkdeep
 step
     #completewith next
-    .goto 1439/1,609.21,4921.66,60,0
-    .goto 1439/1,631.48,4858.78,60,0
     .goto 1439/1,702.88,4809.00,60,0
     >>AoE |cRXP_ENEMY_Reef Crawlers|r. Loot them for their |cRXP_LOOT_Fine Crab Chunks|r
     .complete 1138,1 --Fine Crab Chunks (6)
@@ -6672,7 +6309,6 @@ step
     >>|cRXP_WARN_This has a 5 second cast time|r
     .accept 4730 >>Accept Beached Sea Creature
 step
-    .goto 1439/1,793.27,4764.89,60,0
     .goto 1439/1,840.43,4696.77
     >>AoE |cRXP_ENEMY_Encrusted Tide Crawlers|r. Loot them for their |cRXP_LOOT_Fine Crab Chunks|r
     .complete 1138,1 --Fine Crab Chunks (6)
@@ -6722,9 +6358,7 @@ step
     .accept 731 >> Accept The Absent Minded Prospector
     .target Prospector Remtravel
 step
-    .goto 1439/1,626.24,4633.89,40,0
     .goto 1439/1,569.26,4572.76,40,0
-    .goto 1439/1,626.24,4633.89,40,0
     .goto 1439/1,602.01,4678.87,40,0
     .goto 1439/1,410.09,4519.49
     >>Escort |cRXP_FRIENDLY_Remtravel|r
@@ -6844,17 +6478,11 @@ step
     .complete 986,1 --Fine Moonstalker Pelt (5)
     .mob Moonstalker Sire
 step
-    .goto 1439/1,63.60,4833.89,60,0
-    .goto 1439/1,119.27,4764.89,60,0
     .goto 1439/1,217.52,4686.29,60,0
-    .goto 1439/1,311.84,4708.13,60,0
     .goto 1439/1,406.82,4733.45,60,0
     .goto 1439/1,444.15,4850.92,60,0
-    .goto 1439/1,287.61,4815.11,60,0
     .goto 1439/1,63.60,4833.89,60,0
-    .goto 1439/1,119.27,4764.89,60,0
     .goto 1439/1,217.52,4686.29,60,0
-    .goto 1439/1,311.84,4708.13,60,0
     .goto 1439/1,406.82,4733.45,60,0
     .goto 1439/1,444.15,4850.92,60,0
     .goto 1439/1,287.61,4815.11
@@ -6870,7 +6498,6 @@ step
     .turnin 1003 >> Turn in Buzzbox 525
     .use 13536
 step
-    .goto 1439/1,249.62,4657.91,70,0
     .goto 1439/1,296.78,4381.94,70,0
     .goto 1439/1,545.68,4379.32,70,0
     .goto 1439/1,537.82,4202.47,70,0
@@ -7005,8 +6632,6 @@ step
 step
     #completewith Teldrassil
     #label BoatT
-    .goto 1439/1,487.38,6479.68,20,0
-    .goto 1439/1,489.35,6454.36,20,0
     .goto 1439/1,527.99,6409.82,20,0
     .goto 1439/1,782.79,6504.57,20,0
     .goto 1439/1,765.10,6590.60,50 >>Travel toward the Darnassus Boat
@@ -7032,8 +6657,6 @@ step
     .goto 1438/1,1018.75,8564.77,100 >> Take the Boat to Teldrassil
 step
     #completewith next
-    .goto 1438/1,987.69,8651.99,60,0
-    .goto 1438/1,922.52,8678.46,40,0
     .goto 1438/1,888.40,8676.08,20,0
     .goto 1438/1,841.05,8641.121,20 >>Travel toward |cRXP_FRIENDLY_Vesprystus|r
 step
@@ -7048,7 +6671,6 @@ step
 step
     #completewith next
     .goto 1457/1,2536.83,9898.58,30,0
-    .goto 1457/1,2534.08,9772.82,30,0
     .goto 1457/1,2549.00,9727.09,30,0
     .goto 1457/1,2607.74,9642.04,20 >>Travel toward |cRXP_FRIENDLY_Greywhisker|r
 step
@@ -7123,7 +6745,6 @@ step
     #requires Bank1
     .goto 1453/0,686.25,-8815.41,8,0
     .goto 1453/0,684.24,-8820.34,4,0
-    .goto 1453/0,687.46,-8818.01,6,0
     .goto 1453/0,854.42,-8965.28,12,0
     >>|cRXP_WARN_Jump up onto the torch, then drop down to get under Stormwind|r
     >>|cRXP_WARN_With Shadows on "Fair" or "Low", get in the middle of Derek the Dinosaur's feet (the lighter part of the dirt) just before the blue void, then walk straight forward|r
@@ -7147,14 +6768,12 @@ step
 step
     #completewith Charys
     .goto 1453/0,887.22,-9017.80,10,0
-    .goto 1453/0,871.36,-9013.14,10,0
     .goto 1453/0,868.8,-9004.27,8,0
     .goto 1453/0,877.00,-9008.03,6,0
     .goto 1453/0,863.96,-9001.40,8,0
     .goto 1453/0,928.62,-9010.10,15,0
     .goto 1453/0,962.63,-8990.73,15,0
     .goto 1453/0,949.86,-9009.380,10,0
-    .goto 1453/0,942.34,-9001.49,8,0
     >>Exit the Mage Tower
     .goto 1453/0,948.65,-8994.50,10 >>Travel toward |cRXP_FRIENDLY_Charys|r
 step
@@ -7178,12 +6797,9 @@ step
     .itemcount 4371,<1
 step
     #completewith Adair
-    .goto 1453/0,852.40,-8920.10,20,0
     .goto 1453/0,829.01,-8901.28,20,0
-    .goto 1453/0,789.22,-8904.59,20,0
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
-    .goto 1453/0,827.54,-8850.19,15,0
     .goto 1453/0,822.16,-8865.60,10 >>Travel toward |cRXP_FRIENDLY_Adair|r
 step
     .goto 1453/0,822.16,-8865.60
@@ -7213,8 +6829,6 @@ step
     .target Brother Kristoff
 step
     #completewith next
-    .goto 1453/0,737.74,-8571.69,15,0
-    .goto 1453/0,736.26,-8558.06,12,0
     .goto 1453/0,719.86,-8550.36,12 >>Travel toward |cRXP_FRIENDLY_Baros|r
 step
     .goto 1453/0,719.86,-8550.36
@@ -7232,7 +6846,6 @@ step
     #completewith next
     .goto 1453/0,453.16,-8533.33,30,0
     .goto 1453/0,405.03,-8486.89,20,0
-    .goto 1453/0,442.94,-8427.47,20,0
     .goto 1453/0,435.41,-8381.66,20,0
     .goto 1453/0,383.66,-8345.63,12 >>Travel toward |cRXP_FRIENDLY_Milton|r
 step
@@ -7244,11 +6857,8 @@ step
 step
     #completewith next
     .goto 1453/0,435.41,-8381.66,20,0
-    .goto 1453/0,442.94,-8427.47,20,0
     .goto 1453/0,405.03,-8486.89,20,0
-    .goto 1453/0,450.74,-8539.51,30,0
     .goto 1453/0,551.02,-8658.37,20,0
-    .goto 1453/0,509.88,-8819.71,12,0
     .goto 1453/0,518.35,-8822.040,12 >>Travel toward |cRXP_FRIENDLY_Felicia|r
 step
     .goto 1453/0,518.35,-8822.040
@@ -7258,13 +6868,10 @@ step
     .target Felicia Gump
 step
     #completewith next
-    .goto 1453/0,508.41,-8803.04,30,0
     .goto 1453/0,575.62,-8741.370,30,0
     .goto 1453/0,603.58,-8771.67,30,0
-    .goto 1453/0,530.45,-8847.41,20,0
     .goto 1453/0,532.33,-8863.54,20,0
     .goto 1453/0,494.56,-8865.78,12,0
-    .goto 1453/0,495.77,-8870.44,8,0
     .goto 1453/0,504.24,-8956.31,40 >>Drop down to the ledge below |cRXP_FRIENDLY_Dungar|r
 step
     #completewith next
@@ -7274,9 +6881,6 @@ step << skip
     #requires PaxtonT
     .goto 1429/0,398.72,-9085.76,50,0
     .goto 1429/0,125.22,-9079.98,20,0
-    .goto 1429/0,-139.95,-8910.09,50,0
-    .goto 1429/0,-158.00,-8901.52,10,0
-    .goto 1429/0,-174.32,-8881.39,10,0
     >>Take the Mountain Path toward |cRXP_FRIENDLY_Paxton|r
     .goto 1429/0,-186.46,-8874.91,10 >>Travel toward |cRXP_FRIENDLY_Paxton|r
 step
@@ -7295,8 +6899,6 @@ step
 step
     #completewith next
     #requires FarleyHome
-    .goto 1429/0,-158.00,-8901.52,10,0
-    .goto 1429/0,-174.32,-8881.39,10,0
     .goto 1429/0,-186.46,-8874.91,10 >>Travel toward |cRXP_FRIENDLY_Paxton|r
 step
     #requires FarleyHome
@@ -7307,8 +6909,6 @@ step
     .target Brother Paxton
 step
     #completewith Theo
-    .goto 1429/0,-174.32,-8881.39,10,0
-    .goto 1429/0,-158.00,-8901.52,10,0
     .goto 1429/0,-140.30,-8916.57,10,0
     .goto 1429/0,-464.48,-9142.47,30,0
     .goto 1429/0,-701.54,-9538.960,15 >>Take the Mountain Path toward the Tower of Azora
@@ -7355,7 +6955,6 @@ step
     .target Barkeep Hann
 step
     #completewith Viktori
-    .goto 1431/0,-1164.94,-10533.15,10,0
     .goto 1431/0,-1159.00,-10544.31,10 >>Exit the Inn
 step
     #completewith next
@@ -7452,8 +7051,6 @@ step
     .mob +Great Goretusk
     .skill cooking,<50,1
 step
-    .goto 1433/0,-1907.75,-9625.90,60,0
-    .goto 1433/0,-1893.64,-9592.880,60,0
     .goto 1433/0,-1938.36,-9591.440
     >>Talk to |cRXP_FRIENDLY_Parker|r
     .accept 244 >>Accept Encroaching Gnolls
@@ -7547,12 +7144,7 @@ step
     .target Shawn
 step
     .goto 1433/0,-2250.09,-9360.78,90,0
-    .goto 1433/0,-2174.32,-9386.56,90,0
-    .goto 1433/0,-2147.41,-9308.08,90,0
-    .goto 1433/0,-2090.96,-9373.82,90,0
     .goto 1433/0,-1986.76,-9324.30,90,0
-    .goto 1433/0,-2246.40,-9359.92,90,0
-    .goto 1433/0,-2309.57,-9376.28,90,0
     .goto 1433/0,-2397.70,-9363.97
     >>|cRXP_WARN_Swim underwater and check the spawn locations. There are 8 locations with 2 spawns up at once|r
     >>Open the |cRXP_PICK_Glinting Mud|r. Loot it for |cRXP_LOOT_Hilary's Necklace|r
@@ -7605,7 +7197,6 @@ step
     .skill cooking,<50,1
 step
     .goto 1433/0,-1907.75,-9625.90,60,0
-    .goto 1433/0,-1893.64,-9592.880,60,0
     .goto 1433/0,-1938.36,-9591.440
     >>Talk to |cRXP_FRIENDLY_Parker|r
     .turnin 129 >>Turn in A Free Lunch
@@ -7613,15 +7204,9 @@ step
     .target Guard Parker
 step
     #label Gnolls3
-    .goto 1433/0,-2209.06,-9790.24,60,0
-    .goto 1433/0,-2242.71,-9792.700,60,0
-    .goto 1433/0,-2271.14,-9774.31,60,0
     .goto 1433/0,-2321.94,-9776.63,60,0
     .goto 1433/0,-2512.32,-9603.17,60,0
     .goto 1433/0,-2209.06,-9790.24,60,0
-    .goto 1433/0,-2242.71,-9792.700,60,0
-    .goto 1433/0,-2271.14,-9774.31,60,0
-    .goto 1433/0,-2321.94,-9776.63,60,0
     .goto 1433/0,-2512.32,-9603.17
     >>AoE the |cRXP_ENEMY_Redridge Mongrels|r, |cRXP_ENEMY_Redridge Thrashers|r, and |cRXP_ENEMY_Redridge Poachers|r
     >>|cRXP_WARN_Remember to deadzone the|r |cRXP_ENEMY_Redridge Poachers|r
@@ -7662,7 +7247,6 @@ step
     .isOnQuest 89
 step << skip
     #completewith next
-    .goto 1433/0,-2205.58,-9232.350,10,0
     .goto 1433/0,-2197.99,-9224.68,8 >>Go inside the Town Hall
 step
     .goto 1433/0,-2377.51,-9229.460,60,0
@@ -7746,7 +7330,6 @@ step
     .mob Redridge Brute
 step
     #completewith Herbalist
-    .goto 1433/0,-2366.23,-9110.87,60,0
     .goto 1433/0,-2270.06,-9155.47,60,0
     >>AoE |cRXP_ENEMY_Redridge Mystics|r and |cRXP_ENEMY_Redridge Brutes|r Loot them for their |cRXP_LOOT_Iron Pikes|r and |cRXP_LOOT_Iron Rivets|r
     .complete 89,1 --Iron Pike (5)
@@ -7773,7 +7356,6 @@ step
     .target Martie Jainrose
 step
     #completewith next
-    .goto 1433/0,-1955.50,-9381.63,60,0
     .goto 1433/0,-1920.12,-9343.55,60,0
     >>AoE |cRXP_ENEMY_Great Goretusks|r. Loot them for |cRXP_LOOT_Great Goretusk Snouts|r
     .collect 2296,5,92,1 --Great Goretusk Snout (5)
@@ -7795,8 +7377,6 @@ step
     .goto 1433/0,-1950.08,-9206.58,60,0
     .goto 1433/0,-2024.97,-9145.04,60,0
     .goto 1433/0,-1955.50,-9381.63,60,0
-    .goto 1433/0,-1920.12,-9343.55,60,0
-    .goto 1433/0,-1950.08,-9206.58,60,0
     .goto 1433/0,-2024.97,-9145.04,60,0
     .goto 1433/0,-1955.50,-9381.63,60,0
     .goto 1433/0,-1920.12,-9343.55
@@ -7812,7 +7392,6 @@ step
     .mob Redridge Mystic
     .mob Redridge Brute
 step
-    .goto 1433/0,-1994.15,-9037.03,60,0
     .goto 1433/0,-2017.59,-8984.62,40 >>Travel to the Rethban Caverns
     .isOnQuest 347
 step
@@ -7932,8 +7511,6 @@ step
     .target Smith Argus
 step
     #completewith next
-    .goto 1429/0,-158.00,-8901.52,10,0
-    .goto 1429/0,-174.32,-8881.39,10,0
     .goto 1429/0,-186.46,-8874.91,10 >>Travel toward |cRXP_FRIENDLY_Paxton|r
 step
     .goto 1429/0,-186.46,-8874.91
@@ -7959,14 +7536,12 @@ step
 step
     #completewith CharysEnd
     .goto 1453/0,887.22,-9017.80,10,0
-    .goto 1453/0,871.36,-9013.14,10,0
     .goto 1453/0,868.8,-9004.27,8,0
     .goto 1453/0,877.00,-9008.03,6,0
     .goto 1453/0,863.96,-9001.40,8,0
     .goto 1453/0,928.62,-9010.10,15,0
     .goto 1453/0,962.63,-8990.73,15,0
     .goto 1453/0,949.86,-9009.380,10,0
-    .goto 1453/0,942.34,-9001.49,8,0
     >>Exit the Mage Tower
     .goto 1453/0,948.65,-8994.50,10 >>Travel toward |cRXP_FRIENDLY_Charys|r
 step
@@ -8006,12 +7581,9 @@ step
     .target Charys Yserian
 step
     #completewith next
-    .goto 1453/0,852.40,-8920.10,20,0
     .goto 1453/0,829.01,-8901.28,20,0
-    .goto 1453/0,789.22,-8904.59,20,0
     .goto 1453/0,758.31,-8878.78,20,0
     .goto 1453/0,810.33,-8832.44,20,0
-    .goto 1453/0,827.54,-8850.19,15,0
     .goto 1453/0,822.16,-8865.60,10 >>Travel toward |cRXP_FRIENDLY_Adair|r
 step
     #label AdairX

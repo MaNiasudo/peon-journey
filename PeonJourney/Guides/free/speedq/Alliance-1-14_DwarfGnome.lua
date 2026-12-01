@@ -31,7 +31,6 @@ step
 step << Warrior/Warlock/Shaman
     #season 0,1
     #completewith next
-    .goto 1426/0,396.83,-6260.36,50,0--c:1426,28.533,72.587
     .goto 1426/0,411.31,-6231.46,50,0--c:1426,28.239,71.707
     +|cRXP_WARN_Kill and loot |cRXP_ENEMY_Ragged Young Wolves|r until you have 10 copper or more of vendor trash|r
     >>|cRXP_WARN_Unequip your|r |T132665:0|t[Acolyte's Robe]|cRXP_WARN_,|r |T135005:0|t[Acolyte's Shirt]|cRXP_WARN_,|r |T134581:0|t[Acolyte's Pants]|cRXP_WARN_, and|r |T132535:0|t[Acolyte's Shoes] |cRXP_WARN_so you can vendor them for 4 copper|r << Warlock
@@ -44,7 +43,6 @@ step << Warrior/Warlock/Shaman
     #season 0,1
     #optional
     #completewith next
-    .goto 1426/0,384.08,-6136.15,12,0--c:1426,28.792,68.804
     .goto 1426/0,376.84,-6122.46,12 >> Enter Anvilmar--c:1426,28.939,68.387
 step << Warrior/Warlock/Shaman
     #season 0,1
@@ -93,12 +91,7 @@ step
     .goto 1426/0,347.78,-6283.31,0--c:1426,29.529,73.286
     .goto 1426/0,417.32,-6342.47,0--c:1426,28.117,75.088
     .goto 1426/0,395.65,-6257.07,0--c:1426,28.557,72.487
-    .goto 1426/0,347.78,-6283.31,60,0--c:1426,29.529,73.286
-    .goto 1426/0,371.17,-6326.71,60,0--c:1426,29.054,74.608
     .goto 1426/0,395.60,-6365.23,60,0--c:1426,28.558,75.781
-    .goto 1426/0,417.32,-6342.47,60,0--c:1426,28.117,75.088
-    .goto 1426/0,444.65,-6317.62,60,0--c:1426,27.562,74.331
-    .goto 1426/0,433.28,-6277.96,60,0--c:1426,27.793,73.123
     .goto 1426/0,395.65,-6257.07,60,0--c:1426,28.557,72.487
     >>Kill |cRXP_ENEMY_Ragged Young Wolves|r. Loot them for their |cRXP_LOOT_Tough Wolf Meat|r
     .complete 179,1 --Collect Tough Wolf Meat (x8)
@@ -108,12 +101,7 @@ step
     .goto 1426/0,347.78,-6283.31,0--c:1426,29.529,73.286
     .goto 1426/0,417.32,-6342.47,0--c:1426,28.117,75.088
     .goto 1426/0,395.65,-6257.07,0--c:1426,28.557,72.487
-    .goto 1426/0,347.78,-6283.31,60,0--c:1426,29.529,73.286
-    .goto 1426/0,371.17,-6326.71,60,0--c:1426,29.054,74.608
     .goto 1426/0,395.60,-6365.23,60,0--c:1426,28.558,75.781
-    .goto 1426/0,417.32,-6342.47,60,0--c:1426,28.117,75.088
-    .goto 1426/0,444.65,-6317.62,60,0--c:1426,27.562,74.331
-    .goto 1426/0,433.28,-6277.96,60,0--c:1426,27.793,73.123
     .goto 1426/0,395.65,-6257.07,60,0--c:1426,28.557,72.487
     .xp 2 >> Grind to level 2
     .mob Ragged Young Wolf
@@ -173,9 +161,6 @@ step << Warlock
     #optional
     #requires FrostmaneC
     #completewith Feathers
-    .goto 1426/0,467.65,-6526.80,20,0--c:1426,27.095,80.702
-    .goto 1426/0,459.28,-6531.59,20,0--c:1426,27.265,80.848
-    .goto 1426/0,430.13,-6538.78,20,0--c:1426,27.857,81.067
     .goto 1426/0,388.81,-6607.11,50 >> Travel toward the |cRXP_ENEMY_Frostmane Novices|r inside--c:1426,28.696,83.148
 step << Warlock
     #season 0,1
@@ -183,11 +168,9 @@ step << Warlock
     .goto 1426/0,388.81,-6607.11,0--c:1426,28.696,83.148
     .goto 1426/0,313.95,-6512.09,0--c:1426,30.216,80.254
     .goto 1426/0,388.81,-6607.11,40,0--c:1426,28.696,83.148
-    .goto 1426/0,373.88,-6585.96,40,0--c:1426,28.999,82.504
     .goto 1426/0,359.16,-6555.59,15,0--c:1426,29.298,81.579
     .goto 1426/0,371.81,-6542.10,40,0--c:1426,29.041,81.168
     .goto 1426/0,321.87,-6582.06,40,0--c:1426,30.055,82.385
-    .goto 1426/0,305.82,-6528.90,40,0--c:1426,30.381,80.766
     .goto 1426/0,313.95,-6512.09,40,0--c:1426,30.216,80.254
     >>Kill |cRXP_ENEMY_Frostmane Novices|r inside. Loot them for their |cRXP_LOOT_Feather Charms|r
     .complete 1599,1 --Collect Feather Charm (x3)
@@ -221,7 +204,6 @@ step << Warlock
     #optional
     #requires BeginningsHS
     #completewith next
-    .goto 1426/0,384.08,-6136.15,12,0--c:1426,28.792,68.804
     .goto 1426/0,376.84,-6122.46,12 >> Enter Anvilmar << Warlock--c:1426,28.939,68.387
 step << Warlock
     #season 0,1
@@ -294,13 +276,8 @@ step << Hunter
     .goto 1426/0,528.43,-6444.55,0--c:1426,25.861,78.197
     .goto 1426/0,634.07,-6512.19,0--c:1426,23.716,80.257
     .goto 1426/0,784.04,-6367.10,0--c:1426,20.671,75.838
-    .goto 1426/0,528.43,-6444.55,45,0--c:1426,25.861,78.197
     .goto 1426/0,502.77,-6451.51,45,0--c:1426,26.382,78.409
-    .goto 1426/0,520.06,-6498.96,45,0--c:1426,26.031,79.854
-    .goto 1426/0,634.07,-6512.19,45,0--c:1426,23.716,80.257
-    .goto 1426/0,677.41,-6502.50,45,0--c:1426,22.836,79.962
     .goto 1426/0,684.90,-6467.24,45,0--c:1426,22.684,78.888
-    .goto 1426/0,766.41,-6387.49,45,0--c:1426,21.029,76.459
     .goto 1426/0,784.04,-6367.10,45,0--c:1426,20.671,75.838
     >>Kill |cRXP_ENEMY_Frostmane Troll Whelps|r
     .complete 182,1 --Kill Frostmane Troll Whelp (x14)
@@ -319,7 +296,6 @@ step << Paladin/Warlock/Hunter/Shaman
 step << Paladin/Warlock/Hunter/Shaman
     #optional
     #completewith next
-    .goto 1426/0,384.08,-6136.15,12,0--c:1426,28.792,68.804
     >>|cRXP_WARN_You have 5 minutes to return to Anvilmar before|r |T132791:0|t[Durnan's Scalding Mornbrew] |cRXP_WARN_expires|r
     .goto 1426/0,376.84,-6122.46,12 >> Enter Anvilmar--c:1426,28.939,68.387
 step << Paladin/Warlock/Hunter/Shaman
@@ -434,7 +410,6 @@ step
     #optional
     #requires FrostMCave1
     #completewith Grelin
-    .goto 1426/0,408.41,-6498.37,15,0--c:1426,28.298,79.836
     .goto 1426/0,361.42,-6472.33,15,0--c:1426,29.252,79.043
     .goto 1426/0,300.50,-6509.17,50 >> Travel towards |cRXP_ENEMY_Grik'nir the Cold|r inside--c:1426,30.489,80.165
 step
@@ -453,7 +428,6 @@ step
     #optional
     #completewith Stolen
     .goto 1426/0,361.42,-6472.33,15,0--c:1426,29.252,79.043
-    .goto 1426/0,408.41,-6498.37,15,0--c:1426,28.298,79.836
     .goto 1426/0,467.51,-6526.96,20 >> Exit the Frostmane Cave--c:1426,27.098,80.707
     .subzoneskip 132
 step << !Paladin !Warlock !Hunter !Shaman
@@ -647,7 +621,6 @@ step
     .target Hands Springsprocket::6782
     .accept 2160 >>Accept Supplies to Tannok
 step
-    .goto 1426/0,111.82,-6206.61,15,0
     .goto 1426/0,46.32,-6037.19,15 >> Travel through Coldridge Pass
     .subzoneskip 800,1
     .isOnQuest 2160
@@ -746,7 +719,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1426/0,-510.30,-5586.06,8,0--c:1426,46.952,52.050
     .goto 1426/0,-520.20,-5582.41,8 >> Enter the Thunderbrew Distillery--c:1426,47.153,51.939
 step
     .goto 1426/0,-523.35,-5590.82
@@ -1066,13 +1038,7 @@ step
     .goto 1426/0,-545.02,-5979.70,0--c:1426,47.657,64.039
     .goto 1426/0,-477.45,-5840.42,0--c:1426,46.285,59.797
     .goto 1426/0,-350.34,-6020.97,60,0--c:1426,43.704,65.296
-    .goto 1426/0,-400.82,-6033.74,60,0--c:1426,44.729,65.685
-    .goto 1426/0,-420.47,-6001.47,60,0--c:1426,45.128,64.702
-    .goto 1426/0,-468.88,-5989.88,60,0--c:1426,46.111,64.349
-    .goto 1426/0,-545.02,-5979.70,60,0--c:1426,47.657,64.039
     .goto 1426/0,-635.00,-5924.90,60,0--c:1426,49.484,62.370
-    .goto 1426/0,-618.85,-5841.90,60,0--c:1426,49.156,59.842
-    .goto 1426/0,-631.01,-5809.49,60,0--c:1426,49.403,58.855
     .goto 1426/0,-587.67,-5751.47,60,0--c:1426,48.523,57.088
     .goto 1426/0,-477.45,-5840.42,60,0--c:1426,46.285,59.797
     .mob +Young Black Bear
@@ -1083,12 +1049,7 @@ step
     .goto 1426/0,-687.75,-5577.13,0--c:1426,50.555,51.778
     .goto 1426/0,-337.93,-5806.37,60,0--c:1426,43.452,58.760
     .goto 1426/0,-412.64,-5685.48,60,0--c:1426,44.969,55.078
-    .goto 1426/0,-352.51,-5580.64,60,0--c:1426,43.748,51.885
-    .goto 1426/0,-376.88,-5549.06,60,0--c:1426,44.243,50.923
-    .goto 1426/0,-409.14,-5523.41,60,0--c:1426,44.898,50.142
     .goto 1426/0,-433.62,-5497.31,60,0--c:1426,45.395,49.347
-    .goto 1426/0,-566.45,-5515.60,60,0--c:1426,48.092,49.904
-    .goto 1426/0,-619.88,-5552.01,60,0--c:1426,49.177,51.013
     .goto 1426/0,-687.75,-5577.13,60,0--c:1426,50.555,51.778
     .mob +Large Crag Boar
     .mob +Crag Boar
@@ -1162,7 +1123,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1426/0,10.96,-5596.04,20,0--c:1426,36.368,52.354
     .goto 1426/0,31.94,-5585.40,15,0--c:1426,35.942,52.030
     .goto 1426/0,99.17,-5572.99,20 >> Travel toward |cRXP_FRIENDLY_Tundra MacGrann|r
 step
@@ -1291,12 +1251,10 @@ step
     .mob Frostmane Headhunter
 step
     #optional
-    .goto 1426/0,572.06,-5534.28,20,0--c:1426,24.975,50.473
     .goto 1426/0,586.49,-5546.20,20 >> Run up the side of the cave entrance. Jump down into Frostmane Hold--c:1426,24.682,50.836
     .isOnQuest 287
 step
     #label Headhunters
-    .goto 1426/0,628.400,-5579.500,20,0
     .goto 1426/0,696.600,-5674.600,20,0
     .goto 1426/0,746.900,-5614.900,20,0
     .goto 1426/0,695.300,-5528.300,20,0
@@ -1500,7 +1458,6 @@ step << Hunter
     .target Foreman Stonebrow
     .goto 1426/0,-1600.30,-5726.590
 step << Hunter
-    .goto 1426/0,-2197.02,-5279.07,45,0
     .goto 1426/0,-2329.60,-5163.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Pilot Hammerfoot|r
     .accept 419 >> Accept The Lost Pilot
@@ -1538,12 +1495,9 @@ step
     .goto 1426/0,-278.93,-5364.47,15 >> Travel up the mountain slope to Shimmer Ridge--c:1426,42.254,45.301
 step
     #label ShimmerweedCollect
-    .goto 1426/0,-212.24,-5364.43,60,0
-    .goto 1426/0,-241.79,-5308.62,55,0
     .goto 1426/0,-153.14,-5190.42,50,0
     .goto 1426/0,-271.34,-5003.27,50,0
     .goto 1426/0,-153.14,-5190.42,50,0
-    .goto 1426/0,-241.79,-5308.62,50,0
     .goto 1426/0,-212.24,-5364.43
     .goto 1426/0,-143.29,-5288.92,0
     .goto 1426/0,-241.79,-5059.08,0
@@ -2044,7 +1998,6 @@ step
     .mob Rockjaw Ambusher
 step
     #label SpyMap
-    .goto 1426/0,-2009.87,-5860.22,40,0
     .goto 1426/0,-2034.49,-5922.60
     >>Kill |cRXP_ENEMY_Dark Iron Spies|r. Loot them for the |T237385:0|t[|cRXP_LOOT_Dark Iron Map|r]
     .use 274268 >>|cRXP_WARN_Use the|r |T237385:0|t[|cRXP_LOOT_Dark Iron Map|r] |cRXP_WARN_to start the quest|r
@@ -2111,7 +2064,6 @@ step
     .target Quarrymaster Thesten
 step
     #completewith next
-    .goto 1426/0,-2165.600,-5609.000,70,0
     .goto 1426/0,-2262.200,-5622.700,20,0
     .goto 1426/0,-2350.700,-5558.700,20 >> Travel toward |cRXP_FRIENDLY_Mountaineer Barleybrew|r at the South Gate Pass
 step
@@ -2125,10 +2077,6 @@ step
     #label LochEnter
     #completewith next
     .goto 1432/0,-2448.71,-5562.26,20,0--c:1432,16.494,58.424
-    .goto 1432/0,-2534.22,-5641.56,20,0--c:1432,19.594,62.735
-    .goto 1432/0,-2566.08,-5670.83,20,0--c:1432,20.749,64.326
-    .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
-    .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
     .goto 1432/0,-2586.74,-5735.47--c:1432,21.498,67.840
     .subzone 924 >> Travel through the South Gate Pass into Loch Modan
 step
@@ -2139,7 +2087,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1432/0,-2635.61,-5879.14,12,0
     .goto 1432/0,-2645.27,-5874.91,12,0
     .goto 1432/0,-2631.48,-5847.50,12 >> Enter the Bunker. Go to the top floor
 step
@@ -2149,8 +2096,6 @@ step
     .target Captain Rugelfuss
 step
     #optional
-    .goto 1432/0,-2642.56,-5777.08,40,0--c:1432,23.522,70.102
-    .goto 1432/0,-2752.32,-5689.98,30,0--c:1432,27.501,65.367
     .goto 1432/0,-2942.75,-5375.58--c:1432,34.405,48.276
     .subzone 144 >> Travel to Thelsamar
     .isOnQuest 414
@@ -2167,7 +2112,6 @@ step
 step
     #optional
     #completewith ThelsaHS
-    .goto 1432/0,-2966.70,-5365.90,10,0--c:1432,35.273,47.750
     .goto 1432/0,-2971.11,-5374.97,12 >> Enter the Stoutlager Inn--c:1432,35.433,48.243
 step
     .goto 1432/0,-2954.42,-5394.10
@@ -2212,10 +2156,7 @@ step << Dwarf/Gnome
 step
     .line Loch Modan,36.72,41.97,37.24,43.19,37.33,45.63,36.77,46.20,35.19,46.88,32.67,49.71,35.19,46.88,36.77,46.20,37.33,45.63,37.24,43.19,36.72,41.97
     .goto 1432/0,-3006.61,-5259.57,15,0
-    .goto 1432/0,-3020.95,-5282.02,15,0
     .goto 1432/0,-3023.44,-5326.90,15,0
-    .goto 1432/0,-3007.99,-5337.390,15,0
-    .goto 1432/0,-2964.41,-5349.90,15,0
     .goto 1432/0,-2894.90,-5401.96,20,0
     .goto 1432/0,-3007.99,-5337.390
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
@@ -2286,7 +2227,6 @@ step
     #optional
     #requires Algaz
     #completewith Stormpike1
-    .goto 1432/0,-2641.68,-4818.77,15,0--c:1432,23.490,18.008
     .goto 1432/0,-2663.45,-4817.87,12 >> Enter the Bunker. Go to the top floor--c:1432,24.279,17.959
 step
     #label Stormpike1
@@ -2358,9 +2298,7 @@ step
 step << Dwarf/Gnome
     #optional
     #completewith next
-    .goto 1455/0,-1161.99,-4790.54,20,0--c:1455,56.714,41.945
     .goto 1455/0,-1154.35,-4770.40,20,0--c:1455,55.748,38.127
-    .goto 1455/0,-1121.31,-4727.29,15,0--c:1455,51.569,29.956
     .goto 1455/0,-1106.10,-4718.00,12,0--c:1455,49.645,28.195
     .goto 1455/0,-1120.93,-4708.06,10 >>Travel toward |cRXP_FRIENDLY_Golnir Bouldertoe|r inside the building
 step << Dwarf/Gnome
@@ -2736,7 +2674,6 @@ step << Warrior
 step << Warlock
     #optional
     #completewith next
-    .goto 1453/0,988.44,-8942.15,20,0
     .goto 1453/0,1015.33,-8978.9,15 >> Travel to The Slaughtered Lamb and go downstairs
 step << Warlock
     .goto 1453/0,1029.89,-8971.06
@@ -2883,18 +2820,10 @@ step << Warlock
     .accept 123 >> Accept The Collector
     .unitscan Gruff Swiftbite
 step << Warlock
-    .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
     .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
     .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,598.29,-9946.33,70,0
-    .goto 1429/0,629.53,-10020.39,70,0
-    .goto 1429/0,660.77,-10085.20,70,0
-    .goto 1429/0,598.29,-10112.98,70,0
     .goto 1429/0,636.47,-10112.98
     >>Kill |cRXP_ENEMY_Hogger|r. Loot him for his |cRXP_LOOT_Claw|r
     >>|cRXP_ENEMY_Hogger|r |cRXP_WARN_can spawn in multiple locations|r
@@ -2966,7 +2895,6 @@ step << skip
     >>|cRXP_WARN_Enter and explore Fargodeep Mine|r
     .complete 62,1 --Scout Through the Fargodeep Mine
 step << skip
-    .goto 1429/0,129.73,-9844.49,25,0
     .goto 1429/0,226.57,-9878.28,25,0
     .goto 1429/0,129.73,-9844.49,25,0
     .goto 1429/0,226.57,-9878.28,25,0
@@ -3249,7 +3177,6 @@ step << Warlock
     .target Gakin the Darkbinder
 step << Warlock
     #completewith next
-    .goto 1453/0,1042.22,-9002.21,18,0
     .goto 1453/0,1069.1,-8991.45,18,0
     .goto 1453/0,1027.43,-8991.45,18,0
     .goto 1453/0,1042.83,-8972.68
@@ -3474,7 +3401,6 @@ step << Dwarf Paladin
     #optional
     #completewith next
     .goto 1455/0,-992.20,-4742.24,20,0--c:1455,35.239,32.789
-    .goto 1455/0,-928.70,-4635.47,20,0--c:1455,27.208,12.552
     .goto 1455/0,-896.47,-4601.65,12 >>Travel toward |cRXP_FRIENDLY_Brandur Ironhammer|r
 step << Dwarf Paladin
     .goto 1455/0,-896.47,-4601.65
@@ -3485,9 +3411,7 @@ step << Dwarf Paladin
     #optional
     #completewith next
     .goto 1455/0,-914.41,-4583.36,10,0--c:1455,25.400,2.676
-    .goto 1455/0,-900.34,-4582.66,10,0--c:1455,23.621,2.544
     .goto 1455/0,-887.64,-4593.16,10,0--c:1455,22.014,4.533
-    .goto 1455/0,-886.19,-4609.61,10,0--c:1455,21.831,7.651
     .goto 1455/0,-901.49,-4630.63,10,0--c:1455,23.766,11.636
     .goto 1455/0,-931.98,-4633.49,12 >> Travel toward |cRXP_FRIENDLY_Tiza Battleforge|r upstairs--c:1455,27.622,12.177
 step << Dwarf Paladin
@@ -3536,16 +3460,12 @@ step << Dwarf Paladin
     #optional
     #label Tiza1
     #completewith Tiza2
-    .goto 1455/0,-928.86,-4636.37,15,0--c:1455,27.228,12.724
     .goto 1455/0,-914.41,-4583.36,12 >> Travel toward the staircase underneath |cRXP_FRIENDLY_Tiza Battleforge|r--c:1455,25.400,2.676
 step << Dwarf Paladin
     #optional
     #requires Tiza1
     #completewith Tiza2
-    .goto 1455/0,-914.41,-4583.36,10,0--c:1455,25.400,2.676
-    .goto 1455/0,-900.34,-4582.66,10,0--c:1455,23.621,2.544
     .goto 1455/0,-887.64,-4593.16,10,0--c:1455,22.014,4.533
-    .goto 1455/0,-886.19,-4609.61,10,0--c:1455,21.831,7.651
     .goto 1455/0,-901.49,-4630.63,10,0--c:1455,23.766,11.636
     .goto 1455/0,-931.98,-4633.49,12 >> Travel toward |cRXP_FRIENDLY_Tiza Battleforge|r upstairs--c:1455,27.622,12.177
 step << Dwarf Paladin
@@ -3607,7 +3527,6 @@ step
 step << Shaman
     #completewith shamfire
     #label southgate
-    .goto 1432/0,-2521.900,-5631.000,20,0
     .goto 1426/0,-2437.600,-5549.700,20 >> Travel through the South Gate Pass
 step << Shaman
     #completewith shamfire
@@ -3623,12 +3542,10 @@ step << Shaman
     .accept 94465 >>Accept Call of Fire
 step << Shaman
     .isOnQuest 94465
-    .goto 1426/0,-2594.100,-5335.900,20,0
     .goto 1432/0,-2641.000,-5375.700,20 >> Carefully drop down the mountain into Loch Modan
 step << Shaman
     #completewith next
     .goto 1432/0,-2915.500,-5576.500,20,0
-    .goto 1432/0,-2874.500,-5608.600,20,0
     .goto 1432/0,-2846.100,-5657.600,15 >> Travel up the mountain trail toward |cRXP_FRIENDLY_Braldir Ashmantle::257808|r
 step << Shaman
     .goto 1432/0,-2880.900,-5701.500
@@ -3788,8 +3705,6 @@ step
     .goto 1432/0,-2684.71,-5042.87,0
     .goto 1432/0,-2712.57,-5286.61,0
     .goto 1432/0,-3033.92,-4797.29,0
-    .goto 1432/0,-3033.92,-4797.29,50,0
-    .goto 1432/0,-2972.41,-4796.92,50,0
     .goto 1432/0,-2684.71,-5042.87,50,0
     .goto 1432/0,-2712.57,-5286.61,50,0
     .goto 1432/0,-3033.92,-4797.29,50,0
@@ -3854,7 +3769,6 @@ step
 step
     #optional
     #completewith next
-    .goto 1432/0,-2641.68,-4818.77,15,0--c:1432,23.490,18.008
     .goto 1432/0,-2663.45,-4817.87,15 >> Enter the Bunker--c:1432,24.279,17.959
 step
     #optional
@@ -3910,30 +3824,21 @@ step
     >>Kill |cRXP_ENEMY_Forest Lurkers|r. Loot them for their |cRXP_LOOT_Ichor|r
     .collect 3173,3,418,1 --Bear Meat (3)
     .mob +Elder Black Bear
-    .goto 1432/0,-2735.74,-4684.34,90,0
     .goto 1432/0,-2846.07,-4682.50,90,0
-    .goto 1432/0,-2782.63,-4770.80,90,0
-    .goto 1432/0,-2835.04,-4976.83,90,0
     .goto 1432/0,-2915.03,-5044.89,90,0
     .goto 1432/0,-3080.53,-5100.08,90,0
     .goto 1432/0,-2735.74,-4684.34,90,0
     .goto 1432/0,-2846.07,-4682.50,90,0
-    .goto 1432/0,-2782.63,-4770.80,90,0
-    .goto 1432/0,-2835.04,-4976.83,90,0
     .goto 1432/0,-2915.03,-5044.89,90,0
     .goto 1432/0,-3080.53,-5100.08,90,0
     .goto 1432/0,-2735.74,-4684.34
     .collect 3172,3,418,1 --Boar Intestines (3)
     .mob +Mountain Boar
-    .goto 1432/0,-3041.92,-5129.51,90,0
     .goto 1432/0,-3017.09,-5219.65,90,0
     .goto 1432/0,-2815.73,-5147.91,90,0
-    .goto 1432/0,-2757.81,-4952.91,90,0
     .goto 1432/0,-2782.63,-4903.25,90,0
-    .goto 1432/0,-3041.92,-5129.51,90,0
     .goto 1432/0,-3017.09,-5219.65,90,0
     .goto 1432/0,-2815.73,-5147.91,90,0
-    .goto 1432/0,-2757.81,-4952.91,90,0
     .goto 1432/0,-2782.63,-4903.25,90,0
     .goto 1432/0,-3041.92,-5129.51
     .collect 3174,3,418,1 --Spider Ichor (3)
@@ -3941,12 +3846,10 @@ step
     .goto 1432/0,-2873.66,-4789.19,90,0
     .goto 1432/0,-2766.08,-4866.45,90,0
     .goto 1432/0,-2926.07,-5232.53,90,0
-    .goto 1432/0,-2992.27,-5055.93,90,0
     .goto 1432/0,-3069.5,-5078.01,90,0
     .goto 1432/0,-2873.66,-4789.19,90,0
     .goto 1432/0,-2766.08,-4866.45,90,0
     .goto 1432/0,-2926.07,-5232.53,90,0
-    .goto 1432/0,-2992.27,-5055.93,90,0
     .goto 1432/0,-3069.5,-5078.01,90,0
     .goto 1432/0,-2873.66,-4789.19
 step
@@ -3958,7 +3861,6 @@ step
 step
     #optional
     #completewith FlintTinder
-    .goto 1432/0,-2966.70,-5365.90,10,0--c:1432,35.273,47.750
     .goto 1432/0,-2971.11,-5374.97,12 >> Enter the Stoutlager Inn--c:1432,35.433,48.243
 step
     .goto 1432/0,-2954.42,-5394.10
@@ -3979,10 +3881,7 @@ step
 step
     .line Loch Modan,36.72,41.97,37.24,43.19,37.33,45.63,36.77,46.20,35.19,46.88,32.67,49.71,35.19,46.88,36.77,46.20,37.33,45.63,37.24,43.19,36.72,41.97
     .goto 1432/0,-3006.61,-5259.57,15,0
-    .goto 1432/0,-3020.95,-5282.02,15,0
     .goto 1432/0,-3023.44,-5326.90,15,0
-    .goto 1432/0,-3007.99,-5337.390,15,0
-    .goto 1432/0,-2964.41,-5349.90,15,0
     .goto 1432/0,-2894.90,-5401.96,20,0
     .goto 1432/0,-3007.99,-5337.390
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
@@ -4012,7 +3911,6 @@ step
 step << Shaman
     #completewith next
     .goto 1432/0,-2915.500,-5576.500,20,0
-    .goto 1432/0,-2874.500,-5608.600,20,0
     .goto 1432/0,-2846.100,-5657.600,15 >> Travel up the mountain trail toward |cRXP_FRIENDLY_Braldir Ashmantle::257808|r again
 step << Shaman
     .goto 1432/0,-2880.900,-5701.500
@@ -4037,7 +3935,6 @@ step << Shaman
 step
     #optional
     #completewith next
-    .goto 1432/0,-2677.26,-5778.34,10,0
     .goto 1432/0,-2648.30,-5876.75,15 >> Run up the dirt path then drop down into the bunker
 step
     .goto 1432/0,-2634.59,-5842.81
@@ -4069,7 +3966,6 @@ step << Shaman
     .turnin 94468 >>Turn in Call of Fire
 step << Shaman
     .isQuestTurnedIn 94468
-    .goto 1426/0,-2594.100,-5335.900,20,0
     .goto 1432/0,-2641.000,-5375.700,20 >> Carefully drop down the mountain into Loch Modan
 step
     #loop
@@ -4103,10 +3999,6 @@ step << Dwarf Paladin
     #optional
     #completewith next
     .goto 1432/0,-2586.74,-5735.47,20,0--c:1432,21.498,67.840
-    .goto 1432/0,-2583.70,-5708.19,20,0--c:1432,21.388,66.357
-    .goto 1432/0,-2575.92,-5683.36,20,0--c:1432,21.106,65.007
-    .goto 1432/0,-2566.08,-5670.83,20,0--c:1432,20.749,64.326
-    .goto 1432/0,-2534.22,-5641.56,20,0--c:1432,19.594,62.735
     .goto 1432/0,-2444.52,-5564.02,20,0--c:1432,16.342,58.520
     .goto 1426/0,-2347.82,-5563.63--c:1426,84.262,51.367
     .zone Dun Morogh >> Travel to Dun Morogh
@@ -4177,7 +4069,6 @@ step << Shaman
     .trainer >> Train your class spells
 step << Mage/Priest/Warlock
     #ssf
-    .goto 1455/0,-894.15,-4659.43,8,0
     .goto 1455/0,-880.66,-4660.39,5,0
     .goto 1455/0,-896.50,-4653.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Harick Boulderdrum|r downstairs
@@ -4491,10 +4382,7 @@ step
     #sticky
     .line Loch Modan,36.72,41.97,37.24,43.19,37.33,45.63,36.77,46.20,35.19,46.88,32.67,49.71,35.19,46.88,36.77,46.20,37.33,45.63,37.24,43.19,36.72,41.97
     .goto 1432/0,-3006.61,-5259.57,15,0
-    .goto 1432/0,-3020.95,-5282.02,15,0
     .goto 1432/0,-3023.44,-5326.90,15,0
-    .goto 1432/0,-3007.99,-5337.390,15,0
-    .goto 1432/0,-2964.41,-5349.90,15,0
     .goto 1432/0,-2894.90,-5401.96,20,0
     .goto 1432/0,-3007.99,-5337.390
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
@@ -4540,7 +4428,6 @@ step
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Senator Barin Redstone|r
     .target Senator Barin Redstone
-    .goto 1455/0,-1058.62,-4836.37,20,0
     .goto 1455/0,-1026.28,-4872.56--c:Ironforge,39.550,57.490
     .turnin 291 >> Turn in The Reports
     .isOnQuest 291
@@ -4641,8 +4528,6 @@ step
     .goto 1432/0,-2684.71,-5042.87,0
     .goto 1432/0,-2712.57,-5286.61,0
     .goto 1432/0,-3033.92,-4797.29,0
-    .goto 1432/0,-3033.92,-4797.29,50,0
-    .goto 1432/0,-2972.41,-4796.92,50,0
     .goto 1432/0,-2684.71,-5042.87,50,0
     .goto 1432/0,-2712.57,-5286.61,50,0
     .goto 1432/0,-3033.92,-4797.29,50,0
@@ -4664,28 +4549,20 @@ step
     .mob +Elder Black Bear
     .goto 1432/0,-2735.74,-4684.34,90,0
     .goto 1432/0,-2846.07,-4682.50,90,0
-    .goto 1432/0,-2782.63,-4770.80,90,0
-    .goto 1432/0,-2835.04,-4976.83,90,0
     .goto 1432/0,-2915.03,-5044.89,90,0
     .goto 1432/0,-3080.53,-5100.08,90,0
     .goto 1432/0,-2735.74,-4684.34,90,0
     .goto 1432/0,-2846.07,-4682.50,90,0
-    .goto 1432/0,-2782.63,-4770.80,90,0
-    .goto 1432/0,-2835.04,-4976.83,90,0
     .goto 1432/0,-2915.03,-5044.89,90,0
     .goto 1432/0,-3080.53,-5100.08,90,0
     .goto 1432/0,-2735.74,-4684.34
     .collect 3172,3,418,1 --Boar Intestines (3)
     .mob +Mountain Boar
-    .goto 1432/0,-3041.92,-5129.51,90,0
     .goto 1432/0,-3017.09,-5219.65,90,0
     .goto 1432/0,-2815.73,-5147.91,90,0
-    .goto 1432/0,-2757.81,-4952.91,90,0
     .goto 1432/0,-2782.63,-4903.25,90,0
-    .goto 1432/0,-3041.92,-5129.51,90,0
     .goto 1432/0,-3017.09,-5219.65,90,0
     .goto 1432/0,-2815.73,-5147.91,90,0
-    .goto 1432/0,-2757.81,-4952.91,90,0
     .goto 1432/0,-2782.63,-4903.25,90,0
     .goto 1432/0,-3041.92,-5129.51
     .collect 3174,3,418,1 --Spider Ichor (3)
@@ -4693,22 +4570,16 @@ step
     .goto 1432/0,-2873.66,-4789.19,90,0
     .goto 1432/0,-2766.08,-4866.45,90,0
     .goto 1432/0,-2926.07,-5232.53,90,0
-    .goto 1432/0,-2992.27,-5055.93,90,0
     .goto 1432/0,-3069.5,-5078.01,90,0
     .goto 1432/0,-2873.66,-4789.19,90,0
     .goto 1432/0,-2766.08,-4866.45,90,0
     .goto 1432/0,-2926.07,-5232.53,90,0
-    .goto 1432/0,-2992.27,-5055.93,90,0
     .goto 1432/0,-3069.5,-5078.01,90,0
     .goto 1432/0,-2873.66,-4789.19
 step
     #sticky
     .line Loch Modan,36.72,41.97,37.24,43.19,37.33,45.63,36.77,46.20,35.19,46.88,32.67,49.71,35.19,46.88,36.77,46.20,37.33,45.63,37.24,43.19,36.72,41.97
-    .goto 1432/0,-3006.61,-5259.57,15,0
-    .goto 1432/0,-3020.95,-5282.02,15,0
     .goto 1432/0,-3023.44,-5326.90,15,0
-    .goto 1432/0,-3007.99,-5337.390,15,0
-    .goto 1432/0,-2964.41,-5349.90,15,0
     .goto 1432/0,-2894.90,-5401.96,20,0
     .goto 1432/0,-3007.99,-5337.390
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Mountaineer Kadrell|r
@@ -4793,7 +4664,6 @@ step
     .target Prospector Ironband
 step
     #completewith next
-    .goto 1432/0,-4280.96,-5579.66,80,0
     .goto 1432/0,-4290.89,-5645.89,25 >> Travel to The Farstrider Lodge
 step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Daryl the Youngling|r
@@ -4804,12 +4674,10 @@ step
     .goto 1432/0,-4202.90,-5667.78,60,0
     .goto 1432/0,-4122.08,-5877.67,60,0
     .goto 1432/0,-3946.10,-5828.74,60,0
-    .goto 1432/0,-4108.01,-5633.01,60,0
     .goto 1432/0,-4100.01,-5518.59,60,0
     .goto 1432/0,-4202.90,-5667.78,60,0
     .goto 1432/0,-4122.08,-5877.67,60,0
     .goto 1432/0,-3946.10,-5828.74,60,0
-    .goto 1432/0,-4108.01,-5633.01,60,0
     .goto 1432/0,-4100.01,-5518.59,60,0
     .goto 1432/0,-4202.90,-5667.78
     >>Kill |cRXP_ENEMY_Mountain Buzzards|r

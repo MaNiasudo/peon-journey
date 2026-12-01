@@ -23,6 +23,9 @@ def per_unit(level):
     return 0.018 if level >= 40 else 0.03
 
 
+GEO = None   # tools/geo.py Geo, set by the route generator: real distances between zones
+
+
 def travel_min(a, b, level):
     if a is None or b is None:
         return 0.0
@@ -30,6 +33,8 @@ def travel_min(a, b, level):
         return math.hypot(a[1] - b[1], a[2] - b[2]) * per_unit(level)
     if continent(a[0]) != continent(b[0]):
         return CONTINENT_HOP_MIN
+    if GEO is not None and a[0] in GEO.T and b[0] in GEO.T:
+        return min(GEO.walk_min(a, b, level), 3 * ZONE_HOP_MIN)
     return ZONE_HOP_MIN
 
 
@@ -48,6 +53,10 @@ def steps_minutes(steps, level, start=None):
         loc = st.get("loc")
         t += travel_min(pos, loc, level)
         pos = loc or pos
+        if "to" in st:   # fly / hs / boat / deathskip / home (tools/travel.py): their own cost, then you are there
+            t += st.get("minutes", 0.0)
+            pos = st["to"] or pos
+            continue
         if st["type"] in ("accept", "turnin"):
             t += TALK_MIN * len(st["quests"])
         elif st["type"] == "obj":

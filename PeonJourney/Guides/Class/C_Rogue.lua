@@ -168,6 +168,11 @@ step
     .goto 1421,47.12,70.99
     >>Click the |cRXP_PICK_Dead Drop|r
     .turnin 78261 >>Turn in The Horn of Xelthos
+    .accept 78307 >>Accept The Horn of Xelthos
+step
+    .goto 1421,47.12,70.99
+    >>Click the |cRXP_PICK_Dead Drop|r
+    .turnin 78307 >>Turn in The Horn of Xelthos
     .accept 78676 >>Accept The Eye of Bhossca
 step
     >>Collect |cRXP_LOOT_[Eye of Bhossca]|r from |cRXP_PICK_Padlocked Reliquary|r
@@ -177,6 +182,11 @@ step
     .goto 1421,47.12,70.99
     >>Click the |cRXP_PICK_Dead Drop|r
     .turnin 78676 >>Turn in The Eye of Bhossca
+    .accept 78699 >>Accept The Eye of Bhossca
+step
+    .goto 1421,47.12,70.99
+    >>Click the |cRXP_PICK_Dead Drop|r
+    .turnin 78699 >>Turn in The Eye of Bhossca
 step
     +|cRXP_WARN_Done:|r Pyrewood Signet Ring. Enjoy the loot. Click to finish.
 ]])
@@ -211,7 +221,7 @@ step
     .accept 8234 >>Accept Sealed Azure Bag
     .target Lord Jorach Ravenholdt
 step
-    .goto 1447,45.36,24.96
+    .goto 1447,45.48,25.9
     >>Collect |cRXP_LOOT_[Sealed Azure Bag]|r from |cRXP_ENEMY_Blackmaw Shaman|r
     *Retrieve the Sealed Azure Bag from the Timbermaw Shaman in Azshara. Then take the bag to Archmage Xylem, also found in Azshara.
     .complete 8234,1 --Sealed Azure Bag
@@ -249,35 +259,6 @@ step
     .target Lord Jorach Ravenholdt
 step
     +|cRXP_WARN_Done:|r Duskbat Drape / Ebon Mask +. Enjoy the loot. Click to finish.
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-#version 1
-<< Alliance Rogue
-#group Peon Journey - Class Quests
-#groupweight 75
-#subgroup Levels 50-60
-#name 57-60 Ravenholdt intro
-#displayname 57-60 Ravenholdt intro
-step
-    +|cRXP_WARN_MUST DO: Ravenholdt intro|r. Click to start.
-    *Reward: Ravenholdt reputation (Syndicate Sabotage gives 100 Ravenholdt rep, no item); not an ability
-step
-    .goto 1416,81.45,76.86
-    >>Talk to |cRXP_FRIENDLY_Ravenholdt Guard|r
-    .accept 6701 >>Accept Syndicate Emblems
-    .target Ravenholdt Guard
-step
-    >>Collect |cRXP_LOOT_[Syndicate Emblem]|r
-    .complete 6701,1 --Syndicate Emblems
-step
-    .goto 1416,81.45,76.86
-    >>Talk to |cRXP_FRIENDLY_Ravenholdt Guard|r
-    .turnin 6701 >>Turn in Syndicate Emblems
-    .target Ravenholdt Guard
-step
-    +|cRXP_WARN_Done:|r Ravenholdt intro. Enjoy the loot. Click to finish.
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -438,6 +419,11 @@ step
     .goto 1421,47.12,70.99
     >>Click the |cRXP_PICK_Dead Drop|r
     .turnin 78261 >>Turn in The Horn of Xelthos
+    .accept 78307 >>Accept The Horn of Xelthos
+step
+    .goto 1421,47.12,70.99
+    >>Click the |cRXP_PICK_Dead Drop|r
+    .turnin 78307 >>Turn in The Horn of Xelthos
     .accept 78676 >>Accept The Eye of Bhossca
 step
     >>Collect |cRXP_LOOT_[Eye of Bhossca]|r from |cRXP_PICK_Padlocked Reliquary|r
@@ -447,6 +433,11 @@ step
     .goto 1421,47.12,70.99
     >>Click the |cRXP_PICK_Dead Drop|r
     .turnin 78676 >>Turn in The Eye of Bhossca
+    .accept 78699 >>Accept The Eye of Bhossca
+step
+    .goto 1421,47.12,70.99
+    >>Click the |cRXP_PICK_Dead Drop|r
+    .turnin 78699 >>Turn in The Eye of Bhossca
 step
     +|cRXP_WARN_Done:|r Pyrewood Signet Ring. Enjoy the loot. Click to finish.
 ]])
@@ -481,7 +472,7 @@ step
     .accept 8234 >>Accept Sealed Azure Bag
     .target Lord Jorach Ravenholdt
 step
-    .goto 1447,45.36,24.96
+    .goto 1447,45.48,25.9
     >>Collect |cRXP_LOOT_[Sealed Azure Bag]|r from |cRXP_ENEMY_Blackmaw Shaman|r
     *Retrieve the Sealed Azure Bag from the Timbermaw Shaman in Azshara. Then take the bag to Archmage Xylem, also found in Azshara.
     .complete 8234,1 --Sealed Azure Bag
@@ -519,33 +510,4 @@ step
     .target Lord Jorach Ravenholdt
 step
     +|cRXP_WARN_Done:|r Duskbat Drape / Ebon Mask +. Enjoy the loot. Click to finish.
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-#version 1
-<< Horde Rogue
-#group Peon Journey - Class Quests
-#groupweight 75
-#subgroup Levels 50-60
-#name 57-60 Ravenholdt intro
-#displayname 57-60 Ravenholdt intro
-step
-    +|cRXP_WARN_MUST DO: Ravenholdt intro|r. Click to start.
-    *Reward: Ravenholdt reputation (Syndicate Sabotage gives 100 Ravenholdt rep, no item); not an ability
-step
-    .goto 1416,81.45,76.86
-    >>Talk to |cRXP_FRIENDLY_Ravenholdt Guard|r
-    .accept 6701 >>Accept Syndicate Emblems
-    .target Ravenholdt Guard
-step
-    >>Collect |cRXP_LOOT_[Syndicate Emblem]|r
-    .complete 6701,1 --Syndicate Emblems
-step
-    .goto 1416,81.45,76.86
-    >>Talk to |cRXP_FRIENDLY_Ravenholdt Guard|r
-    .turnin 6701 >>Turn in Syndicate Emblems
-    .target Ravenholdt Guard
-step
-    +|cRXP_WARN_Done:|r Ravenholdt intro. Enjoy the loot. Click to finish.
 ]])

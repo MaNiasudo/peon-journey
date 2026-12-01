@@ -328,7 +328,7 @@ step
     .accept 94978 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,46.86,48.45
+    .goto 2521,47.69,49.59
     >>Kill |cRXP_ENEMY_Windsong Crawler|r
     *Use the Taming Rod to tame a Windsong Crawler found near bodies of water.
     .complete 94978,1 << Skyborne --Taming the Beast
@@ -346,7 +346,7 @@ step
     .accept 94979 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,50.14,78.39
+    .goto 2521,49.65,78.99
     >>Kill |cRXP_ENEMY_Ornery Galestrider|r
     *Use the Taming Rod to tame an Ornery Galestrider in the Gustberry Lowlands.
     .complete 94979,1 << Skyborne --Taming the Beast
@@ -358,7 +358,7 @@ step
     .accept 94013 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,50.54,80.33
+    .goto 2521,51.21,80.32
     >>Kill |cRXP_ENEMY_Vuldren Alpha|r
     *Use the Taming Rod to tame a Vuldren Alpha in the Gustberry Lowlands. Practice your skills, then return the Taming Rod to Quel'ana Quickgale in Valanaar.
     .complete 94013,1 << Skyborne --Taming the Beast
@@ -370,7 +370,7 @@ step
     .accept 94050 >>Accept Training the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,59.74,72.76
+    .goto 2521,59.92,72.87
     >>Talk to |cRXP_FRIENDLY_Quel'dora Quickgale|r
     .turnin 94050 >>Turn in Training the Beast << Skyborne
     .target Quel'dora Quickgale
@@ -609,6 +609,17 @@ step
     +|cRXP_WARN_MUST DO: Taming the Beast|r. Click to start.
     *Reward: Tame Beast, Call/Dismiss Pet and your first pet; Skyborne version from Quel'ana Quickgale tames a Vuldren Alpha (new fox family)
 step
+    .goto 2521,59.56,72.63
+    >>Talk to |cRXP_FRIENDLY_Quel'ana Quickgale|r
+    .accept 94978 >>Accept Taming the Beast << Skyborne
+    .target Quel'ana Quickgale
+step
+    .goto 2521,47.69,49.59
+    >>Kill |cRXP_ENEMY_Windsong Crawler|r
+    *Use the Taming Rod to tame a Windsong Crawler found near bodies of water.
+    .complete 94978,1 << Skyborne --Taming the Beast
+    .mob Windsong Crawler
+step
     .goto 2521,45.26,44.24
     >>Talk to |cRXP_FRIENDLY_Elayaa Easewind|r
     .accept 94007 >>Accept Taming the Beast << Skyborne
@@ -616,8 +627,39 @@ step
 step
     .goto 2521,59.56,72.63
     >>Talk to |cRXP_FRIENDLY_Quel'ana Quickgale|r
+    .turnin 94978 >>Turn in Taming the Beast << Skyborne
     .turnin 94007 >>Turn in Taming the Beast << Skyborne
+    .accept 94979 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
+step
+    .goto 2521,49.65,78.99
+    >>Kill |cRXP_ENEMY_Ornery Galestrider|r
+    *Use the Taming Rod to tame an Ornery Galestrider in the Gustberry Lowlands.
+    .complete 94979,1 << Skyborne --Taming the Beast
+    .mob Ornery Galestrider
+step
+    .goto 2521,59.56,72.63
+    >>Talk to |cRXP_FRIENDLY_Quel'ana Quickgale|r
+    .turnin 94979 >>Turn in Taming the Beast << Skyborne
+    .accept 94013 >>Accept Taming the Beast << Skyborne
+    .target Quel'ana Quickgale
+step
+    .goto 2521,51.21,80.32
+    >>Kill |cRXP_ENEMY_Vuldren Alpha|r
+    *Use the Taming Rod to tame a Vuldren Alpha in the Gustberry Lowlands. Practice your skills, then return the Taming Rod to Quel'ana Quickgale in Valanaar.
+    .complete 94013,1 << Skyborne --Taming the Beast
+    .mob Vuldren Alpha
+step
+    .goto 2521,59.56,72.63
+    >>Talk to |cRXP_FRIENDLY_Quel'ana Quickgale|r
+    .turnin 94013 >>Turn in Taming the Beast << Skyborne
+    .accept 94050 >>Accept Training the Beast << Skyborne
+    .target Quel'ana Quickgale
+step
+    .goto 2521,59.92,72.87
+    >>Talk to |cRXP_FRIENDLY_Quel'dora Quickgale|r
+    .turnin 94050 >>Turn in Training the Beast << Skyborne
+    .target Quel'dora Quickgale
 step
     +|cRXP_WARN_Done:|r Taming the Beast. Enjoy the loot. Click to finish.
 ]])

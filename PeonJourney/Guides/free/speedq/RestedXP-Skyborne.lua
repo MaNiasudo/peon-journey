@@ -7018,17 +7018,9 @@ step << Alliance
     .goto 1453/0,888.000,-9027.101,9,0
     .goto 1453/0,867.400,-9005.500,8,0
     .goto 1453/0,877.300,-9008.900,8,0
-    .goto 1453/0,864.000,-9001.300,8,0
-    .goto 1453/0,811.900,-8993.200,20,0
-    .goto 1453/0,780.500,-8975.800,20,0
     .goto 1453/0,770.500,-8947.200,20,0
     .goto 1453/0,789.900,-8907.400,20,0
-    .goto 1453/0,755.500,-8878.500,20,0
-    .goto 1453/0,715.500,-8843.300,20,0
-    .goto 1453/0,675.600,-8782.601,20,0
     .goto 1453/0,629.700,-8759.800,20,0
-    .goto 1453/0,603.400,-8765.500,20,0
-    .goto 1453/0,573.500,-8737.800,20,0
     .goto 1453/0,552.500,-8742.000,20,0
     .goto 1453/0,527.700,-8703.500,20,0
     .goto 1453/0,552.600,-8656.900,20,0
@@ -7285,16 +7277,12 @@ step << Horde Druid Skyborne
     #completewith ChildOfNatureA
     #label ChildOfNatureB
     .goto 1456/1,-110.500,-970.700,15,0
-    .goto 1456/1,-76.900,-1026.000,15,0
-    .goto 1456/1,-48.800,-1037.300,8,0
     .goto 1456/1,-7.300,-1089.600,25 >>Enter Thunder Bluff
 step << Horde Druid Skyborne
     #requires ChildOfNatureB
     #completewith ChildOfNatureA
     #label ChildOfNatureC
     .goto 1456/1,-13.300,-1108.300,12,0
-    .goto 1456/1,-46.900,-1092.900,12,0
-    .goto 1456/1,-61.200,-1097.400,8,0
     .goto 1456/1,-198.000,-1046.500,12 >>Cross the bridge.
 step << Horde Druid Skyborne
     #requires ChildOfNatureC
@@ -7338,8 +7326,6 @@ step << Horde
 step << Horde !Druid
     #completewith WelcomeToAzerothA
     .goto 1456/1,-110.500,-970.700,15,0
-    .goto 1456/1,-76.900,-1026.000,15,0
-    .goto 1456/1,-48.800,-1037.300,8,0
     .goto 1456/1,-7.300,-1089.600,25 >>Enter Thunder Bluff
 step << Horde
     #requires WelcomeToAzerothA << !Druid
@@ -7605,10 +7591,7 @@ step << Horde !Hunter
     .target Hadric Harlson::267009
 step << Horde !Hunter
     #completewith UCflightpath1
-    .goto 1458/0,239.14,1749.54,35,0
-    .goto 1458/0,255.64,1724.70,35,0
     .goto 1458/0,240.68,1706.97,10,0
-    .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15 >> Take the lift down to the Undercity
 step << Horde !Hunter
@@ -7628,12 +7611,10 @@ step << Horde !Hunter
     .target Auctioneer Cain::15682
 step << Horde !Hunter
     .zoneskip Silverpine Forest
-    .goto 1458/0,419.89,1627.54,50,0
     .goto 1458/0,428.52,1597.20,10,0
     .goto 1458/0,439.17,1626.06,10,0
     .goto 1458/0,476.78,1632.150,10,0
     .goto 1458/0,482.34,1660.63,10,0
-    .goto 1458/0,539.33,1665.49,15,0
     .goto 1458/0,610.42,1684.44,35,0
     .goto 1458/0,663.19,1600.46,35,0
     .goto 1420/0,724.25,1682.66,50,0

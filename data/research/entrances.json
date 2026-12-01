@@ -1,0 +1,1590 @@
+{
+ "about": "Cave, mine, tunnel and cliff-path entrances (zone map coordinates on the WoW Forever maps). A quest step inside a region (inside + radius, map units) gets hidden waypoints through the entrance and path points (tools/emit.py), entering and leaving. Researched 2026-12-01 from open guide texts (WoW-Pro Forever guides, VanillaGuide, Guidelime guides, games.gg); only high and medium confidence entries are kept. Redridge coordinates were converted to the Forever map (x shifted by -5.09 against 1.12 guides).",
+ "entries": [
+  {
+   "zone": "Stonetalon Mountains",
+   "subzone": "Boulderslide Cavern (Boulderslide Ravine)",
+   "kind": "cave",
+   "entrance": [
+    61.98,
+    93.16
+   ],
+   "inside": [
+    59.8,
+    91.3
+   ],
+   "radius": 3.2,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L31",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L32",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L237",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L239",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-stonetalon-mountains-guide/"
+   ],
+   "confidence": "high",
+   "note": "Entrance stated as \"the cave entrance\" (61.98,93.16). Back-of-cave water 58.95,90.12, Goggeroc / Resonite Cask 57.67,89.48, games.gg Resonite Crystals ~60,92. Inside centre and radius derived from those points. Approach from the road on Webwinder Path ~67.76,86.64 (guide exit step)."
+  },
+  {
+   "zone": "Stonetalon Mountains",
+   "subzone": "Malaka'jin (path up to Ken'zigla, Jin'Zil's cave)",
+   "kind": "cliff",
+   "entrance": [
+    73.0,
+    95.0
+   ],
+   "inside": [
+    74.54,
+    97.94
+   ],
+   "radius": 2.0,
+   "path": [],
+   "sources": [
+    "https://github.com/ShikuAlexei/Guidelime_Shiku/blob/master/Guidelime_Shiku/Warlock20AH.lua#L41",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/15_21_Hendo_The_Barrens.lua#L505",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_20to30.lua#L9"
+   ],
+   "confidence": "medium",
+   "note": "Shiku: \"There is a path up the mountain on the left\" at 73,95 (to Ken'zigla). Witch Doctor Jin'Zil is \"inside the cave\" at 74.54,97.94 (VanillaGuide 74,97). Exact cave mouth not stated."
+  },
+  {
+   "zone": "Stonetalon Mountains",
+   "subzone": "The Charred Vale (torch path over the mountain from Sun Rock)",
+   "kind": "cliff",
+   "entrance": [
+    44.55,
+    63.01
+   ],
+   "inside": [
+    33.0,
+    63.0
+   ],
+   "radius": 7.0,
+   "path": [
+    [
+     37.99,
+     68.08
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L254",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-stonetalon-mountains-guide/"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro: \"Follow the torch-marked path south over the mountain to the bottom\" 44.55,63.01 -> 37.99,68.08; a longer route enters from the north (no coordinate). Inside centre/radius derived from games.gg mob ranges (harpies 31,60-33,69; elementals 31,53-37,73)."
+  },
+  {
+   "zone": "Stonetalon Mountains",
+   "subzone": "Windshear Crag (road entrance from Webwinder Path)",
+   "kind": "cliff",
+   "entrance": [
+    59.97,
+    71.14
+   ],
+   "inside": [
+    64.5,
+    54.5
+   ],
+   "radius": 6.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L13",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L24",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L16",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L21"
+   ],
+   "confidence": "medium",
+   "note": "Road route Sun Rock 53.15,61.61 -> Windshear Crag sign 59.97,71.14; exit step back to the road 59.79,71.19. Inside = Venture Co. logging area (63-67, 50-57). Alliance arriving from the Talondeep Path enter from the NE instead."
+  },
+  {
+   "zone": "Ashenvale",
+   "subzone": "The Dor'Danil Barrow Den",
+   "kind": "cave",
+   "entrance": [
+    74.6,
+    76.4
+   ],
+   "inside": [
+    76.6,
+    74.0
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     75.84,
+     75.38
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L371",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L372",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L373",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L133",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L424",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Ashenvale%20Alliance%2029-29.lua#L34"
+   ],
+   "confidence": "high",
+   "note": "Alliance: \"head south along the road towards the Barrow Den entrance\" 74.60,76.40, inside Taneel 77.2,73.98 (cross the bridge), Uthil 77.97,72.73, Mavoris 74.78,74.33. Horde route ends 75.02,76.38 -> 75.84,75.38; road turn-off 73.05,70.59. Caine \"head inside the cave here\" 76,75."
+  },
+  {
+   "zone": "Ashenvale",
+   "subzone": "The Howling Vale (worgen tunnel, Tome of Mel'Thandris)",
+   "kind": "cave",
+   "entrance": [
+    53.76,
+    35.08
+   ],
+   "inside": [
+    50.49,
+    39.13
+   ],
+   "radius": 1.8,
+   "path": [
+    [
+     52.81,
+     37.68
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L352",
+    "https://github.com/max-ri/Guidelime_MarkyMark/blob/master/Guidelime_MarkyMark/Ashenvale%2029-30.lua#L19",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Ashenvale%20Alliance%2029-29.lua#L24"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro: \"Run up the hill next to you and find a worgen guarded tunnel\" 53.76,35.08 -> 52.81,37.68 -> tome 50.49,39.13 (MarkyMark tome 51,39). Caine gives an alternative hill start at 54.22,32.92 coming from the road past Raynewood Retreat."
+  },
+  {
+   "zone": "Ashenvale",
+   "subzone": "Thistlefur Hold (furbolg cave)",
+   "kind": "cave",
+   "entrance": [
+    38.46,
+    30.63
+   ],
+   "inside": [
+    40.6,
+    33.0
+   ],
+   "radius": 3.3,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L481",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L482",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L483",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_20to30.lua#L164"
+   ],
+   "confidence": "high",
+   "note": "Gate 37.42,32.35 then the hold at 38.46,30.63 (\"make your way through the gate\"); VanillaGuide \"the cave is at 38,30\". Troll Charm chests 39.81,33.88 / 40.20,30.97 / 41.43,35.13, Ruul Snowhoof 41.59,34.49; inside centre derived from these."
+  },
+  {
+   "zone": "Ashenvale",
+   "subzone": "Moonwell plateau (Shael'dryn, Raene's Cleansing)",
+   "kind": "cliff",
+   "entrance": [
+    50.0,
+    50.0
+   ],
+   "inside": [
+    53.5,
+    46.3
+   ],
+   "radius": 1.5,
+   "path": [
+    [
+     50.6,
+     46.9
+    ]
+   ],
+   "sources": [
+    "https://github.com/max-ri/Guidelime_MarkyMark/blob/master/Guidelime_MarkyMark/Ashenvale%2029-30.lua#L20",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L353",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-ashenvale-leveling-guide/"
+   ],
+   "confidence": "high",
+   "note": "MarkyMark: Moonwell \"Entrance at 50,50\", Shael'dryn at 53.5,46.2. WoW-Pro route ...51.40,52.50 -> 50.60,46.90 -> 53.50,46.30."
+  },
+  {
+   "zone": "Ashenvale",
+   "subzone": "Hidden Shrine (path up, Raene's Cleansing)",
+   "kind": "cliff",
+   "entrance": [
+    53.7,
+    54.0
+   ],
+   "inside": [
+    56.38,
+    49.23
+   ],
+   "radius": 1.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L382",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L383"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro: \"Run back around the mountains counter clockwise until you hit the path leading up to the Hidden Shrine\" route 50.60,46.90 -> 51.40,52.50 -> 53.70,54.00 -> 56.38,49.23. Path start taken as 53.70,54.00."
+  },
+  {
+   "zone": "Ashenvale",
+   "subzone": "Night Run (valley entrance)",
+   "kind": "cliff",
+   "entrance": [
+    64.0,
+    42.0
+   ],
+   "inside": [
+    67.0,
+    53.0
+   ],
+   "radius": 5.0,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_20to30.lua#L168",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L356"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide: Satyr Horns at Night Run 67,53, \"entrance to the area is around 64,42\". WoW-Pro route up the hill ends at 65.50,43.80."
+  },
+  {
+   "zone": "Thousand Needles",
+   "subzone": "Splithoof Hold (cave from Splithoof Crag)",
+   "kind": "cave",
+   "entrance": [
+    43.89,
+    37.42
+   ],
+   "inside": [
+    42.9,
+    34.5
+   ],
+   "radius": 3.6,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L33",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L31",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L30",
+    "https://github.com/ShikuAlexei/Guidelime_Shiku/blob/master/Guidelime_Shiku/Warlock30AH.lua#L15",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_20to30.lua#L196"
+   ],
+   "confidence": "high",
+   "note": "WoW-Pro: \"Enter the cave entrance to the west of this cave\" 43.89,37.42 (43.98,37.49); VanillaGuide brazier \"in the cave at 44,37\". Inside: Ancient Brazier 42.00,31.55, damaged chest by the waterfall 43.4,32.7 (branch right)."
+  },
+  {
+   "zone": "Thousand Needles",
+   "subzone": "The Weathered Nook (ramp from Windbreak Canyon)",
+   "kind": "cliff",
+   "entrance": [
+    54.63,
+    44.68
+   ],
+   "inside": [
+    53.2,
+    42.35
+   ],
+   "radius": 1.6,
+   "path": [
+    [
+     53.62,
+     42.54
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L37",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L103",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_20to30.lua#L125",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-thousand-needles-leveling-guide/"
+   ],
+   "confidence": "high",
+   "note": "WoW-Pro: \"Climb up the ramp to the cave entrance\" 54.63,44.68 -> 53.62,42.54. VanillaGuide cave at 52,43; games.gg Weathered Nook 54.0,41.5. Test of Faith planks jump teleports you back into the nook."
+  },
+  {
+   "zone": "Thousand Needles",
+   "subzone": "Roguefeather Den (ramp up from Screeching Canyon)",
+   "kind": "cave",
+   "entrance": [
+    27.47,
+    49.57
+   ],
+   "inside": [
+    26.8,
+    53.3
+   ],
+   "radius": 2.5,
+   "path": [
+    [
+     27.44,
+     51.07
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L100",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L101"
+   ],
+   "confidence": "high",
+   "note": "WoW-Pro: \"walk up the ramp to Roguefeather Den\" 27.47,49.57 -> 27.44,51.07; Grenka crates at the back 26.20,55.40."
+  },
+  {
+   "zone": "Thousand Needles",
+   "subzone": "Highperch (ramp up to the wyvern plateau)",
+   "kind": "cliff",
+   "entrance": [
+    14.68,
+    32.76
+   ],
+   "inside": [
+    11.5,
+    34.2
+   ],
+   "radius": 3.5,
+   "path": [
+    [
+     13.0,
+     34.0
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L62",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L50",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L67",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L51",
+    "https://github.com/ShikuAlexei/Guidelime_Shiku/blob/master/Guidelime_Shiku/Hakurai30-33.lua#L141",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_30-31_Hillsbrad.lua#L99"
+   ],
+   "confidence": "high",
+   "note": "Ramp base 14.68,32.76 (Horde) / 14.76,32.51 (Alliance); Shiku \"Up the ramp\" 13,34; eggs 10.74,34.31, venom 11.00,34.49. games.gg lists \"Highperch cliffs 17.6,42.3\", which disagrees and is ignored."
+  },
+  {
+   "zone": "Thousand Needles",
+   "subzone": "Darkcloud Pinnacle (ramp to the sky path)",
+   "kind": "cliff",
+   "entrance": [
+    31.22,
+    36.91
+   ],
+   "inside": [
+    35.5,
+    34.5
+   ],
+   "radius": 8.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L50",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L93",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_20to30.lua#L210",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-thousand-needles-leveling-guide/"
+   ],
+   "confidence": "high",
+   "note": "WoW-Pro: \"Take the elevator down and run to the base of the ramp leading up to the sky path\" 31.22,36.91 (31.68,36.53); VanillaGuide \"the entrance ramp is at 31,36\". Inside points: note chests 31.8,32.6 / 33.8,40.0 / 39.3,41.5, Boiling Pool 36.6,38.8, Lakota/Arnak 38.0,26.5 (games.gg). Mesas joined by bridges, so the radius is large."
+  },
+  {
+   "zone": "Hillsbrad Foothills",
+   "subzone": "Azurelode Mine",
+   "kind": "mine",
+   "entrance": [
+    27.5,
+    59.3
+   ],
+   "inside": [
+    29.3,
+    55.7
+   ],
+   "radius": 3.8,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L569",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L571",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L570",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L575",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-hillsbrad-foothills-leveling-guide/"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro: \"Run to the upper entrance of Azurelode Mine\" 27.50,59.30; Miner Hackett spawns 27.27,58.63 / 28.61,52.80 / 29.77,54.13 / 29.78,55.63 / 29.94,54.58; Foreman Bonds 31.22,55.76; a lower entrance exits south to the Western Strand. games.gg instead says \"Azurelode Mine 30,56 entrance\" (Bonds 31,56, Hackett 31,59), so treat the entrance as medium."
+  },
+  {
+   "zone": "Hillsbrad Foothills",
+   "subzone": "Darrow Hill yeti cave",
+   "kind": "cave",
+   "entrance": [
+    49.1,
+    32.22
+   ],
+   "inside": [
+    46.0,
+    32.0
+   ],
+   "radius": 3.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L378",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L310",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L311",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-hillsbrad-foothills-leveling-guide/"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro Horde: \"Run to the Cave in Darrow Hill\" 49.10,32.22. Alliance: Alterac Granite \"inside the cave\" and yetis at 46,32. games.gg: yetis \"in the caves\" 42-47, 25-34."
+  },
+  {
+   "zone": "Hillsbrad Foothills",
+   "subzone": "Durnholde Keep (gate)",
+   "kind": "cliff",
+   "entrance": [
+    76.08,
+    47.11
+   ],
+   "inside": [
+    78.0,
+    43.0
+   ],
+   "radius": 6.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L161",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-hillsbrad-foothills-leveling-guide/"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro: \"Make your way to the Durnholde Keep entrance\" 76.08,47.11. Inside from games.gg (Syndicate area 66-84, 38-51; Drull 75,42; Tog'thar 80,40). Walled ruin, not a cave."
+  },
+  {
+   "zone": "Alterac Mountains",
+   "subzone": "Growless Cave (Frostmaw, Flame of Uzel)",
+   "kind": "cave",
+   "entrance": [
+    37.58,
+    68.29
+   ],
+   "inside": [
+    37.52,
+    66.36
+   ],
+   "radius": 2.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L387",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L390",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L392"
+   ],
+   "confidence": "high",
+   "note": "Road route via Gallows' Corner 49.95,63.13 -> \"west to the Growless Cave entrance\" 37.58,68.29; Frostmaw / Flame of Uzel 37.52,66.36. Exit step then heads west to Dalaran 33.87,69.92."
+  },
+  {
+   "zone": "Alterac Mountains",
+   "subzone": "Ruins of Alterac (road gate)",
+   "kind": "cliff",
+   "entrance": [
+    44.78,
+    46.61
+   ],
+   "inside": [
+    40.5,
+    46.5
+   ],
+   "radius": 4.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L321",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L322",
+    "https://classicdb.ch/?quest=518"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro: \"Stay on the road and run to the ruins\" 44.78,46.61; the book is \"on a bookcase inside the house\" 38.46,46.38 (elite area). A search-engine summary of a classicdb.ch comment on The Crown of Will (Crushridge Maulers) says \"46, 46 is the entrance\", but the comment did not render when the page was fetched, so it is unverified. Crushridge Hold cave: no classic coordinate found."
+  },
+  {
+   "zone": "Arathi Highlands",
+   "subzone": "Drywhisker Gorge (hidden path up to the kobold cave)",
+   "kind": "cliff",
+   "entrance": [
+    80.0,
+    40.0
+   ],
+   "inside": [
+    83.0,
+    35.7
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     81.06,
+     39.93
+    ],
+    [
+     83.0,
+     35.7
+    ]
+   ],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_30to40.lua#L229",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_38-39_Arathi.lua#L38",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L593",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Alterac%20Mountains%20and%20Arathi%20Highlands%20Alliance%2038-40.lua#L21"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide: \"C_[80,40]. This is a tree, behind it is the path up to the cave\"; WoW-Pro: \"There is a hidden path that leads up to the cave\" ending 81.06,39.93; Caine kobold waypoints 81,39.9 then 83,35.7. Iridescent Shards are at the end of the cave (no coordinate found). Exit to the right down the cliff toward 71.26,31.80."
+  },
+  {
+   "zone": "Arathi Highlands",
+   "subzone": "Witherbark Village cave (Shadow Hunters)",
+   "kind": "cave",
+   "entrance": [
+    68.0,
+    74.0
+   ],
+   "inside": [
+    68.3,
+    75.5
+   ],
+   "radius": 1.5,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_30to40.lua#L233",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L290",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Alterac%20Mountains%20and%20Arathi%20Highlands%20Alliance%2038-40.lua#L24"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide \"Shadow Hunters in the cave at 68,74\"; WoW-Pro 68,75; Caine 68.3,75.5. Exact mouth not stated separately."
+  },
+  {
+   "zone": "Arathi Highlands",
+   "subzone": "Boulderfist Hall (ogre caves)",
+   "kind": "cave",
+   "entrance": [
+    51.78,
+    73.59
+   ],
+   "inside": [
+    53.0,
+    77.0
+   ],
+   "radius": 3.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L602",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L603",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_30to40.lua#L237",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_38-39_Arathi.lua#L71"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro \"Head south to Boulderfist Hall\" 51.78,73.59, two caves (\"the second cave, the one set further back\"). VanillaGuide: Coldrage \"in the cave at 53,77 (follow the left path)\"; Sage 54,77."
+  },
+  {
+   "zone": "Arathi Highlands",
+   "subzone": "Faldir's Cove passage (cave behind Stromgarde)",
+   "kind": "tunnel",
+   "entrance": [
+    21.57,
+    75.52
+   ],
+   "inside": [
+    22.0,
+    78.0
+   ],
+   "radius": 2.7,
+   "path": [
+    [
+     22.4,
+     80.45
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L145",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L707",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_30to40.lua#L241",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_38-39_Arathi.lua#L97"
+   ],
+   "confidence": "high",
+   "note": "Approach path behind Stromgarde 31.32,64.59 -> 23.61,70.02 (or 29.50,67.65 -> 21.35,72.75), then \"To your left is a cave, go through it\" 21.57,75.52 (VanillaGuide 21,75; Sage 21.2,75); cove side 22.40,80.45. Inside centre is the midpoint (derived)."
+  },
+  {
+   "zone": "Arathi Highlands",
+   "subzone": "Thandol Span gorge (only path up from the water)",
+   "kind": "cliff",
+   "entrance": [
+    53.1,
+    90.5
+   ],
+   "inside": [
+    47.5,
+    89.0
+   ],
+   "radius": 4.0,
+   "path": [],
+   "sources": [
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_28-30_Duskwood.lua#L233",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Hillsbrad%20Foothills%20Alliance%2031-32.lua#L5",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Wetlands%20Alliance%2030-31.lua#L14"
+   ],
+   "confidence": "medium",
+   "note": "Sage: \"Swim east to the only path up the mountains at 53,90\"; Caine 43.5,92.4 -> 53.1,90.5 (\"Jump into the water and then go up the path\"). Inside = gorge floor under the bridge (Cache of Explosives 46.1,88.1 / 48.8,88.0, Caine Wetlands 30-31 guide). Use as the exit node from the gorge."
+  },
+  {
+   "zone": "Stranglethorn Vale",
+   "subzone": "Kurzen's Compound cave",
+   "kind": "cave",
+   "entrance": [
+    45.9,
+    8.1
+   ],
+   "inside": [
+    48.0,
+    6.0
+   ],
+   "radius": 3.2,
+   "path": [],
+   "sources": [
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Stranglethorn%20Vale%20Alliance%2036-37.lua#L29",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_30to40.lua#L182",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L125",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L434",
+    "https://github.com/ShikuAlexei/Guidelime_Shiku/blob/master/Guidelime_Shiku/Hakurai42-45.lua#L38"
+   ],
+   "confidence": "high",
+   "note": "Cave at 45,7-45.9,8.1 (VanillaGuide, Caine, WoW-Pro 46.16,7.92 \"in and near this cave\"). Colonel Kurzen deep inside at 49.9,4.0 (Shiku 49.6,4; VanillaGuide 49,3). Bookie Herod chest: \"down the first fork, only 1 level down\"."
+  },
+  {
+   "zone": "Stranglethorn Vale",
+   "subzone": "Crystalvein Mine",
+   "kind": "cave",
+   "entrance": [
+    39.0,
+    50.54
+   ],
+   "inside": [
+    41.0,
+    50.3
+   ],
+   "radius": 2.2,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L295",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L264",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L265"
+   ],
+   "confidence": "medium",
+   "note": "Road turn-off 37.4,49.4, then \"Follow the path until you see the cave\" 39.00,50.54. Ironjaw Basilisks inside at ~42,50 (Jame guide)."
+  },
+  {
+   "zone": "Stranglethorn Vale",
+   "subzone": "Spirit Den (Mistvale Valley, Witch Doctor Unbagwa)",
+   "kind": "cave",
+   "entrance": [
+    33.19,
+    62.69
+   ],
+   "inside": [
+    35.26,
+    60.39
+   ],
+   "radius": 1.5,
+   "path": [
+    [
+     34.63,
+     62.42
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Vanilla/Horde/41_50_Hendo_HordeChapter3.lua#L165",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Vanilla/Horde/41_50_Hendo_HordeChapter3.lua#L170",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Vanilla/Horde/41_50_Hendo_HordeChapter3.lua#L171",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L391",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_51-51_Stranglethorn_Vale.lua#L45"
+   ],
+   "confidence": "high",
+   "note": "Valley \"entrance is just on the other side of the road\" 33.19,62.69; \"Locate the path on the north side of Mistvale Valley\" 34.63,62.42; Unbagwa in the cave 35.26,60.39 (VanillaGuide 35,60; Sage 35,60.5)."
+  },
+  {
+   "zone": "Stranglethorn Vale",
+   "subzone": "Tkashi Ruins hilltop (Sin'Dall)",
+   "kind": "cliff",
+   "entrance": [
+    31.76,
+    17.03
+   ],
+   "inside": [
+    32.18,
+    17.3
+   ],
+   "radius": 1.5,
+   "path": [
+    [
+     32.05,
+     17.47
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L500",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L426"
+   ],
+   "confidence": "high",
+   "note": "\"You'll find her on top of a flat hill near Tkashi Ruins. There is only one way up the hill.\" 31.76,17.03 -> 32.05,17.47; Alliance guide 32.18,17.30 on top."
+  },
+  {
+   "zone": "Stranglethorn Vale",
+   "subzone": "Booty Bay tunnel (north exit to the jungle road)",
+   "kind": "tunnel",
+   "entrance": [
+    29.41,
+    72.73
+   ],
+   "inside": [
+    27.2,
+    76.8
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L157",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L152"
+   ],
+   "confidence": "medium",
+   "note": "\"Head up the stairs and through the tunnel to the other side\" with the outside end at 29.41,72.73. Inside = Booty Bay harbour (Bloads 26.76,76.38, Seahorn 27.17,77.01, flight master 27.53,77.78). Booty Bay is reachable on foot only through this tunnel."
+  },
+  {
+   "zone": "Stranglethorn Vale",
+   "subzone": "Nek'mani Wellspring (bridges and ramp)",
+   "kind": "cliff",
+   "entrance": [
+    27.0,
+    59.6
+   ],
+   "inside": [
+    27.5,
+    62.93
+   ],
+   "radius": 1.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L288"
+   ],
+   "confidence": "medium",
+   "note": "\"Make your way across the bridges and up the ramp to the arch\" 27.0,59.6 -> 27.50,62.93."
+  },
+  {
+   "zone": "Desolace",
+   "subzone": "Nijel's Point (path up from the Stonetalon road)",
+   "kind": "cliff",
+   "entrance": [
+    67.0,
+    16.0
+   ],
+   "inside": [
+    66.5,
+    9.5
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     66.4,
+     11.8
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L458",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/30_41_Alliance.lua#L477",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Desolace%20Alliance%2034-36.lua#L34",
+    "https://games.gg/world-of-warcraft/guides/wow-forever-desolace-leveling-guide/"
+   ],
+   "confidence": "high",
+   "note": "WoW-Pro: \"Go to Nijel's Point by going up the path\" 56.57,13.37 -> 67.00,16.00; Caine route 53.5,7.3 -> 67.4,15.6 -> 66.4,11.8; hub /way 66.5,9.5 (games.gg)."
+  },
+  {
+   "zone": "Dustwallow Marsh",
+   "subzone": "Den of Flame cave",
+   "kind": "cave",
+   "entrance": [
+    38.61,
+    65.86
+   ],
+   "inside": [
+    37.6,
+    67.7
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Dustwallow%20Marsh%20Alliance%2037-38.lua#L43",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L333",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L334",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L330"
+   ],
+   "confidence": "high",
+   "note": "Caine \"Go here to enter the cave\" 39.86,67.05 -> 38.61,65.86; Grog lies \"just outside the cave entrance\" 38.66,65.57; strongbox \"Staying to the left side, head into the cave\" 36.64,69.57; Scalebanes inside."
+  },
+  {
+   "zone": "Dustwallow Marsh",
+   "subzone": "Bloodfen Burrow (Cortello's Riddle scroll)",
+   "kind": "cave",
+   "entrance": [
+    32.0,
+    67.0
+   ],
+   "inside": [
+    31.1,
+    66.14
+   ],
+   "radius": 1.5,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_40to50.lua#L392",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L341",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L340",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_43-44_Tanaris.lua#L138"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide \"Bloodfen Burrow cave C_[32,67]\"; Musty Scroll at 31.10,66.15 \"once you've cleared the cave\" (behind Goreclaw); Sage 31,66; WoW-Pro approach from the west side of Den of Flame 34.94,64.94."
+  },
+  {
+   "zone": "Dustwallow Marsh",
+   "subzone": "Darkmist Cavern",
+   "kind": "cave",
+   "entrance": [
+    36.97,
+    23.99
+   ],
+   "inside": [
+    33.5,
+    22.5
+   ],
+   "radius": 3.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L692",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/31_40_Hendo_HordeChapter2.lua#L693",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_35-36_Dustwallow.lua#L54",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_30to40.lua#L270"
+   ],
+   "confidence": "medium",
+   "note": "WoW-Pro \"Make your way to the Darkmist Cavern\" 36.97,23.99; spiders 34.99,21.49; Sage 33,23; VanillaGuide 32,23 (\"inside and outside\"). Inside centre derived."
+  },
+  {
+   "zone": "The Barrens",
+   "subzone": "Dreadmist Den (cave on Dreadmist Peak)",
+   "kind": "cave",
+   "entrance": [
+    51.05,
+    22.63
+   ],
+   "inside": [
+    47.96,
+    19.09
+   ],
+   "radius": 1.5,
+   "path": [
+    [
+     49.15,
+     20.31
+    ],
+    [
+     48.3,
+     18.96
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/15_18_Hendo_The_Barrens1.lua#L70",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/15_18_Hendo_The_Barrens1.lua#L49",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/15_18_Hendo_The_Barrens1.lua#L50",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L485",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L486"
+   ],
+   "confidence": "high",
+   "note": "From the Crossroads: base 51.05,22.63 -> climb -> pond on top 48.30,18.96; altar \"inside Dreadmist Den\" 47.96,19.09; exit \"Exit the cave and head back down the mountain\" 49.15,20.31 -> 51.13,22.65. Alliance climb from the north: 48.90,5.30 -> 47.30,16.00 -> 47.40,18.75."
+  },
+  {
+   "zone": "The Barrens",
+   "subzone": "Boulder Lode Mine (Venture Co.)",
+   "kind": "mine",
+   "entrance": [
+    62.74,
+    4.75
+   ],
+   "inside": [
+    61.4,
+    4.4
+   ],
+   "radius": 1.8,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/18_21_Hendo_The_Barrens2.lua#L311",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/18_21_Hendo_The_Barrens2.lua#L312"
+   ],
+   "confidence": "medium",
+   "note": "\"There is a short cut up the side of the hill into Boulder Lode Mine\" 63.66,4.43 -> 62.74,4.75; Boss Copperplug \"at the back\" 59.99,4.13."
+  },
+  {
+   "zone": "The Barrens",
+   "subzone": "Bael Modan excavation (dig site pit and ramp)",
+   "kind": "cliff",
+   "entrance": [
+    46.35,
+    85.0
+   ],
+   "inside": [
+    47.84,
+    85.53
+   ],
+   "radius": 2.0,
+   "path": [
+    [
+     47.0,
+     85.59
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L376",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L378",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/21_30_Hendo_HordeChapter1.lua#L388"
+   ],
+   "confidence": "medium",
+   "note": "Approach 46.35,85.00; Prospector Khazgorm \"in the center at the bottom of the dig site\" 47.84,85.53; flying machine \"at the top of the tower as you go down the ramp\" 47.00,85.59."
+  },
+  {
+   "zone": "The Barrens",
+   "subzone": "Northwatch Hold (gate and backdoor)",
+   "kind": "cliff",
+   "entrance": [
+    62.24,
+    53.34
+   ],
+   "inside": [
+    61.8,
+    55.3
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/18_21_Hendo_The_Barrens2.lua#L348",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/18_21_Hendo_The_Barrens2.lua#L341",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/18_21_Hendo_The_Barrens2.lua#L355"
+   ],
+   "confidence": "medium",
+   "note": "Main entrance 62.24,53.34 (commented step). Backdoor: climb the ridge right of the Raptor Grounds entrance and walk around the SW wall tower, 59.83,54.33. Towers 60.42,54.76 / 61.85,54.64 / 63.19,56.64."
+  },
+  {
+   "zone": "Wetlands",
+   "subzone": "Whelgar's Excavation Site (path up to Ormer's cave)",
+   "kind": "cliff",
+   "entrance": [
+    34.1,
+    40.8
+   ],
+   "inside": [
+    38.07,
+    51.18
+   ],
+   "radius": 1.5,
+   "path": [
+    [
+     37.0,
+     42.75
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L340",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L365",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Wetlands%20Alliance%2023-24.lua#L15",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_20to30.lua#L152"
+   ],
+   "confidence": "high",
+   "note": "\"Head towards the Excavation Site and take the path to the left up the hill\" 34.10,40.80 -> 37.00,42.75 -> Ormer 38.07,51.18 (VanillaGuide \"the cave at 38,52\"). Dirt piles spawn all around the pit ~37,50 (\"back up the ramp in the excavation site\")."
+  },
+  {
+   "zone": "Wetlands",
+   "subzone": "Dun Algaz tunnel (to Loch Modan)",
+   "kind": "tunnel",
+   "entrance": [
+    54.0,
+    70.5
+   ],
+   "inside": [
+    51.0,
+    76.0
+   ],
+   "radius": 8.0,
+   "path": [
+    [
+     49.3,
+     70.5
+    ],
+    [
+     48.1,
+     67.9
+    ],
+    [
+     50.1,
+     71.5
+    ],
+    [
+     50.6,
+     82.5
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L347",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L348"
+   ],
+   "confidence": "medium",
+   "note": "\"Run to the Dun Algaz tunnnel entrance\" 54.00,70.50, then the guide route 49.30,70.50 -> 48.10,67.9 -> 50.10,71.50 -> 50.60,82.50 -> 55.65,84.85 (Loch Modan side). Inside centre/radius derived to cover the route."
+  },
+  {
+   "zone": "Duskwood",
+   "subzone": "Roland's Doom (worgen mine)",
+   "kind": "mine",
+   "entrance": [
+    73.0,
+    75.0
+   ],
+   "inside": [
+    73.5,
+    79.1
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L461",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L462",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_20to30.lua#L237"
+   ],
+   "confidence": "medium",
+   "note": "\"Head to the Worgen cave\" 73,75; mound with the Scythe deep inside 73.50,79.10 (Gutspill inside); VanillaGuide worgen \"around 73,73 inside and out of the cave\"."
+  },
+  {
+   "zone": "Duskwood",
+   "subzone": "Vul'Gol Ogre Mound cave",
+   "kind": "cave",
+   "entrance": [
+    33.0,
+    75.0
+   ],
+   "inside": [
+    34.1,
+    77.3
+   ],
+   "radius": 2.0,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_20to30.lua#L244",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L258",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/25_30_Alliance.lua#L257"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide \"ogre mound cave at 33,75 ... Stay left inside the cave\"; crate \"to the right of the cave\" 33.42,76.36; Zzarc'Vul spawns at various places inside (34.1,77.3)."
+  },
+  {
+   "zone": "Redridge Mountains",
+   "subzone": "Rethban Caverns (gnoll cave above Lakeshire)",
+   "kind": "cave",
+   "entrance": [
+    14.81,
+    34.65
+   ],
+   "inside": [
+    15.31,
+    27.8
+   ],
+   "radius": 2.5,
+   "path": [
+    [
+     15.31,
+     27.8
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/19_25_Alliance.lua#L213"
+   ],
+   "confidence": "medium",
+   "note": "FOREVER MAP COORDINATES. \"Head to the west side most gnoll camp above Lakeshire and follow the path towards the cave. Kill Redridge Drudgers in the cave\" 14.81,34.65 -> 15.31,27.80 in the WoW-Pro Forever guide; the same step in the 1.12 (Vanilla) guide reads 19.90,34.65 -> 20.40,27.80. WoW-Pro shifts every Redridge x by -5.09 for Forever, y unchanged."
+  },
+  {
+   "zone": "Tanaris",
+   "subzone": "Lost Rigger Cove tunnel",
+   "kind": "tunnel",
+   "entrance": [
+    68.57,
+    41.43
+   ],
+   "inside": [
+    70.5,
+    43.5
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L519",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Tanaris%20Alliance%2044-45.lua#L28",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_43-44_Tanaris.lua#L88",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L157",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L524"
+   ],
+   "confidence": "high",
+   "note": "\"Follow the shoreline south to the tunnel entrance. The cove is on the other side\" 68.57,41.43 (Caine 67.98,41.18, Sage 68.5,41.5, VanillaGuide 68,41). Cove fort gate 73.17,45.56 (\"the ONLY opening in the wall on the west side\"). Inside centre is the tunnel midpoint (derived)."
+  },
+  {
+   "zone": "Tanaris",
+   "subzone": "Dunemaul Compound cave (Gor'marok)",
+   "kind": "cave",
+   "entrance": [
+    40.0,
+    58.0
+   ],
+   "inside": [
+    41.15,
+    57.4
+   ],
+   "radius": 1.5,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_40to50.lua#L444",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L555",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_48-49_Tanaris.lua#L68"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide \"Gor'marok is in the cave at C_[40,58]\"; WoW-Pro \"After clearing the entrance, enter the cave and kill Gor'marok\" 41.15,57.40."
+  },
+  {
+   "zone": "Tanaris",
+   "subzone": "The Gaping Chasm (spiral down into the hive, Scrimshank)",
+   "kind": "cave",
+   "entrance": [
+    55.65,
+    70.25
+   ],
+   "inside": [
+    56.6,
+    70.0
+   ],
+   "radius": 2.0,
+   "path": [
+    [
+     55.78,
+     68.9
+    ],
+    [
+     56.52,
+     68.64
+    ],
+    [
+     57.57,
+     70.55
+    ],
+    [
+     57.57,
+     71.39
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L723",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L630",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L348",
+    "https://github.com/max-ri/Guidelime_MarkyMark/blob/master/Guidelime_MarkyMark/Tanaris_ZF%2047-49.lua#L46",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Tanaris%20Alliance%2047-48.lua#L12"
+   ],
+   "confidence": "high",
+   "note": "\"The entrance is spiralling down at the first waypoint\" 55.65,70.25, then tunnel route 55.78,68.90 -> 56.52,68.64 -> 57.57,70.55 -> 57.57,71.39 -> gear 55.95,71.16 (\"keep making right turns\"). VanillaGuide entrance 55,70, gear 55,71; MarkyMark 56,70."
+  },
+  {
+   "zone": "Feralas",
+   "subzone": "Feral Scar Vale yeti cave",
+   "kind": "cave",
+   "entrance": [
+    55.57,
+    56.39
+   ],
+   "inside": [
+    54.3,
+    55.9
+   ],
+   "radius": 1.8,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L485",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L487",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_44-46_Feralas.lua#L80",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L209"
+   ],
+   "confidence": "high",
+   "note": "\"Enter the cave and work your way deeper into it\" 55.57,56.39 (Sage 55,55; VanillaGuide 56,56); OOX-22/FE \"inside the Feral Scar Vale Yeti cave\" 53.35,55.70."
+  },
+  {
+   "zone": "Feralas",
+   "subzone": "Rage Scar Hold yeti cave",
+   "kind": "cave",
+   "entrance": [
+    53.0,
+    32.0
+   ],
+   "inside": [
+    51.66,
+    32.14
+   ],
+   "radius": 1.8,
+   "path": [],
+   "sources": [
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_49-49_Feralas.lua#L55",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L683",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L564",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L299"
+   ],
+   "confidence": "medium",
+   "note": "Sage: \"Just east in the cave Rage Scar Hold (53,32)\"; yetis at 51.66,32.14 / 52,32; VanillaGuide cave 51,31."
+  },
+  {
+   "zone": "Feralas",
+   "subzone": "The Writhing Deep (spiral hive)",
+   "kind": "cave",
+   "entrance": [
+    73.6,
+    64.4
+   ],
+   "inside": [
+    72.1,
+    63.7
+   ],
+   "radius": 1.8,
+   "path": [],
+   "sources": [
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Feralas%20Alliance%2045-46.lua#L22",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L298",
+    "https://github.com/max-ri/Guidelime_MarkyMark/blob/master/Guidelime_MarkyMark/Feralas%2045-46.lua#L36",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_44-46_Feralas.lua#L116",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L473"
+   ],
+   "confidence": "high",
+   "note": "Caine 73.6,64.4 -> Zukk'ash Pod 72.1,63.7 (WoW-Pro 72.09,63.76): \"Go down the spiral ramp ... lowest open level, enter the western tunnel, right then left\". MarkyMark/Sage spiral entrance 73,63. Separate eastern hive entrance 75.81,60.92 (Stinglasher)."
+  },
+  {
+   "zone": "Feralas",
+   "subzone": "Gordunni Outpost tunnels",
+   "kind": "cave",
+   "entrance": [
+    75.0,
+    35.13
+   ],
+   "inside": [
+    77.0,
+    35.0
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     74.8,
+     35.4
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L446",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L387"
+   ],
+   "confidence": "medium",
+   "note": "\"Look for the torches marking the entrance on the east side of the river (by the waterfall)\" 74.8,35.4 -> 75.00,35.13; \"going inside the tunnels isn't necessary unless it's really busy\". Inside ~77,35 (Jame)."
+  },
+  {
+   "zone": "Feralas",
+   "subzone": "Kindal Moonweaver (hidden path up the hill)",
+   "kind": "cliff",
+   "entrance": [
+    65.5,
+    47.0
+   ],
+   "inside": [
+    66.0,
+    45.6
+   ],
+   "radius": 1.0,
+   "path": [],
+   "sources": [
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_44-46_Feralas.lua#L99",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Feralas%20Alliance%2045-46.lua#L24",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L212"
+   ],
+   "confidence": "high",
+   "note": "Sage: \"the hidden path left of the tree\" 65.5,47 -> Kindal 66,45.6 (Caine 65.6,46.7 -> 65.9,45.7)."
+  },
+  {
+   "zone": "The Hinterlands",
+   "subzone": "Aerie Peak cave (Gryphon Master Talonaxe)",
+   "kind": "cave",
+   "entrance": [
+    11.0,
+    46.0
+   ],
+   "inside": [
+    9.75,
+    44.47
+   ],
+   "radius": 1.5,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L253",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L268",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L454"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide: flight master \"at 11,46 way up top then go in the cave\"; \"Go up past the flight path in the cave at 9,44\". Talonaxe 9.75,44.47."
+  },
+  {
+   "zone": "The Hinterlands",
+   "subzone": "The Overlook Cliffs (path down to the shore)",
+   "kind": "cliff",
+   "entrance": [
+    70.0,
+    63.0
+   ],
+   "inside": [
+    80.0,
+    55.0
+   ],
+   "radius": 9.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L441",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L616"
+   ],
+   "confidence": "medium",
+   "note": "\"follow the path down to the shore\" at 70,63 (or jump off the rocks above the falls into the water). Shore objectives: Cortello's Treasure 80.81,46.79, Revantusk 76.46,75.37, Rin'ji tablet island 86.31,59.02. Inside is a rough cover of the shoreline."
+  },
+  {
+   "zone": "The Hinterlands",
+   "subzone": "Shaol'watha (path back up the cliffs)",
+   "kind": "cliff",
+   "entrance": [
+    77.0,
+    61.0
+   ],
+   "inside": [
+    71.24,
+    55.69
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     72.4,
+     66.3
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/41_50_Hendo_HordeChapter3.lua#L639",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L543"
+   ],
+   "confidence": "high",
+   "note": "\"Head to the path leading back up the cliffs and follow it up to Shaol'watha\" 77.0,61.0 -> 72.4,66.3 -> 71.24,55.69 (Jame: 77,61 -> 72.6,53)."
+  },
+  {
+   "zone": "The Hinterlands",
+   "subzone": "Shindigger's Camp (small path up the mountain)",
+   "kind": "cliff",
+   "entrance": [
+    20.2,
+    48.3
+   ],
+   "inside": [
+    25.11,
+    46.87
+   ],
+   "radius": 2.0,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/42_50_Alliance.lua#L131",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_40to50.lua#L257",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_46-46_Hinterlands.lua#L39"
+   ],
+   "confidence": "high",
+   "note": "\"East from Aerie Peak to find a small path up the mountain\" 20.2,48.3 -> 25.11,46.87 (VanillaGuide 26,48; Sage 27,48.5)."
+  },
+  {
+   "zone": "The Hinterlands",
+   "subzone": "Jintha'Alor (switchback path to the Altar)",
+   "kind": "cliff",
+   "entrance": [
+    66.53,
+    61.49
+   ],
+   "inside": [
+    59.69,
+    77.83
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     66.81,
+     68.57
+    ],
+    [
+     65.39,
+     72.94
+    ],
+    [
+     62.19,
+     71.46
+    ],
+    [
+     59.97,
+     70.28
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/49_50_Dungeon_Zul_Farrak.lua#L24",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L598"
+   ],
+   "confidence": "high",
+   "note": "Full WoW-Pro route: 66.53,61.49; 66.66,66.59; 66.81,68.57; 67.82,68.34; 67.81,70.41; 65.33,70.00; 65.13,68.89; 63.90,69.05; 65.39,72.94; 67.17,73.25; 67.03,75.07; 62.19,71.46; 59.97,70.28; 58.79,70.37; 59.69,77.83 (altar). The 4-point path is a subset; use the full list if the arrow cuts corners. Tunnel behind the altar (Recover the Key) ~57.5,86.5."
+  },
+  {
+   "zone": "The Hinterlands",
+   "subzone": "Jintha'Alor tunnel behind the altar",
+   "kind": "tunnel",
+   "entrance": [
+    59.0,
+    78.0
+   ],
+   "inside": [
+    57.5,
+    86.5
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L600",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/40_51_Jame_Horde.lua#L598"
+   ],
+   "confidence": "medium",
+   "note": "Altar pit 59,78 (Vile Priestess Hexx roams into \"the cave\"); \"Go inside the tunnel behind the altar\" 57.5,86.5."
+  },
+  {
+   "zone": "Un'Goro Crater",
+   "subzone": "Fungal Rock gorilla cave (A-Me 01, U'cha)",
+   "kind": "cave",
+   "entrance": [
+    64.0,
+    16.0
+   ],
+   "inside": [
+    63.3,
+    14.5
+   ],
+   "radius": 2.5,
+   "path": [],
+   "sources": [
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_50to60.lua#L249",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Horde/003_Horde_50to60.lua#L110",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_51-53_Un%27goro_Crater.lua#L89",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Horde/51_53_UnGoro_Crater.lua#L54"
+   ],
+   "confidence": "medium",
+   "note": "VanillaGuide \"Go to the cave at 64,16 and go to the right ... Fall over the edge and to the right and up around until you see U'cha\"; Sage 65,16; A-Me 01 at 63,17; U'cha cave 63,13."
+  },
+  {
+   "zone": "Un'Goro Crater",
+   "subzone": "Ringo's cave (ramp, south side of the volcano)",
+   "kind": "cave",
+   "entrance": [
+    54.5,
+    50.0
+   ],
+   "inside": [
+    51.6,
+    49.8
+   ],
+   "radius": 1.2,
+   "path": [
+    [
+     51.0,
+     50.0
+    ]
+   ],
+   "sources": [
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_51-53_Un%27goro_Crater.lua#L215",
+    "https://github.com/JeromeM/GuidelimeVanilla_Sage/blob/master/Sage_Guide_51-53_Un%27goro_Crater.lua#L216",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/55_60_Alliance.lua#L251",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_50to60.lua#L138"
+   ],
+   "confidence": "high",
+   "note": "Sage: \"Grind to the ramp at 54.5,50\", \"Run up the ramp to the cave 51,50\"; Ringo 51.90,49.85; VanillaGuide cave 51,49."
+  },
+  {
+   "zone": "Un'Goro Crater",
+   "subzone": "Gorishi Hive (The Slithering Scar)",
+   "kind": "cave",
+   "entrance": [
+    49.9,
+    81.6
+   ],
+   "inside": [
+    46.5,
+    83.0
+   ],
+   "radius": 4.0,
+   "path": [
+    [
+     48.7,
+     85.3
+    ]
+   ],
+   "sources": [
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Burning%20Steppes%20and%20UnGoro%20Crater%20Alliance%2052-53.lua#L66",
+    "https://github.com/shawn571/Guidelime_CainesAllianceGuides/blob/main/Guidelime_CainesAllianceGuides/Burning%20Steppes%20and%20UnGoro%20Crater%20Alliance%2052-53.lua#L67"
+   ],
+   "confidence": "medium",
+   "note": "Caine: hatchery 49.9,81.6 -> 48.7,85.3 (Alien Ecology), Gorishi Silithid Crystal / Hive Queen 43.5,81.1 (\"Pull the enemies into the hallway\"). Inside derived to cover both."
+  },
+  {
+   "zone": "Felwood",
+   "subzone": "Shadow Hold (Jaedenar)",
+   "kind": "cave",
+   "entrance": [
+    35.4,
+    58.59
+   ],
+   "inside": [
+    37.0,
+    54.0
+   ],
+   "radius": 4.5,
+   "path": [
+    [
+     36.0,
+     56.0
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/55_60_Alliance.lua#L134",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/55_60_Alliance.lua#L153",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_50to60.lua#L272",
+    "https://github.com/osthoma/VanillaGuide/blob/master/GuideTables/Alliance/003_Alliance_50to60.lua#L268"
+   ],
+   "confidence": "high",
+   "note": "\"Go to the Shadow Hold and enter it\" 35.40,58.59 (VanillaGuide 35,58); first open room with the caged NPC and a brazier 36,56, second brazier \"just up the ramp\"; Rakaiah \"back in Shadow Hold\" 38.35,50.47."
+  },
+  {
+   "zone": "Felwood",
+   "subzone": "Timbermaw Hold tunnel (to Winterspring / Moonglade)",
+   "kind": "tunnel",
+   "entrance": [
+    65.1,
+    8.0
+   ],
+   "inside": [
+    65.8,
+    4.5
+   ],
+   "radius": 3.0,
+   "path": [
+    [
+     65.4,
+     6.88
+    ],
+    [
+     64.66,
+     3.13
+    ],
+    [
+     66.44,
+     2.99
+    ]
+   ],
+   "sources": [
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/50_55_Alliance.lua#L501",
+    "https://github.com/Ludovicus-Maior/WoW-Pro-Guides/blob/main/WoWPro_Leveling/Forever/Alliance/55_60_Alliance.lua#L165"
+   ],
+   "confidence": "high",
+   "note": "Felwood mouth ~65.10,8.09 / 65.14,7.91 (\"Run through Timbermaw Hold to the Felwood Entrance\"); route from the road 64.27,14.92 -> 65.10,8.09 -> 65.40,6.88 -> 64.66,3.13 -> 66.44,2.99 -> 68.49,5.98 (Winterspring side). Moonglade fork is inside."
+  }
+ ]
+}

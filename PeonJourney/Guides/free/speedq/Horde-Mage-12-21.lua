@@ -146,8 +146,6 @@ step
     .complete 872,3 --Kreenig Snarlsnout's Tusk (1)
 step
     #label Crates
-	.goto 1413/1,-3305.08,-231.96,40,0
-    .goto 1413/1,-3294.95,-211.69,40,0
     .goto 1413/1,-3305.08,-130.61,40,0
     .goto 1413/1,-3396.28,-63.05,40,0
     >>Loot the brown boxes found in the area
@@ -715,15 +713,13 @@ RXPGuides.RegisterGuide([[
 #group RestedXP Horde Mage AoE
 
 #defaultfor none Horde Mage
-#next Peon Journey - 1-60 Speed (no Dungeons)\22-24 Stonetalon/Barrens
+#next Peon Journey - 1-60 Speed (no Dungeons)\22-25 Stonetalon/Barrens
 
 step
     .goto 1442/1,-695.02,12.09,50,0
-    .goto 1442/1,-758.5,116.29,50,0
     .goto 1442/1,-890.35,171.65,50,0
     .goto 1442/1,-773.15,-13.96,50,0
     .goto 1442/1,-695.02,12.09,50,0
-    .goto 1442/1,-758.5,116.29,50,0
     .goto 1442/1,-890.35,171.65,50,0
     .goto 1442/1,-773.15,-13.96,50,0
     >>Kill Grimtotems in the area
@@ -763,15 +759,12 @@ step
     .complete 1069,1 --Collect Deepmoss Egg (x15)
 step
     >>Kill the Deepmoss Spiders in the area
-    .goto 1442/1,437.92,435.4,60,0
     .goto 1442/1,574.65,575.42,60,0
     .goto 1442/1,677.2,578.68,60,0
     .goto 1442/1,696.73,454.94,60,0
-    .goto 1442/1,613.72,500.53,60,0
     .goto 1442/1,574.65,575.42,60,0
     .goto 1442/1,677.2,578.68,60,0
     .goto 1442/1,696.73,454.94,60,0
-    .goto 1442/1,613.72,500.53,60,0
     .goto 1442/1,574.65,575.42
     .complete 6461,1 --Kill Deepmoss Creeper (x10)
     .complete 6461,2 --Kill Deepmoss Venomspitter (x7)
@@ -793,7 +786,6 @@ step
     .goto 1442/1,179.10,1168.06,40,0
     .goto 1442/1,232.82,1239.70,40,0
     .goto 1442/1,-16.23,1441.59,40,0
-    .goto 1442/1,-255.52,1291.80,40,0
     .goto 1442/1,-382.48,1135.50,40,0
     .goto 1442/1,179.10,1168.06,40,0
     .complete 1093,1 --Collect Super Reaper 6000 Blueprints (x1)
@@ -1035,7 +1027,6 @@ step
     .accept 1131 >>Accept Steelsnap
 step
  	>>Go into The Pools of Vision
-	.goto 1456/1,202.5,-1058.75,30,0
 	.goto 1456/1,276.6,-996.120
 .target Apothecary Zamah
 >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r

@@ -70,6 +70,18 @@ EXTRA_QUEST_WING = {
 }
 GROUP_LINE = ("Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: "
               "everyone takes them before going in.")
+# wings done back to back in one session with one group, at one level that suits all of them (Taha 12-01: the three
+# high Scarlet Monastery wings at a level that does not out-level Library or under-level Cathedral). The block's level
+# window is where the wings' in-game ranges overlap. Dungeon Quests Only keeps one guide per wing.
+BLOCKS = {"Scarlet Monastery": dict(wings=["Library", "Armory", "Cathedral"],
+                                    name="Scarlet Monastery Library/Armory/Cathedral",
+                                    door="One session, one group: Library first (Doan's Strongbox behind Arcanist "
+                                         "Doan drops The Scarlet Key), then Armory (closed door on the right as you "
+                                         "enter) and Cathedral (closed door on the left), both opened by the key.")}
+# Forever: leaving the party inside a dungeon still ports you out after a countdown (about a minute), but to the
+# nearest graveyard, not to your hearthstone point (forum reports 2026-11; research 2026-12-01)
+EXIT_LINE = ("Done inside? Hearth out if your hearthstone is set near the hand-ins. Otherwise leave the group: about "
+             "a minute later you are ported out to the nearest graveyard (in Forever no longer to your hearthstone).")
 
 
 def init(db_, fix_):
@@ -111,22 +123,32 @@ def default_run(lo):
     return 40 if lo < 20 else 50 if lo < 30 else 60 if lo < 40 else 70 if lo < 50 else 80
 
 
-def units(cfg):
-    """one unit per dungeon, or one per wing of the split dungeons, in level order"""
+def units(cfg, blocks=True):
+    """one unit per dungeon, or one per wing of the split dungeons, in level order. blocks: wings in BLOCKS become
+    one unit (one session) at the level where their ranges overlap."""
     wings = load_wings()
     out = []
     for d in cfg:
         ws = wings.get(d["name"])
         if not ws:
             out.append(dict(d, base=d["name"], wing=None, wings=None, lo=d["levels"][0], hi=d["levels"][1],
-                            run=default_run(d["levels"][0]), door=None))
+                            run=default_run(d["levels"][0]), door=None, idxs={0}, covers=[d["name"]]))
             continue
+        blk = BLOCKS.get(d["name"]) if blocks else None
+        inblock = [w for w in ws if blk and w["key"] in blk["wings"]]
         for w in ws:
+            if w in inblock:
+                continue
             u = dict(d, name=w["name"], base=d["name"], wing=w, wings=ws, lo=w["lo"], hi=w["hi"], run=w["run"],
-                     door=w["door"])
+                     door=w["door"], idxs={w["idx"]}, covers=[w["name"]])
             if w.get("entrance"):
                 u["entrance"] = list(w["entrance"])
             out.append(u)
+        if inblock:
+            lo, hi = max(w["lo"] for w in inblock), min(w["hi"] for w in inblock)
+            out.append(dict(d, name=blk["name"], base=d["name"], wing=inblock[0], wings=ws, lo=lo, hi=hi,
+                            run=sum(w["run"] for w in inblock), door=blk["door"], idxs={w["idx"] for w in inblock},
+                            covers=[w["name"] for w in inblock], block=inblock))
     return sorted(out, key=lambda u: (u["lo"], u["hi"], u["wing"]["idx"] if u["wing"] else 0))
 
 
@@ -237,8 +259,8 @@ class DungeonRouter(Router):
 
 
 class DungeonEmitter(Emitter):
-    def __init__(self, db, u):
-        super().__init__(db)
+    def __init__(self, db, u, faction=None):
+        super().__init__(db, faction=faction, safe=True)
         self.u = u
 
     def giver_line(self, giver):
@@ -259,13 +281,14 @@ class DungeonEmitter(Emitter):
             return super().obj(st, info)
         out = ["step"]
         out += goto(st["loc"])
-        out.append(f"    >>Enter |cRXP_WARN_{lua_safe(self.u['name'])}|r with your group. Quest goals inside:")
+        where = st["wing"]["name"] if st.get("wing") else self.u["name"]
+        out.append(f"    >>Enter |cRXP_WARN_{lua_safe(where)}|r with your group. Quest goals inside:")
         for q in dict.fromkeys(q for q, _ in st["items"]):
             t = info[q].get("otext")
             out.append("    *" + lua_safe(info[q]["name"]) + (": " + lua_safe(t) if t else ""))
         for q, o in st["items"]:
             idx = info[q]["objs"].index(o) + 1
-            out.append(f"    .complete {q},{idx}{self.rtag(q)} --{lua_safe(info[q]['name'])}")
+            out.append(f"    .complete {self.qid(q)},{idx}{self.rtag(q)} --{lua_safe(info[q]['name'])}")
         return out
 
 
@@ -295,7 +318,7 @@ LOG_ROOM = 16
 
 
 def phased_route(cinfo, core, info, completed, ent, start_pos=None, no_accept=frozenset(),
-                 no_handin=frozenset(), obj_keep=None):
+                 no_handin=frozenset(), obj_keep=None, obj_wing=None):
     """pick-ups, then ONE run, then hand-ins; repeat if a chain needs another run.
     no_accept: picked up in an earlier wing. no_handin: handed in after a later wing.
     obj_keep(q, o): the objective belongs to this run."""
@@ -337,7 +360,15 @@ def phased_route(cinfo, core, info, completed, ent, start_pos=None, no_accept=fr
         run_steps = []
         if inside_start:
             run_steps += group_by_giver(inside_start, cinfo, "start")
-        if objs_in:
+        if objs_in and obj_wing:   # a block: one step per wing, in wing order
+            byw, wing = {}, {}
+            for q, o in objs_in:
+                w = obj_wing(q, o)
+                wing[w["idx"]] = w
+                byw.setdefault(w["idx"], []).append((q, o))
+            for i in sorted(byw):
+                run_steps.append(dict(type="obj", loc=ent, items=byw[i], wing=wing[i]))
+        elif objs_in:
             run_steps.append(dict(type="obj", loc=ent, items=objs_in))
         after_steps = [dict(type="obj", loc=o["loc"], items=[(q, o)]) for q, o in objs_after]
         after_steps, _ = nn_order(after_steps, lambda st: st["loc"], ent)
@@ -369,6 +400,8 @@ def render_phases(em, phases, info):
             runs += 1
         label = PHASE_TITLE[kind] + (f" (run {runs})" if kind == "run" and runs > 1 else "")
         out += ["step", "    #completewith next", f"    +|cRXP_WARN_{lua_safe(label)}|r"]
+        if kind == "handin":   # Taha 12-01: port out instead of walking out
+            out.append("    *" + lua_safe(EXIT_LINE))
         out += em.render(st, info)
     return out
 
@@ -456,6 +489,20 @@ def build_unit(u, faction, done=frozenset(), pre_ok=None, allow_empty=False, win
                     changed = True
         core_all -= dropped
     pre_all = with_prereqs(core_all, faction) - core_all - done
+    # a quest whose prerequisite can't be part of this plan (a class quest, an Era leftover, ...) is never offered
+    # (a pre-quest is done before the run, so it can't wait for a dungeon quest)
+    changed = True
+    while changed:
+        changed = False
+        for q in sorted(core_all | pre_all):
+            have = done | pre_all | (core_all if q in core_all else set())
+            g, s1 = db.prereqs(q)
+            need = [p for p in g if p in db.Q and db.available_for(p, faction)]
+            opts = [p for p in s1 if p in db.Q and db.available_for(p, faction)]
+            if any(p not in have for p in need) or (opts and not any(p in have for p in opts)):
+                core_all.discard(q)
+                pre_all.discard(q)
+                changed = True
     ent = entrance_loc(u)
     prefer_ui = ent[0] if ent else None
     CORE.clear()
@@ -465,23 +512,30 @@ def build_unit(u, faction, done=frozenset(), pre_ok=None, allow_empty=False, win
     missing = sorted(q for q, i in cinfo.items() if i["start"] is None)
     cinfo = {q: i for q, i in cinfo.items() if i["start"] is not None}
 
-    no_accept, no_handin, keep = set(), set(), None
+    no_accept, no_handin, keep, wing_of = set(), set(), None, None
     completed = set(done)
     if u.get("wing"):
-        idx = u["wing"]["idx"]
+        idxs = u.get("idxs") or {u["wing"]["idx"]}
+        first, last = min(idxs), max(idxs)
         span, objw = wing_plan(u, cinfo)
         if wings_done is not None:   # a quest that needed a wing the route skipped can't be finished: leave it out
             ran = {w["idx"] for w in u["wings"] if w["name"] in wings_done}
-            cinfo = {q: i for q, i in cinfo.items() if span[q][0] >= idx or span[q][0] in ran}
-        core = {q for q in cinfo if span[q][0] <= idx <= span[q][1]}
-        no_accept = {q for q in core if span[q][0] < idx}
-        no_handin = {q for q in core if span[q][1] > idx}
-        earlier = {q for q in cinfo if span[q][0] < idx}
+            cinfo = {q: i for q, i in cinfo.items() if span[q][0] >= first or span[q][0] in ran}
+        core = {q for q in cinfo if span[q][0] <= last and span[q][1] >= first}
+        no_accept = {q for q in core if span[q][0] < first}
+        no_handin = {q for q in core if span[q][1] > last}
+        earlier = {q for q in cinfo if span[q][0] < first}
         here = core - no_accept
         pre = with_prereqs(here, faction) - core_all - done - with_prereqs(earlier, faction)
-        keep = (lambda q, o: max(objw.get(id(o), span[q][0]), span[q][0]) == idx)
-        completed |= {q for q in cinfo if span[q][1] < idx}   # handed in after an earlier wing
-        if idx != 0:
+
+        def owing(q, o):
+            return max(objw.get(id(o), span[q][0]), span[q][0])
+        keep = (lambda q, o: first <= owing(q, o) <= last)
+        if u.get("block"):
+            byidx = {w["idx"]: w for w in u["block"]}
+            wing_of = (lambda q, o: byidx.get(owing(q, o), u["block"][0]))
+        completed |= {q for q in cinfo if span[q][1] < first}   # handed in after an earlier wing
+        if first != 0:
             missing = []
     else:
         core = set(cinfo)
@@ -493,15 +547,15 @@ def build_unit(u, faction, done=frozenset(), pre_ok=None, allow_empty=False, win
         s1, i1, l1 = r.route(sorted(pre), prefer_ui, max(1, lo - 6), hi + 2, external_done=done)
         pre_steps, pre_left = s1, l1
         info.update(i1)
-        completed |= set(i1)
+        completed |= {q for st in s1 if st["type"] == "turnin" for q in st["quests"]}
     phases, left = phased_route(cinfo, core, info, completed, ent,
                                 start_pos=pre_steps[-1]["loc"] if pre_steps else None,
-                                no_accept=no_accept, no_handin=no_handin, obj_keep=keep)
+                                no_accept=no_accept, no_handin=no_handin, obj_keep=keep, obj_wing=wing_of)
     left = sorted(set(left) | set(missing))
     has_run = any(st for k, st in phases if k == "run")
     if not has_run and not allow_empty:
         return None
-    em = DungeonEmitter(db, u)
+    em = DungeonEmitter(db, u, faction)
     name = u["name"]
     pre_placed = sorted(q for q in info if q in pre and q not in pre_left)
     pre_min = T.steps_minutes(pre_steps, lo) if pre_steps else 0.0
@@ -521,7 +575,13 @@ def build_unit(u, faction, done=frozenset(), pre_ok=None, allow_empty=False, win
         pre_body += ["step", f"    +|cRXP_WARN_Pre-quests done.|r Next: {lua_safe(name)} itself. That guide tells you "
                      "when to find a group. Click to continue."]
 
-    if has_run:
+    if has_run and u.get("block"):
+        wn = ", ".join(w["key"] for w in u["block"])
+        head = (f"    +|cRXP_WARN_{lua_safe(name)}|r (levels {lo}-{hi}: the level where all {len(u['block'])} wings suit "
+                f"you). Pick up {len(picked)} dungeon quests solo (roughly {T.fmt_min(walk)} with the hand-ins), then "
+                f"ONE session with one group: {lua_safe(wn)} back to back (roughly {T.fmt_min(u['run'] * runs)}). "
+                "No group needed until the run step. Click to start.")
+    elif has_run:
         head = (f"    +|cRXP_WARN_{lua_safe(name)}|r (levels {lo}-{hi}). Pick up {len(picked)} dungeon quests solo "
                 f"(roughly {T.fmt_min(walk)} with the hand-ins), then ONE run with a group (roughly "
                 f"{T.fmt_min(u['run'] * runs)}). No group needed until the run step. Click to start.")
@@ -565,7 +625,7 @@ def build_all(db_, dungeons, fix_):
     """{(unit name, faction): build_unit result} for every dungeon / wing with quests (Dungeon Quests Only)"""
     init(db_, fix_)
     out = {}
-    for u in units(dungeons):
+    for u in units(dungeons, blocks=False):
         for faction in ("Alliance", "Horde"):
             res = build_unit(u, faction)
             if res:
