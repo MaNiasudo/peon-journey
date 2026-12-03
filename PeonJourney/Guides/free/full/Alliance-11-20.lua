@@ -16,6 +16,8 @@ step
 step
     #include Peon Journey - 1-60 Speed (no Dungeons)\15-16 Loch Modan@SWBoat-IFExit
 step
+    .goto 1455/0,-856.69,-4841.490,15 >>Go to the inn first: your hearthstone is set only there
+step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Firebrew|r
     .goto 1455/0,-856.69,-4841.490
     .home >> Set your Hearthstone to Ironforge
@@ -672,6 +674,9 @@ step
     .maxlevel 14,endOfTheGuide
 
 step
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1453/0,673.58,-8867.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
     .home >> Set your Hearthstone to Stormwind City
@@ -1304,6 +1309,9 @@ step
     #optional
     #label endOfTheGuide
 
+step
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1453/0,673.58,-8867.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
@@ -2946,6 +2954,9 @@ step << NightElf Rogue
     .goto 1453/0,362.55,-8819.80
     .target Renzik "The Shiv"
 step << NightElf
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
+step << NightElf
     .goto 1453/0,673.58,-8867.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
     .home >> Set your Hearthstone to Stormwind City
@@ -3100,6 +3111,9 @@ RXPGuides.RegisterGuide([[
 #displayname 18-20 Deadmines/Redridge << NightElf
 #next 20-21 Darkshore/Ashenvale
 
+step
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
 step
     #optional
     .goto 1453/0,673.58,-8867.76
@@ -3279,6 +3293,8 @@ step
     .turnin 141 >> Turn in The Defias Brotherhood
     .accept 142 >> Accept The Defias Brotherhood
     .target Gryan Stoutmantle
+step << Druid
+    .goto 1436/0,1166.500,-10653.200,15 >>Go to the inn first: your hearthstone is set only there
 step << Druid
     .goto 1436/0,1166.500,-10653.200
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Heather|r
@@ -4728,6 +4744,8 @@ step
     .accept 991 >> Accept Raene's Cleansing
     .accept 1054 >> Accept Culling the Threat
     .target Raene Wolfrunner
+step
+    .goto 1440/1,-433.09,2781.02,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1440/1,-433.09,2781.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Kimlya|r

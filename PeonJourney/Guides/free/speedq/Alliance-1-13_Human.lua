@@ -979,6 +979,8 @@ step
     .accept 60 >> Accept Kobold Candles
     .target William Pestle
 step
+    .goto 1429/0,16.20,-9462.65,15 >>Go to the inn first: your hearthstone is set only there
+step
     #label GSHS
     .goto 1429/0,16.20,-9462.65
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Farley|r
@@ -3116,6 +3118,9 @@ step << Rogue
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<7.2
     .xp <11,1
 step
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1453/0,673.58,-8867.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
     .home >> Set your Hearthstone to Stormwind City
@@ -3706,6 +3711,9 @@ step << Paladin
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Brandur Ironhammer|r inside
     .train 633 >> Train your class spells
     .target Brandur Ironhammer
+step << skip -- for dungeon route only
+    .bindlocation 1537
+    .goto 1455/0,-856.69,-4841.490,15 >>Go to the inn first: your hearthstone is set only there
 step << skip -- for dungeon route only
     .goto 1455/0,-856.69,-4841.490
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Firebrew|r

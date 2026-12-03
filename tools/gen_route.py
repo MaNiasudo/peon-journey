@@ -635,6 +635,7 @@ def commit_leg(leg, label, faction, player, done, fp_known, lo_lbl, hi_lbl, prev
     """apply a leg to the player; the guide text is written later by finalize(), once the whole route is known.
     trip: the route's travel state (tools/travel.py): how you get there, hearthstone, death skips"""
     start_lvl = player.level
+    done_before = frozenset(done)
     for st in leg["steps"]:
         if st["type"] == "turnin":
             for q in st["quests"]:
@@ -668,7 +669,7 @@ def commit_leg(leg, label, faction, player, done, fp_known, lo_lbl, hi_lbl, prev
     return dict(kind="zone", lo=lo_lbl, hi=hi_lbl, name=title or label, body=None, quests=len(leg["placed"]),
                 minutes=minutes, cont=cont, xp=leg["xp"], leg=leg, label=label, k=k, new_fp=new_fp,
                 tagline=tagline, accepts=accepts, lvl=start_lvl, end_lvl=int(player.f), faction=faction,
-                pre=pre, main=main, pre_travel=pre_travel, travel=travel, summary=summary)
+                pre=pre, main=main, pre_travel=pre_travel, travel=travel, summary=summary, done_before=done_before)
 
 
 # ---------------------------------------------------------------- in-game skipping (written when the route is done)
@@ -785,7 +786,118 @@ def render_zone(it, caps, lcap, lead):
     return body
 
 
-def finalize(seq, faction, thr):
+def okeys(o):
+    if o["kind"] in ("mob", "killcredit"):
+        return {o["name"]}
+    if o["kind"] == "item":
+        return set(o.get("droppers") or [])
+    return set()
+
+
+def chain_before(q, seen=None):
+    seen = set() if seen is None else seen
+    g, s1 = db.prereqs(q)
+    for p in list(g) + list(s1):
+        if p not in seen:
+            seen.add(p)
+            chain_before(p, seen)
+    return seen
+
+
+def self_check(seq, faction, route, keep, fol):
+    """Taha 12-03: "check all the zones, I don't want to come back for each quest". Every zone guide of a route
+    against every rule he asked for. hard = must be 0 (the build stops); soft = counted, examples in the report."""
+    hard, soft = {}, {}
+
+    def add(d, k, ex):
+        d.setdefault(k, []).append(ex)
+    later_need = set(fol)   # quests some later quest of the route needs (a gray link of a live chain is fine)
+    for it in seq:
+        if it["kind"] != "zone":
+            continue
+        name = f"{it['lo']}-{it['hi']} {it['name']}"
+        steps = [st for st in it["pre"] + it["main"] if st["type"] in ("accept", "turnin", "obj")]
+        info = it["leg"]["info"]
+        done = set(it["done_before"])
+        log = set()
+        for i, st in enumerate(steps):
+            lvl = st.get("lvl")
+            if st["type"] == "accept":
+                for q in st["quests"]:
+                    req, ql = db.g(db.Q[q], 4, 0) or 0, qlevel(q)
+                    if lvl is not None and req > lvl + 0.5:
+                        add(hard, "accepted under the quest's minimum level", f"{name}: {db.qname(q)} needs {req}, "
+                            f"you are {lvl:.1f}")
+                    if lvl is not None and ql > lvl + 4.0 + 0.01:
+                        add(hard, "quest more than 4 levels over you (red)", f"{name}: {db.qname(q)} ({ql}) at {lvl:.1f}")
+                    log.add(q)
+            elif st["type"] == "turnin":
+                for q in st["quests"]:
+                    if lvl is not None and is_gray(q, lvl) and q not in later_need:
+                        add(hard, "gray at hand-in", f"{name}: {db.qname(q)} ({qlevel(q)}) at {lvl:.1f}")
+                    done.add(q)
+                    log.discard(q)
+            else:
+                # low quests first (Taha 12-03): a quest over your level done while a lower open one (in the log or
+                # ready to take) is done later. Picking several up at a camp and doing the orange ones last is fine.
+                for q in {q for q, _ in st["items"]}:
+                    if lvl is None or qlevel(q) <= lvl + 1.0:
+                        continue
+                    later = {b for st2 in steps[i + 1:] if st2["type"] == "obj" for b, _ in st2["items"]}
+                    def open_now(b):
+                        g, s1 = db.prereqs(b)
+                        return b in log or ((db.g(db.Q[b], 4, 0) or 0) <= lvl + 0.5
+                                            and all(p in done or p not in info for p in g)
+                                            and (not s1 or any(p in done or p not in info for p in s1)))
+                    lower = [b for b in later if qlevel(b) <= min(qlevel(q) - 3, lvl + 1.0) and open_now(b)]
+                    if lower:
+                        add(soft, "quest over your level done before an open lower one",
+                            f"{name}: {db.qname(q)} ({qlevel(q)}) before {db.qname(lower[0])} ({qlevel(lower[0])}) "
+                            f"at {lvl:.1f}")
+                # the same mobs killed in a later pass for a quest you could have had now
+                here = st["loc"]
+                ks = set().union(*[okeys(o) for _, o in st["items"]]) if st["items"] else set()
+                mine = {q for q, _ in st["items"]}
+                for st2 in steps[i + 1:]:
+                    if st2["type"] != "obj":
+                        continue
+                    for b, o2 in st2["items"]:
+                        if b in mine or not (okeys(o2) & ks) or mine & chain_before(b):
+                            continue
+                        at_camp = any(sp[0] == here[0] and math.hypot(sp[1] - here[1], sp[2] - here[2]) <= 9.0
+                                      for sp in o2.get("spawns") or ())
+                        if not at_camp:
+                            continue
+                        g, s1 = db.prereqs(b)
+                        ready = all(p in done or p not in info for p in g) and \
+                            (not s1 or any(p in done or p not in info for p in s1))
+                        req = db.g(db.Q[b], 4, 0) or 0
+                        if b in log or (ready and lvl is not None and req <= lvl + 0.5 and qlevel(b) <= lvl + 4.0):
+                            add(soft, "same mobs in two passes", f"{name}: {db.qname(b)} "
+                                f"({'in the log' if b in log else 'could be taken'}) after "
+                                f"{', '.join(sorted(db.qname(q) for q in mine))}")
+                        mine.add(b)
+    # the rendered guides: every accept capped when it should be, inn and flight path only at their place
+    for it in seq:
+        if it["kind"] != "zone" or not it.get("body"):
+            continue
+        name = f"{it['lo']}-{it['hi']} {it['name']}"
+        body = "\n".join(it["body"])
+        sts = body.split("\nstep")
+        for k, st in enumerate(sts):
+            for q in map(int, re.findall(r"^\s*\.accept (\d+)", st, re.M)):
+                if keep.get(q, 60) < 60 and ".maxlevel" not in st:
+                    add(hard, "accept without its level cap", f"{name}: {db.qname(q)}")
+            if re.search(r"^\s*\.home\b", st, re.M):
+                prev = sts[k - 1] if k else ""
+                if "Go to the inn" not in prev:
+                    add(hard, "hearthstone step not gated on the inn", name)
+            if re.search(r"^\s*\.fp\b", st, re.M) and "#completewith" in st:
+                add(hard, "flight-path step that finishes by itself", name)
+    return hard, soft
+
+
+def finalize(seq, faction, thr, route=None):
     """write the zone guides: every accept gets its .maxlevel, an out-levelled zone skips as a whole"""
     keep, fol = keep_levels(seq, faction, thr)
     where = {}
@@ -800,7 +912,12 @@ def finalize(seq, faction, thr):
         caps = {q: c for q, c in caps.items() if c < 60}
         it["body"] = render_zone(it, caps, lcap, lead)
         it["cap"] = lcap
+    if route:
+        CHECKS[(route, faction)] = self_check(seq, faction, route, keep, fol)
     return seq
+
+
+CHECKS = {}
 
 
 # ---------------------------------------------------------------- dungeons inside a route
@@ -1249,13 +1366,13 @@ for faction in ("Alliance", "Horde"):
     tag = "A" if faction == "Alliance" else "H"
     report.append(f"== {faction} Speed (with Dungeons)")
     sd, psd, msd = build_speed(faction, True, best_thr[True], report)
-    finalize(sd, faction, best_thr[True])
+    finalize(sd, faction, best_thr[True], "speed")
     report.append(f"== {faction} Speed (no Dungeons)")
     sq, psq, msq = build_speed(faction, False, best_thr[False], report)
-    finalize(sq, faction, best_thr[False])
+    finalize(sq, faction, best_thr[False], "speedq")
     report.append(f"== {faction} Full Journey")
     fj, pfj = build_full(faction, report)
-    finalize(fj, faction, None)
+    finalize(fj, faction, None, "full")
     mfj = sum(s.get("minutes", 0) for s in fj)
     dun = []
     for (n, fac), res in sorted(dungeons_only.items(), key=lambda kv: (kv[1]["lo"], kv[1]["hi"],
@@ -1272,6 +1389,16 @@ for faction in ("Alliance", "Horde"):
     for key, st in meta[faction]["stats"].items():
         summary.append(f"  {faction:8} {key:7} guides {st['guides']:3}  zones {st['zones']:2}  dungeons {st['dungeons']:2}  "
                        f"steps {st['steps']:5}  quests {st['quests']:4}  ~{st['hours']:5.1f} h  ends at {st['level']}")
+report.append("== self-check (tools/gen_route.py self_check): hard = must be 0, soft = counted")
+bad = 0
+for (route, faction), (hard, soft) in sorted(CHECKS.items()):
+    for kind, d in (("HARD", hard), ("soft", soft)):
+        for k, v in sorted(d.items()):
+            bad += len(v) if kind == "HARD" else 0
+            report.append(f"  {faction:8} {route:7} {kind} {k}: {len(v)}")
+            report += [f"      {x}" for x in v[:6]]
+    if not hard and not soft:
+        report.append(f"  {faction:8} {route:7} clean")
 report.append("== totals from 21 (Alliance) / 22 (Horde); hours are the tools/timing.py estimate, not measured")
 report += summary
 (OUT / "route_meta.json").write_text(json.dumps(meta, indent=1))
@@ -1280,3 +1407,6 @@ report += summary
     {f"{c}|{f}": dict(done=sorted(v["done"]), fps=sorted(v["fps"])) for (c, f), v in free_state().items()}, indent=0))
 REPORT.write_text("\n".join(report) + "\n")
 print("\n".join(report))
+if bad:
+    print(f"SELF-CHECK FAILED: {bad} hard problems (see the self-check section above)")
+    sys.exit(1)

@@ -1063,6 +1063,8 @@ step
     >>Go inside the building
     .goto 1455/0,-857.01,-4840.69,10 >>Travel toward |cRXP_FRIENDLY_Firebrew|r
 step
+    .goto 1455/0,-857.01,-4840.69,15 >>Go to the inn first: your hearthstone is set only there
+step
     #label IFHS
     .goto 1455/0,-857.01,-4840.69
     >>Talk to |cRXP_FRIENDLY_Firebrew|r
@@ -2829,6 +2831,8 @@ step
     --.goto Ironforge,20.40,53.19,20,0
     >>Go inside the building
     .goto 1455/0,-857.01,-4840.69,10 >>Travel toward |cRXP_FRIENDLY_Firebrew|r
+step
+    .goto 1455/0,-857.01,-4840.69,15 >>Go to the inn first: your hearthstone is set only there
 step
     #label IFHS
     .goto 1455/0,-857.01,-4840.69
@@ -6889,6 +6893,8 @@ step
     >>|cRXP_BUY_Buy a|r |T132794:0|t[Skin of Sweet Rum] |cRXP_BUY_from him|r
     .collect 1939,1,116,1 --Skin of Sweet Rum
     .target Barkeep Dobbins
+step
+    .goto 1429/0,16.23,-9462.580,15 >>Go to the inn first: your hearthstone is set only there
 step
     #sticky
     #label FarleyHome

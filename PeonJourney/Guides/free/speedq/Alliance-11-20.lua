@@ -21,6 +21,9 @@ step
     #optional
     .maxlevel 14,endOfTheGuide
 step
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1453/0,673.58,-8867.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
     .home >> Set your Hearthstone to Stormwind City
@@ -520,6 +523,9 @@ step << Human Rogue
     .itemStat 17,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<8.7
     .target Marda Weller
 step << Skyborne
+    .bindlocation 16509
+    .goto 1453/0,673.58,-8867.76,15 >>Go to the inn first: your hearthstone is set only there
+step << Skyborne
     #optional
     .goto 1453/0,673.58,-8867.76
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Allison|r
@@ -883,6 +889,9 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r upstairs
     .accept 983 >> Accept Buzzbox 827
     .target Wizbang Cranktoggle
+step
+    .bindlocation 442
+    .goto 1439/1,515.55,6406.32,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1439/1,515.55,6406.32
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Shaussiy|r downstairs
@@ -5398,6 +5407,8 @@ step
     .goto 1433/0,-2172.59,-9261.02
     .turnin 127 >> Turn in Selling Fish
 step << Druid
+    .goto 1433/0,-2152.62,-9223.67,15 >>Go to the inn first: your hearthstone is set only there
+step << Druid
     .goto 1433/0,-2152.62,-9223.67--c:Redridge Mountains,26.8,44.8
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Brianna|r
     .home Lakeshire >> Set your hearthstone to Lakeshire
@@ -6388,6 +6399,8 @@ step
 step
     #label HCHunterNoHS --hidden step for #include
 step << NightElf Hunter
+    .goto 1440/1,-433.09,2781.02,15 >>Go to the inn first: your hearthstone is set only there
+step << NightElf Hunter
     .goto 1440/1,-433.09,2781.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Kimlya|r
     .home >> Set your Hearthstone to Astranaar
@@ -7170,6 +7183,8 @@ step
     .accept 991 >> Accept Raene's Cleansing
     .accept 1054 >> Accept Culling the Threat
     .target Raene Wolfrunner
+step << !Warlock
+    .goto 1440/1,-433.09,2781.02,15 >>Go to the inn first: your hearthstone is set only there
 step << !Warlock
     .goto 1440/1,-433.09,2781.02
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Kimlya|r

@@ -44,6 +44,8 @@ step
 >>Talk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 >>Accept Raptor Thieves
 step
+    .goto 1413/1,-2645.40,-406.94,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Boorand|r
     .home >> Set your Hearthstone to Crossroads
@@ -587,6 +589,8 @@ step
     .goto 1413/1,-2372.82,-1792.65
     .complete 4921,1 --Find Mankrik's Wife (1)
 step
+    .goto 1413/1,-1997.88,-2373.69,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1413/1,-1997.88,-2373.69
     .home >>Set your Hearthstone to Camp Taurajo
 step
@@ -1016,6 +1020,8 @@ step
     .turnin 889 >> Turn in Spirit of the Wind
 step
     .goto 1456/1,182.67,-1315.51,60 >>Run to the lift and take it into Thunder Bluff
+step
+    .goto 1456/1,38.48,-1300.28,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1456/1,38.48,-1300.28
     .home >>Set your Hearthstone to Thunder Bluff

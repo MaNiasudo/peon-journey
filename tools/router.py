@@ -8,6 +8,7 @@ HUB_RADIUS = 2.5      # same NPC / same camp
 OBJ_RADIUS = 9.0      # objectives close enough to do in one pass
 SHARED_RADIUS = 25.0  # objectives on the same mobs: one pass even when their spawn centres differ this much
 SHARE_UP = 1.5        # a quest on the same mobs is picked up this many levels early to share the pass
+MAX_OVER = 4.0        # never a quest more than this over your level (red quests): it waits for a later visit
 LOG_LIMIT = 18
 
 
@@ -155,9 +156,14 @@ class Router:
                     chain_of(p, seen)
             return seen
 
-        def can_take(q, lvl):
+        def can_take(q, gate, up=0.0):
+            """prerequisites done, your level (not the gate) at or over the quest's minimum, and the quest no more
+            than 2.5 (+up) levels over the gate"""
             i = info[q]
-            return prereq_ok(q) and (i["req"] or 0) <= lvl + 0.5 and (i["level"] or 0) <= lvl + 2.5
+            now = est_level()
+            if not sim:   # dungeon pre-quests, class and key chains: no XP model, the old loose gate
+                return prereq_ok(q) and (i["req"] or 0) <= gate + 1.5
+            return prereq_ok(q) and (i["req"] or 0) <= now + 0.5 and (i["level"] or 0) <= min(gate + 2.5 + up, now + MAX_OVER)
 
         guard = 0
         while guard < 5000:
@@ -179,11 +185,15 @@ class Router:
             gate = lvl
             takeable = [q for q in pending if room and can_take(q, gate)]
             if room and not takeable and not work:
-                # nothing at your level is left: open the lowest quests of the zone, a few at once
-                cand = [q for q in pending if prereq_ok(q)]
-                if cand:
-                    gate = max(lvl, min(max((info[q]["level"] or 0) - 2.5, (info[q]["req"] or 0) - 0.5) for q in cand))
+                # nothing at your level is left: open the lowest quests of the zone, a few at once. Never one you
+                # are under the minimum level for (the game won't offer it): that one waits for a later visit
+                cand = [q for q in pending if prereq_ok(q) and (not sim or ((info[q]["req"] or 0) <= lvl + 0.5
+                                                                            and (info[q]["level"] or 0) <= lvl + MAX_OVER))]
+                if cand and sim:
+                    gate = max(lvl, min((info[q]["level"] or 0) - 2.5 for q in cand))
                     takeable = [q for q in cand if can_take(q, gate)]
+                elif cand:   # no XP model: open the lowest one (as before 2.2.1)
+                    takeable = [min(cand, key=lambda x: info[x]["req"])]
             live = set()
             for a in work:
                 if a[0] == "obj":
@@ -193,7 +203,7 @@ class Router:
             for q in takeable:
                 live |= keys(q)
             takeable += [q for q in pending if room and q not in takeable and keys(q) & live
-                         and can_take(q, gate + SHARE_UP)]
+                         and can_take(q, gate, SHARE_UP)]
             actions = [("accept", q, info[q]["start"][2]) for q in takeable] + work
             # Taha 12-03: don't kill the same mobs twice. An objective waits while another quest of this leg that
             # kills or loots the same targets can be picked up now (or its one missing pre-quest can), unless the
@@ -203,22 +213,40 @@ class Router:
                 for a in work:
                     if a[0] != "obj":
                         continue
-                    q, o = a[1], a[3]
-                    ok_keys = okeys(o)
-                    if not ok_keys:
+                    # everything this pass would kill or loot: the objectives at this camp, not only the one that
+                    # starts it
+                    here = a[2]
+                    in_pass = [(q2, o2) for q2 in accepted if q2 not in objdone for o2 in info[q2]["objs"]
+                               if not o2.get("done") and dist(o2["loc"] or info[q2]["start"][2], here) <= OBJ_RADIUS]
+                    pass_keys = set().union(*[okeys(o2) for _, o2 in in_pass]) if in_pass else okeys(a[3])
+                    pass_qs = {q2 for q2, _ in in_pass} | {a[1]}
+                    if not pass_keys:
                         continue
                     for b in pending:
-                        if not (keys(b) & ok_keys) or q in chain_of(b):
+                        if not (keys(b) & pass_keys) or pass_qs & chain_of(b):
                             continue
-                        if info[b]["start"][2][0] != a[2][0]:
+                        if info[b]["start"][2][0] != here[0]:
                             continue
                         missing = [p for p in chain_of(b) if p not in done]
-                        if can_take(b, gate + SHARE_UP) or (missing and len(missing) <= 1 and
+                        if can_take(b, gate, SHARE_UP) or (missing and len(missing) <= 1 and
                                                             all(p in accepted or can_take(p, gate) for p in missing)):
                             waiting.add(id(a))
                             break
                 rest = [a for a in actions if id(a) not in waiting]
                 if rest:   # something else to do first; never stall
+                    actions = rest
+            # low quests first (Taha 12-03): while there is work for quests at or under your level, an objective of
+            # a quest over it waits, unless that pass also does lower work. Picking orange quests up at a camp is fine.
+            def low(q):
+                return (info[q]["level"] or 0) <= lvl + 1.0
+            if any(low(a[1]) for a in actions if a[0] in ("obj", "accept")):
+                def high_pass(a):
+                    if a[0] != "obj" or low(a[1]):
+                        return False
+                    return not any(low(q2) for q2 in accepted if q2 not in objdone for o2 in info[q2]["objs"]
+                                   if not o2.get("done") and dist(o2["loc"] or info[q2]["start"][2], a[2]) <= OBJ_RADIUS)
+                rest = [a for a in actions if not high_pass(a)]
+                if rest:
                     actions = rest
             if not actions:
                 break
@@ -248,7 +276,8 @@ class Router:
                     g = info[q]["start"]
                     by_giver.setdefault((g[0], g[1]), []).append(q)
                 for (gk, gid), qs in by_giver.items():
-                    steps.append(dict(type="accept", giver=(gk, gid), loc=info[qs[0]]["start"][2], quests=qs))
+                    steps.append(dict(type="accept", giver=(gk, gid), loc=info[qs[0]]["start"][2], quests=qs,
+                                      lvl=est_level()))
                     for q in qs:
                         pending.discard(q)
                         accepted.append(q)
@@ -261,7 +290,8 @@ class Router:
                     g = info[q]["end"] or info[q]["start"]
                     by_giver.setdefault((g[0], g[1]), []).append(q)
                 for (gk, gid), qs in by_giver.items():
-                    steps.append(dict(type="turnin", giver=(gk, gid), loc=(info[qs[0]]["end"] or info[qs[0]]["start"])[2], quests=qs))
+                    steps.append(dict(type="turnin", giver=(gk, gid), loc=(info[qs[0]]["end"] or info[qs[0]]["start"])[2], quests=qs,
+                                      lvl=est_level()))
                     for q in qs:
                         accepted.remove(q)
                         done.add(q)
@@ -292,7 +322,7 @@ class Router:
                 for q in {q for q, _ in group}:
                     if all(o.get("done") for o in info[q]["objs"]):
                         objdone.add(q)
-                steps.append(dict(type="obj", loc=here, items=group))
+                steps.append(dict(type="obj", loc=here, items=group, lvl=est_level()))
                 pos = here
         leftovers = sorted(pending)
         return steps, info, leftovers

@@ -509,6 +509,20 @@ step
     .goto 1413,49.31,57.1
     >>Talk to |cRXP_FRIENDLY_Takar the Seer|r
     .turnin 1716 >>Turn in Devourer of Souls
+    .target Takar the Seer
+step
+    .goto 1455,47.63,9.26
+    >>Talk to |cRXP_FRIENDLY_Lago Blackwrench|r
+    .accept 1717 >>Accept Gakin's Summons
+    .target Lago Blackwrench
+step
+    .goto 1453,39.22,85.23
+    >>Talk to |cRXP_FRIENDLY_Gakin the Darkbinder|r
+    .turnin 1717 >>Turn in Gakin's Summons
+    .target Gakin the Darkbinder
+step
+    .goto 1413,49.31,57.1
+    >>Talk to |cRXP_FRIENDLY_Takar the Seer|r
     .accept 1738 >>Accept Heartswood
     .target Takar the Seer
 step
@@ -532,16 +546,6 @@ step
     .goto 1453,39.22,85.23
     >>Talk to |cRXP_FRIENDLY_Gakin the Darkbinder|r
     .turnin 1739 >>Turn in The Binding
-    .target Gakin the Darkbinder
-step
-    .goto 1455,47.63,9.26
-    >>Talk to |cRXP_FRIENDLY_Lago Blackwrench|r
-    .accept 1717 >>Accept Gakin's Summons
-    .target Lago Blackwrench
-step
-    .goto 1453,39.22,85.23
-    >>Talk to |cRXP_FRIENDLY_Gakin the Darkbinder|r
-    .turnin 1717 >>Turn in Gakin's Summons
     .target Gakin the Darkbinder
 step
     +|cRXP_WARN_Done:|r Voidwalker. Enjoy the loot. Click to finish.

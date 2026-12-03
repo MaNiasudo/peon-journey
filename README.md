@@ -25,8 +25,8 @@ class, profession and gold guides, the planner and the look are Peon Journey's o
 | **Professions** | 1-300 for all 12 professions, with Forever's recipe changes, trainer waypoints and gathering loop routes |
 | **Gold** | The weekly "In Demand" quest, writs and crates, farm spots at 60 |
 
-Estimated play time from level 21 in our model (not measured in game): Speed (with Dungeons) about 93-100 hours,
-Speed (no Dungeons) about 97-106 hours, Full Journey about 255-261 hours. Since 2.2.0 the model counts real travel
+Estimated play time from level 21 in our model (not measured in game): Speed (with Dungeons) about 94-106 hours,
+Speed (no Dungeons) about 104-110 hours, Full Journey about 257-259 hours. Since 2.2.0 the model counts real travel
 (distances, flights, boats), so these are higher than the 2.1 numbers. `data/route_report.txt` has the leg-by-leg numbers.
 
 - **It adapts in game (2.2.0):** a quest is skipped when it would be gray (or, on the Speed routes, no longer worth the
@@ -76,7 +76,9 @@ Speed (no Dungeons) about 97-106 hours, Full Journey about 255-261 hours. Since 
 - **Professions, gold, class rewards:** collected from public Forever guides and item pages (Wowhead Forever, ConquestCapped,
   wow-professions, wow.gg and others, listed in `data/research/`).
 - **Checks before every release:** guide grammar against the engine's parser, every guide-to-guide link, no step that can never finish,
-  no hand-in before its pick-up, no quest taken before its prerequisites (counting only what every race and class does in the
+  no hand-in before its pick-up, and on every zone of every route: no quest under its minimum level or more than 4
+  levels over you, none gray at hand-in, every quest and zone with its in-game level cap, hearthstone and flight-path
+  steps only at their place, low quests before higher ones, no quest taken before its prerequisites (counting only what every race and class does in the
   free 1-21 start), quest log never above 18, and the planner code run against a mocked WoW API.
 - **Travel data:** flight times and spirit healers from RestedXP's free Forever data; boat and zeppelin stops and the new
   zones' map frames from the Forever client tables (wago.tools); cave and cliff-path entrances from open guide texts

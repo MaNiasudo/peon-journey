@@ -810,6 +810,9 @@ step << Warrior
     .trainer >> Train your class spells
     .target Granis Swiftaxe
 step
+    .bindlocation 2102
+    .goto 1426/0,-531.23,-5601.59,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1426/0,-531.23,-5601.59
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Belm|r inside
     .home >> Set your Hearthstone to Thunderbrew Distillery
@@ -2132,6 +2135,8 @@ step << !Hunter
     .target Yanni Stoutheart
     .skill cooking,50,1 --XX Shows if cooking skill is <50
 step
+    .goto 1432/0,-2973.90,-5377.93,15 >>Go to the inn first: your hearthstone is set only there
+step
     #label ThelsaHS
     .goto 1432/0,-2973.90,-5377.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Hearthstove|r inside
@@ -2480,6 +2485,9 @@ step
     .skill cooking,<50,1 --XX Shows if cooking skill is 50+
 step
     #requires OilWandFood
+step << Dwarf Paladin
+    .bindlocation 1537
+    .goto 1455/0,-856.69,-4841.490,15 >>Go to the inn first: your hearthstone is set only there
 step << Dwarf Paladin
     .goto 1455/0,-856.69,-4841.490
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Firebrew|r
@@ -4396,6 +4404,8 @@ step
     .target Vidra Hearthstove
     .goto 1432/0,-2954.42,-5394.10
     .accept 418 >> Accept Thelsamar Blood Sausages
+step
+    .goto 1432/0,-2973.90,-5377.93,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1432/0,-2973.90,-5377.93
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Hearthstove|r

@@ -18,6 +18,7 @@ step
     .use 274268
     .mob Dark Iron Spy
     .mob Captain Beld
+    .xp <9,1
 step
     .goto 1426,64.87,58.47
     >>Talk to |cRXP_FRIENDLY_Earthseer Farsen|r
@@ -219,6 +220,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .accept 865 >>Accept Raptor Horns
     .target Mebok Mizzyrix
+    .xp <13,1
 step
     .goto 1413,52.98,51.23
     >>Collect |cRXP_LOOT_[Intact Raptor Horn]|r from |cRXP_ENEMY_Sunscale Scytheclaw|r, |cRXP_ENEMY_Ishamuhale|r, |cRXP_ENEMY_Takk the Leaper|r
@@ -351,6 +353,7 @@ step
     .accept 92742 >>Accept Testing the Wells
     .accept 92744 >>Accept Murloc Gills
     .target Alba Fairmoon
+    .xp <9,1
 step
     .goto 1436,56.62,18.69
     >>Collect |cRXP_LOOT_[Jansen Stead Water Sample]|r from |cRXP_PICK_Jansen Stead Water Well|r
@@ -381,6 +384,12 @@ step
     .target Alba Fairmoon
     .isQuestTurnedIn 92742
     .isQuestTurnedIn 92744
+step
+    .goto 1436,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .accept 65 >>Accept The Defias Brotherhood
+    .target Gryan Stoutmantle
+    .xp <14,1
 step
     .goto 1436,44.8,23.12
     >>Kill |cRXP_ENEMY_Kobold Digger|r
@@ -419,10 +428,15 @@ step
     .accept 92748,2,92747 >>Accept Explosive Consultation
     .target Alba Fairmoon
 step
-    .goto 1436,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .accept 65 >>Accept The Defias Brotherhood
-    .target Gryan Stoutmantle
+    .goto 1433,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    .turnin -65 >>Turn in The Defias Brotherhood
+    .target Wiley the Black
+step
+    .goto 1433,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    .accept 132,2,65 >>Accept The Defias Brotherhood
+    .target Wiley the Black
 step
     .goto 1453,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
@@ -466,21 +480,6 @@ step
     .isQuestTurnedIn 92749
     .isQuestTurnedIn 92751
 step
-    .goto 1433,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
-    .turnin -65 >>Turn in The Defias Brotherhood
-    .target Wiley the Black
-step
-    .goto 1433,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
-    .accept 132,2,65 >>Accept The Defias Brotherhood
-    .target Wiley the Black
-step
-    .goto 1436,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
-    .turnin -92752 >>Turn in Explosive Consultation
-    .target Alba Fairmoon
-step
     .goto 1436,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin -132 >>Turn in The Defias Brotherhood
@@ -490,6 +489,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .accept 135,2,132 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
+step
+    .goto 1436,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    .turnin -92752 >>Turn in Explosive Consultation
+    .target Alba Fairmoon
 step
     .goto 1453,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
@@ -667,6 +671,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Argos Nightwhisper|r
     .accept 3765 >>Accept The Corruption Abroad
     .target Argos Nightwhisper
+    .xp <18,1
 step
     .goto 1439,38.33,43.04
     >>Talk to |cRXP_FRIENDLY_Gershala Nightwhisper|r
@@ -801,6 +806,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Motley Garmason|r
     .accept 303 >>Accept The Dark Iron War
     .target Motley Garmason
+    .xp <22,1
 step
     .goto 1437,48.05,17.3
     >>Kill |cRXP_ENEMY_Dark Iron Dwarf|r. Kill |cRXP_ENEMY_Dark Iron Tunneler|r. Kill |cRXP_ENEMY_Dark Iron Saboteur|r
@@ -943,6 +949,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
+    .xp <20,1
 step
     .goto 1437,60.33,73.77
     >>Kill |cRXP_ENEMY_Mosshide Gnoll|r. Kill |cRXP_ENEMY_Mosshide Mongrel|r
@@ -1170,6 +1177,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Orphan Matron Aria|r
     .accept 96797 >>Accept The Orphan
     .target Orphan Matron Aria
+    .xp <45,1
 step
     .goto 1419,66.07,19.4
     >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
@@ -1180,6 +1188,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
     .accept 96798,2,96797 >>Accept Into the Darkness
     .target Lieutenant Connar
+    .xp <45,1
 step
     .goto 1419,66.73,31.67
     >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
@@ -1190,6 +1199,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
     .accept 96811,2,96798 >>Accept Escaping the Shadows
     .target Sergeant Danneth
+    .xp <45,1
 step
     .goto 1419,66.07,19.4
     >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
@@ -1200,6 +1210,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Lieutenant Connar|r
     .accept 96799,2,96811 >>Accept A Heavy Responsibility
     .target Lieutenant Connar
+    .xp <45,1
 step
     .goto 1419,65.23,15.33
     >>Talk to |cRXP_FRIENDLY_Sergeant Danneth|r
@@ -1608,6 +1619,7 @@ step
     >>Inside Razorfen Kraul: loot |cRXP_LOOT_[Henrig Lonebrow's Journal]|r and click it to start the quest
     .accept 1100 >>Accept Lonebrow's Journal
     .use 5791
+    .xp <29,1
 step
     .goto 1441,31.22,36.91,20,0
     .goto 1444,89.64,46.57
@@ -1724,6 +1736,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Brother Anton|r
     .accept 261 >>Accept Down the Scarlet Path
     .target Brother Anton
+    .xp <34,1
 step
     .goto 1443,66.4,11.8,20,0
     .goto 1443,67,16,20,0
@@ -1744,6 +1757,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Brother Anton|r
     .accept 1052,2,261 >>Accept Down the Scarlet Path
     .target Brother Anton
+    .xp <34,1
 step
     .goto 1443,66.4,11.8,20,0
     .goto 1443,67,16,20,0
@@ -1839,6 +1853,7 @@ step
     .accept 203 >>Accept The Second Rebellion
     .accept 204 >>Accept Bad Medicine
     .target Sergeant Yohwa
+    .xp <30,1
 step
     .goto 1434,44.51,10
     >>Kill |cRXP_ENEMY_Kurzen Jungle Fighter|r. Collect |cRXP_LOOT_[Jungle Remedy]|r from |cRXP_ENEMY_Kurzen Jungle Fighter|r, |cRXP_ENEMY_Kurzen Medicine Man|r, |cRXP_ENEMY_Kurzen Headshrinker|r. Collect |cRXP_LOOT_[Venom Fern Extract]|r from |cRXP_PICK_Kurzen Supplies|r, |cRXP_PICK_Kurzen Supplies|r
@@ -2187,6 +2202,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
     .accept 94881 >>Accept Curious Trinkets
     .target Ashe Amberhall
+    .xp <36,1
 step
     .goto 2548,47.06,48.25
     >>Collect |cRXP_LOOT_[Twilight Charm]|r from |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r
@@ -2198,8 +2214,14 @@ step
     .goto 2548,66.75,81.1
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
     .turnin -94881 >>Turn in Curious Trinkets
+    .target Ashe Amberhall
+step
+    .goto 2548,66.75,81.1
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94907,2,94881 >>Accept A Small Favor
     .accept 94879 >>Accept Scraps of Knowledge
     .target Ashe Amberhall
+    .xp <36,1
 step
     .goto 2548,45.06,50.35
     >>Collect |cRXP_LOOT_[Twilight Page]|r from |cRXP_PICK_Twilight Page|r
@@ -2215,42 +2237,31 @@ step
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .accept 94886,2,94879 >>Accept The Western Front
     .target Demar Brant
-step
-    .goto 2548,66.75,81.1
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .accept 94907,2,94881 >>Accept A Small Favor
-    .target Ashe Amberhall
+    .xp <38,1
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .turnin -94886 >>Turn in The Western Front
     .target Sergeant Riftan
 step
-    .goto 2548,26.61,47.76
-    >>Kill |cRXP_ENEMY_Twilight Thrall|r
-    *Summon a Twilight's Thrall from a conduit within the Twilight Shroud and capture it with Amberhall's Soulstone.
-    .complete -94907,1 --A Small Favor
-    .mob Twilight Thrall
-step
-    .goto 2548,66.75,81.1
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .turnin -94907 >>Turn in A Small Favor
-    .target Ashe Amberhall
-step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94888,2,94886 >>Accept No Soldier Left Behind
     .accept 94889,2,94886 >>Accept Carving a Path
     .target Sergeant Riftan
+    .xp <38,1
 step
-    .goto 2548,28.11,43.85
-    >>Kill |cRXP_ENEMY_Farholde Scout|r. Kill |cRXP_ENEMY_Twilight Fanatic|r. Kill |cRXP_ENEMY_Twilight Corrupter|r. Kill |cRXP_ENEMY_Twilight Champion|r
+    .goto 2548,26.61,47.76
+    >>Kill |cRXP_ENEMY_Twilight Thrall|r. Kill |cRXP_ENEMY_Farholde Scout|r. Kill |cRXP_ENEMY_Twilight Fanatic|r. Kill |cRXP_ENEMY_Twilight Corrupter|r. Kill |cRXP_ENEMY_Twilight Champion|r
+    *Summon a Twilight's Thrall from a conduit within the Twilight Shroud and capture it with Amberhall's Soulstone.
     *Rescue 5 Farholde Scouts within the Twilight's Shroud for Sergeant Riftan.
     *Defeat 8 Twilight Fanatics, 8 Twilight Corrupters, and 8 Twilight Champions within the Twilight's Shroud for Sergeant Riftan.
+    .complete -94907,1 --A Small Favor
     .complete -94888,1 --No Soldier Left Behind
     .complete -94889,1 --Carving a Path
     .complete -94889,2 --Carving a Path
     .complete -94889,3 --Carving a Path
+    .mob Twilight Thrall
     .mob Farholde Scout
     .mob Twilight Fanatic
     .mob Twilight Corrupter
@@ -2280,6 +2291,11 @@ step
     .turnin -94890 >>Turn in Bring Me His Head
     .target Sergeant Riftan
 step
+    .goto 2548,66.75,81.1
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin -94907 >>Turn in A Small Favor
+    .target Ashe Amberhall
+step
     +|cRXP_WARN_Pre-quests done.|r Next: Krol'dok Stronghold itself. That guide tells you when to find a group. Click to continue.
 ]])
 
@@ -2301,20 +2317,20 @@ step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
 step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .accept 94983,2,94890 >>Accept Twilight Mementos
-    .target Sergeant Riftan
+    .goto 2548,66.75,81.1
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94984,2,94907 >>Accept Tome of Twilight
+    .target Ashe Amberhall
 step
     .goto 2548,66.67,81.01
     >>Talk to |cRXP_FRIENDLY_Demar Brant|r
     .accept 94982,2,94890 >>Accept Eye of Mugg
     .target Demar Brant
 step
-    .goto 2548,66.75,81.1
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .accept 94984,2,94907 >>Accept Tome of Twilight
-    .target Ashe Amberhall
+    .goto 2548,30.71,49.06
+    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .accept 94983,2,94890 >>Accept Twilight Mementos
+    .target Sergeant Riftan
 step
     .goto 1416,17.8,65.95
     >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r
@@ -2399,6 +2415,7 @@ step
     .goto 1418,53.03,33.94
     >>Click the |cRXP_PICK_Crumpled Map|r
     .accept 720 >>Accept A Sign of Hope
+    .xp <35,1
 step
     .goto 1418,53.42,43.39
     >>Talk to |cRXP_FRIENDLY_Prospector Ryedol|r
@@ -2740,6 +2757,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 3520 >>Accept Screecher Spirits
     .target Yeh'kinya
+    .xp <40,1
 step
     >>Kill |cRXP_ENEMY_Screecher Spirit|r
     *Capture the spirits of 3 screechers in Feralas, then return to Yeh'kinya in Steamwheedle Port.
@@ -3405,7 +3423,7 @@ RXPGuides.RegisterGuide([[
 #displayname 50-60 The Temple of Atal'Hakkar pre-quests
 #next 50-60 The Temple of Atal'Hakkar
 step
-    +|cRXP_WARN_The Temple of Atal'Hakkar: pre-quests|r. 11 quests, solo (no group needed), roughly 3 h 30 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_The Temple of Atal'Hakkar: pre-quests|r. 11 quests, solo (no group needed), roughly 3 h 25 min. The run guide comes after this one. Click to start.
     *Pre-quests: In Search of The Temple, To The Hinterlands, Gryphon Master Talonaxe, Rhapsody Shindigger, Rhapsody's Kalimdor Kocktail, Rhapsody's Tale, The Stone Circle, The Sunken Temple, Screecher Spirits, The Prophecy of Mosh'aru, The Ancient Egg
 step
     .goto 1453,69.45,40.4
@@ -3431,18 +3449,6 @@ step
     .goto 1446,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 3527,2,3520 >>Accept The Prophecy of Mosh'aru
-    .target Yeh'kinya
-step
-    >>Collect |cRXP_LOOT_[First Mosh'aru Tablet]|r from |cRXP_ENEMY_Theka the Martyr Shapeshift|r, |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Collect |cRXP_LOOT_[Second Mosh'aru Tablet]|r from |cRXP_ENEMY_Hydromancer Velratha|r
-    *Bring the First and Second Mosh'aru Tablets to Yeh'kinya in Tanaris.
-    .complete -3527,1 --The Prophecy of Mosh'aru
-    .complete -3527,2 --The Prophecy of Mosh'aru
-    .mob Theka the Martyr Shapeshift
-    .mob Hydromancer Velratha
-step
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin -3527 >>Turn in The Prophecy of Mosh'aru
     .target Yeh'kinya
 step
     .goto 1435,70.01,52.88
@@ -3492,17 +3498,29 @@ step
     .accept 1452,2,1451 >>Accept Rhapsody's Kalimdor Kocktail
     .target Rhapsody Shindigger
 step
+    >>Collect |cRXP_LOOT_[First Mosh'aru Tablet]|r from |cRXP_ENEMY_Theka the Martyr Shapeshift|r, |cRXP_ENEMY_Theka the Martyr Shapeshift|r. Collect |cRXP_LOOT_[Second Mosh'aru Tablet]|r from |cRXP_ENEMY_Hydromancer Velratha|r
+    *Bring the First and Second Mosh'aru Tablets to Yeh'kinya in Tanaris.
+    .complete -3527,1 --The Prophecy of Mosh'aru
+    .complete -3527,2 --The Prophecy of Mosh'aru
+    .mob Theka the Martyr Shapeshift
+    .mob Hydromancer Velratha
+step
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin -3527 >>Turn in The Prophecy of Mosh'aru
+    .target Yeh'kinya
+step
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 4787,2,3527 >>Accept The Ancient Egg
+    .target Yeh'kinya
+step
     .goto 1446,48.23,41.35
     >>Collect |cRXP_LOOT_[Roc Gizzard]|r from |cRXP_ENEMY_Roc|r, |cRXP_ENEMY_Fire Roc|r, |cRXP_ENEMY_Searing Roc|r
     *Rhapsody Shindigger in The Hinterlands wants you to bring him 3 Roc Gizzards, 3 Groddoc Livers and 3 Ironfur Livers.
     .complete -1452,1 --Rhapsody's Kalimdor Kocktail
     .mob Roc
     .mob Fire Roc
-step
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .accept 4787,2,3527 >>Accept The Ancient Egg
-    .target Yeh'kinya
 step
     .goto 1444,83.31,42.46
     >>Collect |cRXP_LOOT_[Ironfur Liver]|r from |cRXP_ENEMY_Ironfur Bear|r, |cRXP_ENEMY_Grizzled Ironfur Bear|r, |cRXP_ENEMY_Ironfur Patriarch|r
@@ -3689,6 +3707,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Jalinda Sprig|r
     .accept 4262 >>Accept Overmaster Pyron
     .target Jalinda Sprig
+    .xp <48,1
 step
     >>Kill |cRXP_ENEMY_Overmaster Pyron|r
     *Slay Overmaster Pyron and return to Jalinda Sprig.
@@ -3705,6 +3724,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
     .accept 4182 >>Accept Dragonkin Menace
     .target Helendis Riverhorn
+    .xp <48,1
 step
     .goto 1428,87.8,33.45
     >>Kill |cRXP_ENEMY_Black Broodling|r. Kill |cRXP_ENEMY_Black Dragonspawn|r. Kill |cRXP_ENEMY_Black Wyrmkin|r
@@ -3733,6 +3753,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Helendis Riverhorn|r
     .accept 4183,2,4182 >>Accept The True Masters
     .target Helendis Riverhorn
+    .xp <48,1
 step
     .goto 1433,24.9,44.45
     >>Talk to |cRXP_FRIENDLY_Magistrate Solomon|r
@@ -4244,6 +4265,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
+    .xp <50,1
 step
     >>Collect |cRXP_LOOT_[Broodling Essence]|r from |cRXP_PICK_Broodling Essence|r
     *Bring 8 Broodling Essence and the Draco-Incarcinatrix 900 to Tinkee Steamboil at the Flame Crest in the Burning Steppes.
@@ -4966,6 +4988,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
+    .xp <50,1
 step
     >>Collect |cRXP_LOOT_[Broodling Essence]|r from |cRXP_PICK_Broodling Essence|r
     *Bring 8 Broodling Essence and the Draco-Incarcinatrix 900 to Tinkee Steamboil at the Flame Crest in the Burning Steppes.
@@ -5017,6 +5040,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4734,2,4810 >>Accept Egg Freezing
     .target Tinkee Steamboil
+    .xp <57,1
 step
     .goto 1428,65.24,24
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -5210,6 +5234,7 @@ step
     .accept 5543 >>Accept Blood Tinged Skies
     .accept 5544 >>Accept Carrion Grubbage
     .target Tirion Fordring
+    .xp <52,1
 step
     .goto 1423,17.43,56.35
     >>Kill |cRXP_ENEMY_Plaguehound Runt|r. Kill |cRXP_ENEMY_Plaguebat|r
@@ -5433,6 +5458,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
     .target Eva Sarkhoff
+    .xp <55,1
 step
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r. Click |cRXP_PICK_Remains of Eva Sarkhoff|r. Click |cRXP_PICK_Remains of Lucien Sarkhoff|r
     *Find Doctor Theolen Krastinov inside the Scholomance. Destroy him, then burn the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff. Return to Eva Sarkhoff when the task is complete.
@@ -5451,6 +5477,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5515,2,5382 >>Accept Krastinov's Bag of Horrors
     .target Eva Sarkhoff
+    .xp <55,1
 step
     >>Collect |cRXP_LOOT_[Krastinov's Bag of Horrors]|r from |cRXP_ENEMY_Jandice Barov|r
     *Locate Jandice Barov in the Scholomance and destroy her. From her corpse recover Krastinov's Bag of Horrors. Return the bag to Eva Sarkhoff.
@@ -5466,6 +5493,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5384,2,5515 >>Accept Kirtonos the Herald
     .target Eva Sarkhoff
+    .xp <55,1
 step
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r
     *Return to the Scholomance with the Blood of Innocents. Find the porch and place the Blood of Innocents in the brazier. Kirtonos will come to feast upon your soul.
@@ -5482,6 +5510,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .accept 5461,2,5384 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
+    .xp <57,1
 step
     .goto 1417,17.91,69.41
     >>Collect |cRXP_LOOT_[Keepsake of Remembrance]|r from |cRXP_PICK_Keepsake of Remembrance|r

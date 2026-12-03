@@ -194,6 +194,10 @@ step << !Tauren
     .accept 869 >>Accept Raptor Thieves
     .target Gazrog
 step << !Tauren
+    .bindlocation 380
+    .isQuestAvailable 1492
+    .goto 1413/1,-2645.40,-406.94,15 >>Go to the inn first: your hearthstone is set only there
+step << !Tauren
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Boorand|r
     .home >> Set your Hearthstone to Crossroads
@@ -1100,6 +1104,10 @@ step << Tauren
     .fly Crossroads >>Fly to Crossroads
     .target Tal
     .zoneskip The Barrens
+step << Tauren
+    .bindlocation 380
+    .isQuestAvailable 903,850,867,901
+    .goto 1413/1,-2645.40,-406.94,15 >>Go to the inn first: your hearthstone is set only there
 step << Tauren
     .goto 1413/1,-2645.40,-406.94--c:The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Boorand|r
@@ -3100,6 +3108,11 @@ step
     .subzoneskip 378
 step
     #requires CampTArrive
+    .bindlocation 378
+    .isQuestAvailable 1093
+    .goto 1413/1,-1995.86,-2376.39,15 >>Go to the inn first: your hearthstone is set only there
+step
+    #requires CampTArrive
     #label SetCampTaurajoHS
     .goto 1413/1,-1995.86,-2376.39
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Byula|r
@@ -3528,6 +3541,8 @@ step
     #completewith IshamuhaleTurnin
     .destroy 5085 >>|cRXP_WARN_Delete any leftover|r |T133721:0|t[Bristleback Quilboar Tusks] |cRXP_WARN_you may still have|r
     .itemcount 5085,1
+step
+    .goto 1413/1,-2645.40,-406.94,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1413/1,-2645.40,-406.94
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Boorand|r
@@ -4053,6 +4068,10 @@ step
     .bankdeposit 5075 >> Deposit your |T134128:0|t[Blood Shards]
     .target Chesmu
     .isNotOnQuest 868
+step
+    .bindlocation 1638
+    .isQuestAvailable 6442
+    .goto 1456/1,38.32,-1300.48,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1456/1,38.32,-1300.48
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Pala|r

@@ -35,7 +35,7 @@ for f in ("shared.lua", "questDB.lua", "forever.xml"):
     shutil.copy2(RXP / "DB" / f, OUT / "DB" / f)
 shutil.copytree(RXP / "DB" / "forever", OUT / "DB" / "forever")
 
-VERSION = "2.2.1"
+VERSION = "2.2.2"
 G_SD = "Peon Journey - 1-60 Speed (with Dungeons)"
 G_SQ = "Peon Journey - 1-60 Speed (no Dungeons)"
 G_FJ = "Peon Journey - 1-60 Full Journey"
@@ -165,6 +165,34 @@ def straighten(text):
     return re.sub(r"RXPGuides\.RegisterGuide\(\[\[(.*?)\]\]\)", block, text, flags=re.S)
 
 
+GATED_HOMES = [0]
+GUARD_LINE = re.compile(r"^\s*(#hardcore|#softcore|#season|#era|#som|#sod|#requires|\.isQuest\w*|\.isOnQuest|"
+                        r"\.isNotOnQuest|\.bindlocation|\.xp\b|\.maxlevel|\.zoneskip|\.subzoneskip)")
+
+
+def gate_homes(text):
+    """RestedXP's .home picks "make this inn your home" at ANY innkeeper you talk to while the step is active and
+    counts any bind (Taha 12-03). Put a step in front that only finishes when you stand at this inn, with the same
+    conditions as the hearthstone step, so the bind can only happen there."""
+    def block(m):
+        steps = re.split(r"(\nstep[^\n]*)", "\n" + m.group(1))
+        out = [steps[0]]
+        for si in range(2, len(steps), 2):
+            sep, body = steps[si - 1], steps[si]
+            if re.search(r"^\s*\.home\b", body, re.M) and "#completewith" not in body:
+                gs = re.findall(r"^\s*\.goto\s+([^,\s]+),(-?\d+(?:\.\d+)?)[\d.]*,(-?\d+(?:\.\d+)?)", body, re.M)
+                if gs:
+                    mp, x, y = gs[-1]
+                    guards = [ln for ln in body.split("\n") if GUARD_LINE.match(ln)]
+                    gate = "\n".join(guards + [f"    .goto {mp},{x},{y},15 >>Go to the inn first: your hearthstone is set "
+                                                 "only there"])
+                    out += [sep, "\n" + gate]
+                    GATED_HOMES[0] += 1
+            out += [sep, body]
+        return "RXPGuides.RegisterGuide([[" + "".join(out)[1:] + "]])"
+    return re.sub(r"RXPGuides\.RegisterGuide\(\[\[(.*?)\]\]\)", block, text, flags=re.S)
+
+
 db_lua = OUT / "DB" / "forever" / "db.lua"
 t = db_lua.read_text()
 for fac in ("H", "A"):
@@ -201,7 +229,7 @@ for f in sorted((RXP / "Guides" / "forever").rglob("*.lua")):
             continue
         dst = GD / "free" / key / rel.name
         dst.parent.mkdir(parents=True, exist_ok=True)
-        t = straighten(regroup(text, group))
+        t = gate_homes(straighten(regroup(text, group)))
         if kind == "dungeon":
             t = group_warning(t)
         dst.write_text(t)
@@ -563,6 +591,7 @@ Core.lua
 notice = ROOT / "PeonJourney" / "NOTICE.txt"
 if notice.exists() and notice.resolve() != (OUT / "NOTICE.txt").resolve():
     shutil.copy2(notice, OUT / "NOTICE.txt")
-print("dangling/next fixes:", fixed, "| path points dropped:", STRAIGHTENED[0], "| free guide files:", len(free_files),
+print("dangling/next fixes:", fixed, "| path points dropped:", STRAIGHTENED[0], "| hearthstone steps gated:",
+      GATED_HOMES[0], "| free guide files:", len(free_files),
       "| our guide files:", len(mine),
       "| attunement guides:", len(att_names), "+", len(att_list) - 1, "files")

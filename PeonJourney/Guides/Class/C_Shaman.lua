@@ -122,8 +122,14 @@ step
     .goto 1417,59.84,27.57
     >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
     .turnin 94789 >>Turn in Call of Air
+    .accept 96016 >>Accept The Tempest's Weapons
     .accept 96264 >>Accept Elemental Aid
     .target Veyric Thunderhame
+step
+    .goto 1416,80.5,66.92
+    >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
+    .turnin 96016 >>Turn in The Tempest's Weapons
+    .target Bath'rah the Windwatcher
 step
     .goto 1413,42.9,90.2
     *|cRXP_WARN_Inside Razorfen Kraul: bring a group.|r
@@ -135,13 +141,7 @@ step
     .goto 1417,59.84,27.57
     >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
     .turnin 96264 >>Turn in Elemental Aid
-    .accept 96016 >>Accept The Tempest's Weapons
     .target Veyric Thunderhame
-step
-    .goto 1416,80.5,66.92
-    >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
-    .turnin 96016 >>Turn in The Tempest's Weapons
-    .target Bath'rah the Windwatcher
 step
     +|cRXP_WARN_Done:|r Rage of the Storm. Enjoy the loot. Click to finish.
 ]])
@@ -972,6 +972,7 @@ step
     .goto 1441,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
     .accept 79360 >>Accept Elemental Aid
+    .accept 79366 >>Accept Heed My Call
     .target Rau Cliffrunner
 step
     .goto 1413,42.9,90.2
@@ -991,11 +992,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
     .turnin 79364 >>Turn in Eyes on the Sky
     .target Prate Cloudseer
-step
-    .goto 1441,46.14,51.71
-    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
-    .accept 79366 >>Accept Heed My Call
-    .target Rau Cliffrunner
 step
     .goto 1441,36.71,39.17
     >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
@@ -1163,38 +1159,20 @@ step
     +|cRXP_WARN_MUST DO: Call of Earth|r. Click to start.
     *Reward: Earth Totem + Stoneskin Totem (Orc/Troll: Canaga Earthcaller; Tauren: Seer Ravenfeather; Dwarf: Teo Hammerstorm; Skyborne: Windshaper Boro, opens at 3)
 step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .accept 92466 >>Accept Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,35.08,33.38
-    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
-    *Bring a Signet of Akir to Windshaper Boro.
-    .complete 92466,1 --Call of Earth
-    .mob Al'Aketh Brute
-    .mob Al'Aketh Convert
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92466 >>Turn in Call of Earth
-    .accept 92467 >>Accept Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,49.67,23.8
-    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
-    .turnin 92467 >>Turn in Call of Earth
-    .accept 92468 >>Accept Call of Earth
-    .target Minor Manifestation of Earth
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92468 >>Turn in Call of Earth
-    .target Windshaper Boro
-step
     .goto 1411,42.4,69.17
     >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
     .accept 1516 >>Accept Call of Earth
+    .target Canaga Earthcaller
+step
+    .goto 1411,42.97,52.1
+    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
+    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
+    .complete 1516,1 --Call of Earth
+    .mob Felstalker
+step
+    .goto 1411,42.4,69.17
+    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
+    .turnin 1516 >>Turn in Call of Earth
     .accept 1517 >>Accept Call of Earth
     .target Canaga Earthcaller
 step
@@ -1210,17 +1188,6 @@ step
     .turnin 1518 >>Turn in Call of Earth
     .target Canaga Earthcaller
 step
-    .goto 1411,42.97,52.1
-    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
-    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
-    .complete 1516,1 --Call of Earth
-    .mob Felstalker
-step
-    .goto 1411,42.4,69.17
-    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
-    .turnin 1516 >>Turn in Call of Earth
-    .target Canaga Earthcaller
-step
     .goto 1412,44.35,76.77
     >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
     .turnin 1521 >>Turn in Call of Earth
@@ -1231,6 +1198,35 @@ step
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1520 >>Turn in Call of Earth
     .target Minor Manifestation of Earth
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .accept 92466 >>Accept Call of Earth
+    .accept 92467 >>Accept Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,49.67,23.8
+    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
+    .turnin 92467 >>Turn in Call of Earth
+    .accept 92468 >>Accept Call of Earth
+    .target Minor Manifestation of Earth
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92468 >>Turn in Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,35.08,33.38
+    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
+    *Bring a Signet of Akir to Windshaper Boro.
+    .complete 92466,1 --Call of Earth
+    .mob Al'Aketh Brute
+    .mob Al'Aketh Convert
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92466 >>Turn in Call of Earth
+    .target Windshaper Boro
 step
     +|cRXP_WARN_Done:|r Call of Earth. Enjoy the loot. Click to finish.
 ]])
@@ -1248,38 +1244,20 @@ step
     +|cRXP_WARN_MUST DO: Call of Earth|r. Click to start.
     *Reward: Earth Totem + Stoneskin Totem (Orc/Troll: Canaga Earthcaller; Tauren: Seer Ravenfeather; Dwarf: Teo Hammerstorm; Skyborne: Windshaper Boro, opens at 3)
 step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .accept 92466 >>Accept Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,35.08,33.38
-    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
-    *Bring a Signet of Akir to Windshaper Boro.
-    .complete 92466,1 --Call of Earth
-    .mob Al'Aketh Brute
-    .mob Al'Aketh Convert
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92466 >>Turn in Call of Earth
-    .accept 92467 >>Accept Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,49.67,23.8
-    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
-    .turnin 92467 >>Turn in Call of Earth
-    .accept 92468 >>Accept Call of Earth
-    .target Minor Manifestation of Earth
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92468 >>Turn in Call of Earth
-    .target Windshaper Boro
-step
     .goto 1411,42.4,69.17
     >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
     .accept 1516 >>Accept Call of Earth
+    .target Canaga Earthcaller
+step
+    .goto 1411,42.97,52.1
+    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
+    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
+    .complete 1516,1 --Call of Earth
+    .mob Felstalker
+step
+    .goto 1411,42.4,69.17
+    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
+    .turnin 1516 >>Turn in Call of Earth
     .accept 1517 >>Accept Call of Earth
     .target Canaga Earthcaller
 step
@@ -1293,17 +1271,6 @@ step
     .goto 1411,42.4,69.17
     >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
     .turnin 1518 >>Turn in Call of Earth
-    .target Canaga Earthcaller
-step
-    .goto 1411,42.97,52.1
-    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
-    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
-    .complete 1516,1 --Call of Earth
-    .mob Felstalker
-step
-    .goto 1411,42.4,69.17
-    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
-    .turnin 1516 >>Turn in Call of Earth
     .target Canaga Earthcaller
 step
     .goto 1412,44.35,76.77
@@ -1328,6 +1295,35 @@ step
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1520 >>Turn in Call of Earth
     .target Minor Manifestation of Earth
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .accept 92466 >>Accept Call of Earth
+    .accept 92467 >>Accept Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,49.67,23.8
+    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
+    .turnin 92467 >>Turn in Call of Earth
+    .accept 92468 >>Accept Call of Earth
+    .target Minor Manifestation of Earth
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92468 >>Turn in Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,35.08,33.38
+    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
+    *Bring a Signet of Akir to Windshaper Boro.
+    .complete 92466,1 --Call of Earth
+    .mob Al'Aketh Brute
+    .mob Al'Aketh Convert
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92466 >>Turn in Call of Earth
+    .target Windshaper Boro
 step
     +|cRXP_WARN_Done:|r Call of Earth. Enjoy the loot. Click to finish.
 ]])
@@ -1361,6 +1357,16 @@ step
     .turnin 1530 >>Turn in Call of Water
     .accept 1535 >>Accept Call of Water
     .target Brine
+step
+    .goto 1412,47.4,62.54
+    >>Talk to |cRXP_FRIENDLY_Narm Skychaser|r
+    .accept 2986 >>Accept Call of Water
+    .target Narm Skychaser
+step
+    .goto 1413,65.83,43.78
+    >>Talk to |cRXP_FRIENDLY_Islen Waterseer|r
+    .turnin 2986 >>Turn in Call of Water
+    .target Islen Waterseer
 step
     >>Collect |cRXP_LOOT_[Filled Brown Waterskin]|r
     *Fill the Empty Brown Waterskin at the watering hole below Brine's hut and return it to her in the Barrens.
@@ -1396,16 +1402,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Islen Waterseer|r
     .turnin 220 >>Turn in Call of Water
     .accept 63 >>Accept Call of Water
-    .target Islen Waterseer
-step
-    .goto 1412,47.4,62.54
-    >>Talk to |cRXP_FRIENDLY_Narm Skychaser|r
-    .accept 2986 >>Accept Call of Water
-    .target Narm Skychaser
-step
-    .goto 1413,65.83,43.78
-    >>Talk to |cRXP_FRIENDLY_Islen Waterseer|r
-    .turnin 2986 >>Turn in Call of Water
     .target Islen Waterseer
 step
     .goto 1454,37.96,37.73

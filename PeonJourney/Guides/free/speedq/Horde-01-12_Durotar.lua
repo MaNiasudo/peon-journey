@@ -2107,6 +2107,9 @@ step << Hunter
     .target Ghrawt
     .itemcount 2512,<800 << Hunter
 step
+    .bindlocation 362
+    .goto 1411/1,-4686.09,340.52,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1411/1,-4686.09,340.52
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Grosk|r
     .home >> Set your Hearthstone to Razor Hill

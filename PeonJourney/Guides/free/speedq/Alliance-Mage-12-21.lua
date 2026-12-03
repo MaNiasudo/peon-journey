@@ -24,6 +24,8 @@ step
 >>Talk to |cRXP_FRIENDLY_Wizbang Cranktoggle|r
     .accept 983 >>Accept Buzzbox 827
 step
+    .goto 1439/1,515.55,6406.32,15 >>Go to the inn first: your hearthstone is set only there
+step
     >>Jump down to the 1st floor
     .goto 1439/1,515.55,6406.32
     .home >> Set your Hearthstone to Auberdine
@@ -870,6 +872,8 @@ step
 .target Darcy
 >>Talk to |cRXP_FRIENDLY_Darcy|r
     .accept 129 >>Accept A Free Lunch
+step
+    .goto 1433/0,-2157.18,-9223.96,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1433/0,-2157.18,-9223.96
     .home >> Set your Hearth to Lakeshire

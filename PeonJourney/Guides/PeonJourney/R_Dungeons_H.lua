@@ -16,6 +16,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Thrall|r
     .accept 5726 >>Accept Hidden Enemies
     .target Thrall
+    .xp <9,1
 step
     .goto 1411,51.61,10.15
     >>Collect |cRXP_LOOT_[Lieutenant's Insignia]|r from |cRXP_ENEMY_Burning Blade Fanatic|r, |cRXP_ENEMY_Burning Blade Apprentice|r
@@ -153,7 +154,7 @@ RXPGuides.RegisterGuide([[
 #displayname 15-20 Ruins of Lordaeron pre-quests
 #next 15-20 Ruins of Lordaeron
 step
-    +|cRXP_WARN_Ruins of Lordaeron: pre-quests|r. 5 quests, solo (no group needed), roughly 1 h 55 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Ruins of Lordaeron: pre-quests|r. 5 quests, solo (no group needed), roughly 2 h. The run guide comes after this one. Click to start.
     *Pre-quests: Rear Guard Patrol, A Recipe For Death
 step
     .goto 1420,65.49,60.25
@@ -177,17 +178,6 @@ step
     .goto 1420,65.49,60.25
     >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
     .accept 99156,2,356 >>Accept Rear Guard Patrol << Orc/Undead
-    .target Deathguard Linnea
-step
-    .goto 1420,81.89,44.45
-    >>Collect |cRXP_LOOT_[Riptear's Heart]|r from |cRXP_ENEMY_Riptear|r
-    *Bring Riptear's Heart to Deathguard Linnea.
-    .complete -99156,1 << Orc/Undead --Rear Guard Patrol
-    .mob Riptear
-step
-    .goto 1420,65.49,60.25
-    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
-    .turnin -99156 >>Turn in Rear Guard Patrol << Orc/Undead
     .target Deathguard Linnea
 step
     .goto 1421,42.8,40.86
@@ -218,6 +208,17 @@ step
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 450,2,447 >>Accept A Recipe For Death
     .target Master Apothecary Faranell
+step
+    .goto 1420,81.89,44.45
+    >>Collect |cRXP_LOOT_[Riptear's Heart]|r from |cRXP_ENEMY_Riptear|r
+    *Bring Riptear's Heart to Deathguard Linnea.
+    .complete -99156,1 << Orc/Undead --Rear Guard Patrol
+    .mob Riptear
+step
+    .goto 1420,65.49,60.25
+    >>Talk to |cRXP_FRIENDLY_Deathguard Linnea|r
+    .turnin -99156 >>Turn in Rear Guard Patrol << Orc/Undead
+    .target Deathguard Linnea
 step
     .goto 1421,42.98,73.18
     >>Collect |cRXP_LOOT_[Berard's Journal]|r from |cRXP_PICK_Berard's Bookshelf|r
@@ -452,6 +453,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
     .accept 870 >>Accept The Forgotten Pools
     .target Tonga Runetotem
+    .xp <10,1
 step
     .goto 1413,45.06,22.53
     >>Explore the waters of the Forgotten Pools
@@ -1364,6 +1366,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .accept 1109 >>Accept Going, Going, Guano!
     .target Master Apothecary Faranell
+    .xp <30,1
 step
     >>Collect |cRXP_LOOT_[Kraul Guano]|r from |cRXP_ENEMY_Blind Hunter|r, |cRXP_ENEMY_Greater Kraul Bat|r
     *Bring 1 pile of Kraul Guano to Master Apothecary Faranell in the Undercity.
@@ -1464,6 +1467,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
     .accept 1149 >>Accept Test of Faith
     .target Dorn Plainstalker
+    .xp <25,1
 step
     .goto 1441,53.95,41.49
     >>Talk to |cRXP_FRIENDLY_Dorn Plainstalker|r
@@ -1641,13 +1645,14 @@ RXPGuides.RegisterGuide([[
 #displayname 35-40 The Drowned City pre-quests
 #next 35-40 The Drowned City
 step
-    +|cRXP_WARN_The Drowned City: pre-quests|r. 4 quests, solo (no group needed), roughly 25 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_The Drowned City: pre-quests|r. 4 quests, solo (no group needed), roughly 20 min. The run guide comes after this one. Click to start.
     *Pre-quests: The Vile Reef, The Gurubashi Legends of Old, Locating the Lost City, Enemies in the Water
 step
     .goto 1434,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
     .accept 629 >>Accept The Vile Reef
     .target Kin'weelay
+    .xp <30,1
 step
     .goto 1434,24.82,23.03
     >>Collect |cRXP_LOOT_[Tablet Shard]|r from |cRXP_PICK_Gri'lek the Wanderer|r, |cRXP_PICK_Gri'lek the Wanderer|r
@@ -1679,26 +1684,23 @@ step
     .accept 95773,2,95748 >>Accept Enemies in the Water
     .target Commander Aggro'gosh
 step
+    .goto 1434,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    .accept 95770,2,95748 >>Accept Locating the Lost City
+    .target Kin'weelay
+step
     .goto 1434,21.81,26.05
-    >>Collect |cRXP_LOOT_[Brinescale Trident]|r from |cRXP_ENEMY_Brinescale Skirmisher|r
+    >>Collect |cRXP_LOOT_[Brinescale Trident]|r from |cRXP_ENEMY_Brinescale Skirmisher|r. Find the Drowned City Entrance
     *Gather 10 Brinescale Tridents from Brinescale Skirmishers.
+    *Explore the Vile Reef and find the cavern entrance.
     .complete -95773,1 --Enemies in the Water
+    .complete -95770,1 --Locating the Lost City
     .mob Brinescale Skirmisher
 step
     .goto 1434,32.17,28.9
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
     .turnin -95773 >>Turn in Enemies in the Water
     .target Commander Aggro'gosh
-step
-    .goto 1434,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
-    .accept 95770,2,95748 >>Accept Locating the Lost City
-    .target Kin'weelay
-step
-    .goto 1434,22.07,27.47
-    >>Find the Drowned City Entrance
-    *Explore the Vile Reef and find the cavern entrance.
-    .complete -95770,1 --Locating the Lost City
 step
     .goto 1434,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
@@ -2069,6 +2071,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .accept 2258 >>Accept Badlands Reagent Run
     .target Jarkal Mossmeld
+    .xp <36,1
 step
     .goto 1418,15.03,60.1
     >>Collect |cRXP_LOOT_[Buzzard Gizzard]|r from |cRXP_ENEMY_Wayward Buzzard|r, |cRXP_ENEMY_Buzzard|r, |cRXP_ENEMY_Giant Buzzard|r
@@ -2285,8 +2288,24 @@ RXPGuides.RegisterGuide([[
 #displayname 44-54 Zul'Farrak pre-quests
 #next 44-54 Zul'Farrak
 step
-    +|cRXP_WARN_Zul'Farrak: pre-quests|r. 4 quests, solo (no group needed), roughly 1 h 5 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Zul'Farrak: pre-quests|r. 4 quests, solo (no group needed), roughly 55 min. The run guide comes after this one. Click to start.
     *Pre-quests: Venom Bottles, Undamaged Venom Sac, Consult Master Gadrin, Screecher Spirits
+step
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3520 >>Accept Screecher Spirits
+    .target Yeh'kinya
+    .xp <40,1
+step
+    >>Kill |cRXP_ENEMY_Screecher Spirit|r
+    *Capture the spirits of 3 screechers in Feralas, then return to Yeh'kinya in Steamwheedle Port.
+    .complete -3520,1 --Screecher Spirits
+    .mob Screecher Spirit
+step
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin -3520 >>Turn in Screecher Spirits
+    .target Yeh'kinya
 step
     .goto 1425,23.54,58.8
     >>Click the |cRXP_PICK_Venom Bottle|r
@@ -2301,21 +2320,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
     .accept 2934,2,2933 >>Accept Undamaged Venom Sac
     .target Apothecary Lydon
-step
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .accept 3520 >>Accept Screecher Spirits
-    .target Yeh'kinya
-step
-    >>Kill |cRXP_ENEMY_Screecher Spirit|r
-    *Capture the spirits of 3 screechers in Feralas, then return to Yeh'kinya in Steamwheedle Port.
-    .complete -3520,1 --Screecher Spirits
-    .mob Screecher Spirit
-step
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin -3520 >>Turn in Screecher Spirits
-    .target Yeh'kinya
 step
     .goto 1425,33.26,69.27
     >>Collect |cRXP_LOOT_[Undamaged Venom Sac]|r from |cRXP_ENEMY_Witherbark Broodguard|r
@@ -2819,6 +2823,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Nazeer Bloodpike|r
     .accept 95284 >>Accept The Elite of the Elite
     .target Nazeer Bloodpike
+    .xp <48,1
 step
     .goto 1445,70.3,18.85
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
@@ -2829,6 +2834,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Sergeant Ulka|r
     .accept 95285,2,95284 >>Accept Right Place, Wrong Time
     .target Sergeant Ulka
+    .xp <48,1
 step
     .goto 1445,70.3,18.85
     >>Kill |cRXP_ENEMY_Sergeant Ulka|r
@@ -3265,6 +3271,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Thunderheart|r
     .accept 3906 >>Accept Disharmony of Flame
     .target Thunderheart
+    .xp <48,1
 step
     >>Kill |cRXP_ENEMY_Overmaster Pyron|r
     *Travel to the quarry in Blackrock Mountain and slay Overmaster Pyron. Return to Thunderheart when you have completed this assignment.
@@ -3281,6 +3288,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Hierophant Theodora Mulvadania|r
     .accept 4061 >>Accept The Rise of the Machines
     .target Hierophant Theodora Mulvadania
+    .xp <52,1
 step
     .goto 1428,85.81,57.07
     >>Collect |cRXP_LOOT_[Fractured Elemental Shard]|r from |cRXP_ENEMY_[DNT]|r, |cRXP_ENEMY_[DNT]|r, |cRXP_ENEMY_Malfunctioning Reaver|r
@@ -3770,6 +3778,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
+    .xp <50,1
 step
     >>Collect |cRXP_LOOT_[Broodling Essence]|r from |cRXP_PICK_Broodling Essence|r
     *Bring 8 Broodling Essence and the Draco-Incarcinatrix 900 to Tinkee Steamboil at the Flame Crest in the Burning Steppes.
@@ -4497,6 +4506,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4726 >>Accept Broodling Essence
     .target Tinkee Steamboil
+    .xp <50,1
 step
     >>Collect |cRXP_LOOT_[Broodling Essence]|r from |cRXP_PICK_Broodling Essence|r
     *Bring 8 Broodling Essence and the Draco-Incarcinatrix 900 to Tinkee Steamboil at the Flame Crest in the Burning Steppes.
@@ -4548,6 +4558,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
     .accept 4734,2,4810 >>Accept Egg Freezing
     .target Tinkee Steamboil
+    .xp <57,1
 step
     .goto 1428,65.24,24
     >>Talk to |cRXP_FRIENDLY_Tinkee Steamboil|r
@@ -4741,6 +4752,7 @@ step
     .accept 5543 >>Accept Blood Tinged Skies
     .accept 5544 >>Accept Carrion Grubbage
     .target Tirion Fordring
+    .xp <52,1
 step
     .goto 1423,17.43,56.35
     >>Kill |cRXP_ENEMY_Plaguehound Runt|r. Kill |cRXP_ENEMY_Plaguebat|r
@@ -4957,13 +4969,36 @@ RXPGuides.RegisterGuide([[
 #displayname 58-60 Stratholme Undead pre-quests
 #next 58-60 Stratholme Undead
 step
-    +|cRXP_WARN_Stratholme Undead: pre-quests|r. 7 quests, solo (no group needed), roughly 1 h 10 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Stratholme Undead: pre-quests|r. 7 quests, solo (no group needed), roughly 1 h 15 min. The run guide comes after this one. Click to start.
     *Pre-quests: Doctor Theolen Krastinov, the Butcher, Kirtonos the Herald, The Human, Ras Frostwhisper, The Dying, Ras Frostwhisper, Krastinov's Bag of Horrors, The Ranger Lord's Behest, Duskwing, Oh How I Hate Thee...
+step
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .accept 6133 >>Accept The Ranger Lord's Behest
+    .target Nathanos Blightcaller
+    .xp <54,1
+step
+    .goto 1423,46.69,13.18
+    >>Kill |cRXP_ENEMY_Pathstrider|r. Kill |cRXP_ENEMY_Ranger|r. Kill |cRXP_ENEMY_Woodsman|r. Collect |cRXP_LOOT_[Quel'Thalas Registry]|r from |cRXP_PICK_Quel'Thalas Registry|r
+    *Travel to the northern borders of the Eastern Plaguelands and recover the Quel'Thalas Registry. The item is somewhere in the Quel'Lithien lodge.
+    .complete -6133,1 --The Ranger Lord's Behest
+    .complete -6133,2 --The Ranger Lord's Behest
+    .complete -6133,3 --The Ranger Lord's Behest
+    .complete -6133,4 --The Ranger Lord's Behest
+    .mob Pathstrider
+    .mob Ranger
+    .mob Woodsman
+step
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin -6133 >>Turn in The Ranger Lord's Behest
+    .target Nathanos Blightcaller
 step
     .goto 1422,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Accept Doctor Theolen Krastinov, the Butcher
     .target Eva Sarkhoff
+    .xp <55,1
 step
     >>Kill |cRXP_ENEMY_Doctor Theolen Krastinov|r. Click |cRXP_PICK_Remains of Eva Sarkhoff|r. Click |cRXP_PICK_Remains of Lucien Sarkhoff|r
     *Find Doctor Theolen Krastinov inside the Scholomance. Destroy him, then burn the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff. Return to Eva Sarkhoff when the task is complete.
@@ -4982,6 +5017,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5515,2,5382 >>Accept Krastinov's Bag of Horrors
     .target Eva Sarkhoff
+    .xp <55,1
 step
     >>Collect |cRXP_LOOT_[Krastinov's Bag of Horrors]|r from |cRXP_ENEMY_Jandice Barov|r
     *Locate Jandice Barov in the Scholomance and destroy her. From her corpse recover Krastinov's Bag of Horrors. Return the bag to Eva Sarkhoff.
@@ -4997,6 +5033,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5384,2,5515 >>Accept Kirtonos the Herald
     .target Eva Sarkhoff
+    .xp <55,1
 step
     >>Kill |cRXP_ENEMY_Kirtonos the Herald|r
     *Return to the Scholomance with the Blood of Innocents. Find the porch and place the Blood of Innocents in the brazier. Kirtonos will come to feast upon your soul.
@@ -5013,6 +5050,7 @@ step
     >>Talk to |cRXP_FRIENDLY_Magistrate Marduke|r
     .accept 5461,2,5384 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
+    .xp <57,1
 step
     .goto 1417,17.91,69.41
     >>Collect |cRXP_LOOT_[Keepsake of Remembrance]|r from |cRXP_PICK_Keepsake of Remembrance|r
@@ -5033,27 +5071,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin -5462 >>Turn in The Dying, Ras Frostwhisper
     .target Leonid Barthalomew the Revered
-step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6133 >>Accept The Ranger Lord's Behest
-    .target Nathanos Blightcaller
-step
-    .goto 1423,46.69,13.18
-    >>Kill |cRXP_ENEMY_Pathstrider|r. Kill |cRXP_ENEMY_Ranger|r. Kill |cRXP_ENEMY_Woodsman|r. Collect |cRXP_LOOT_[Quel'Thalas Registry]|r from |cRXP_PICK_Quel'Thalas Registry|r
-    *Travel to the northern borders of the Eastern Plaguelands and recover the Quel'Thalas Registry. The item is somewhere in the Quel'Lithien lodge.
-    .complete -6133,1 --The Ranger Lord's Behest
-    .complete -6133,2 --The Ranger Lord's Behest
-    .complete -6133,3 --The Ranger Lord's Behest
-    .complete -6133,4 --The Ranger Lord's Behest
-    .mob Pathstrider
-    .mob Ranger
-    .mob Woodsman
-step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin -6133 >>Turn in The Ranger Lord's Behest
-    .target Nathanos Blightcaller
 step
     .goto 1423,22.23,63.51
     >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r

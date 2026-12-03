@@ -609,6 +609,8 @@ step << Druid
     .itemcount 2495,1
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.19
 step
+    .goto 1438/1,982.65,9802.19,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1438/1,982.65,9802.19
     .target Innkeeper Keldamyr
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Keldamyr|r

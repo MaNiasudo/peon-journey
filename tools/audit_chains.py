@@ -129,6 +129,15 @@ for start in sorted(starts, key=str):
         cur = (g2 or grp, fac, n2)
     issues["max quest log"].append(f"{grp} [{fac}] from '{name}': {max_active} at {where_max}")
 
+# every guide file, the free starter guides too: a hearthstone step must come right after a step that finishes at
+# the inn (RestedXP binds at any innkeeper while .home is active; Taha 12-03)
+for f in sorted(GD.rglob("*.lua")):
+    sts = re.split(r"\n\s*step[^\n]*", f.read_text(errors="replace"))
+    for k, st in enumerate(sts):
+        if re.search(r"^\s*\.home\b", st, re.M) and "#completewith" not in st and k and \
+                not re.search(r"^\s*\.goto [^\n]*,15 >>Go to the inn", sts[k - 1], re.M):
+            issues["hearthstone step not gated on its inn"].append(f"{f.name} step {k}")
+
 for k, v in issues.items():
     print(f"== {k}: {len(v)}")
     for x in (v if k.startswith("accepted before") else v[:8]):

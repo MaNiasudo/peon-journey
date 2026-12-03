@@ -131,14 +131,22 @@ class Emitter:
             return [f"    >>Loot {c('item', '[' + n + ']')}{src}, then click it to start the quest"], extra
         return [], []
 
+    def minlevel(self, q, st):
+        """the quest's minimum level when you could arrive under it (a step of the guide made for a level within 2 of
+        it): .xp <N,1 skips the step while you are under N, instead of waiting at a giver who won't offer it"""
+        if not self.safe or st.get("lvl") is None:
+            return None
+        req = self.db.g(self.db.Q.get(q), 4, 0) or 0
+        return req if req > 1 and req >= st["lvl"] - 2 else None
+
     def accept(self, st, info):
-        # one step per (level cap, step guards): .maxlevel and .isQuestTurnedIn act on the whole step
+        # one step per (level cap, min level, step guards): .maxlevel, .xp and .isQuestTurnedIn act on the whole step
         parts = {}
         for q in st["quests"]:
             suffix, lines = self.guard(q)
-            parts.setdefault((self.maxlevel.get(q), tuple(lines)), []).append((q, suffix))
+            parts.setdefault((self.maxlevel.get(q), self.minlevel(q, st), tuple(lines)), []).append((q, suffix))
         out = []
-        for (cap, lines), qs in parts.items():
+        for (cap, low, lines), qs in parts.items():
             out.append("step")
             out += goto(st["loc"])
             talk, extra = self.giver_line(st["giver"])
@@ -147,6 +155,8 @@ class Emitter:
                 out.append(f"    .accept {q}{suffix} >>Accept {lua_safe(info[q]['name'])}{self.rtag(q)}")
             out += extra
             out += list(lines)
+            if low:
+                out.append(f"    .xp <{low},1")
             if cap:
                 out.append(f"    .maxlevel {cap}")
         return out
@@ -304,7 +314,8 @@ class Emitter:
             # conditions are checked when the step starts, before X is turned in
             if st["type"] == "turnin" and nxt and nxt["type"] == "accept" and nxt["giver"] == st["giver"] \
                     and st["giver"][0] != "item" \
-                    and not any(self.maxlevel.get(q) or self.guard(q) != ("", []) for q in nxt["quests"]):
+                    and not any(self.maxlevel.get(q) or self.minlevel(q, nxt) or self.guard(q) != ("", [])
+                                for q in nxt["quests"]):
                 out += self.merged(st, nxt, info)
                 i += 2
                 continue
@@ -317,7 +328,8 @@ class Emitter:
         """one step (or a merged turn-in + accept), the same choice render() makes"""
         self._merged = bool(st["type"] == "turnin" and nxt and nxt["type"] == "accept" and nxt["giver"] == st["giver"]
                             and st["giver"][0] != "item"
-                            and not any(self.maxlevel.get(q) or self.guard(q) != ("", []) for q in nxt["quests"]))
+                            and not any(self.maxlevel.get(q) or self.minlevel(q, nxt) or self.guard(q) != ("", [])
+                                for q in nxt["quests"]))
         return self.merged(st, nxt, info) if self._merged else getattr(self, st["type"])(st, info)
 
 

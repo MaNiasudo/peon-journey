@@ -903,6 +903,9 @@ step << Paladin
     .itemStat 16,QUALITY,<7
     .itemStat 16,ITEM_MOD_DAMAGE_PER_SECOND_SHORT,<4.9
 step
+    .bindlocation 2119
+    .goto 1420/0,244.81,2269.19,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1420/0,244.81,2269.19
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Renee|r
     .turnin 8 >>Turn in A Rogue's Deal
@@ -2282,6 +2285,9 @@ step << Mage
     --.accept 357 >>Accept The Lich's Identity
     .target Bethor Iceshard
 step << Paladin
+    .bindlocation 1497
+    .goto 1458/0,223.31,1634.96,15 >>Go to the inn first: your hearthstone is set only there
+step << Paladin
     #label UCHome
     .goto 1458/0,223.31,1634.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Norman|r
@@ -2895,6 +2901,9 @@ step << !Paladin
     .goto 1458/0,241.06,1660.12,10,0
     .goto 1458/0,257.08,1623.38,10,0
     .goto 1458/0,244.51,1598.73,15 >> Take the lift down to the Undercity
+step << !Paladin
+    .bindlocation 1497
+    .goto 1458/0,223.31,1634.96,15 >>Go to the inn first: your hearthstone is set only there
 step << !Paladin
     .goto 1458/0,223.31,1634.96
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Norman|r

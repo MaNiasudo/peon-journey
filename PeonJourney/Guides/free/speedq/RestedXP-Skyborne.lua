@@ -1179,6 +1179,10 @@ step << Alliance
     .target Coriella Calmbreeze::254089
 step << Alliance
     .subzoneskip 16624,1 -- Shen'dar Village
+    .bindlocation 16624
+    .goto 2521,43.02,43.24,15 >>Go to the inn first: your hearthstone is set only there
+step << Alliance
+    .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.02,43.24
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Coriella Calmbreeze::254089|r.
     .home >>Set your Hearthstone to Shen'dar Village
@@ -1226,6 +1230,10 @@ step << Horde
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Coriella Calmbreeze::254089|r.
     .complete 92514,2 --1/1 Speak with the Innkeeper
     .target Coriella Calmbreeze::254089
+step << Horde
+    .subzoneskip 16624,1 -- Shen'dar Village
+    .bindlocation 16624
+    .goto 2521,43.02,43.24,15 >>Go to the inn first: your hearthstone is set only there
 step << Horde
     .subzoneskip 16624,1 -- Shen'dar Village
     .goto 2521,43.02,43.24
@@ -3488,6 +3496,10 @@ step
     .accept 93317 >>Accept Crab Season
     .skipgossipid 96031
     .skipgossipid 98031
+step
+    .isOnQuest 93948 -- Deliver the Signet
+    .bindlocation 16638
+    .goto 2521,62.180,72.616,15 >>Go to the inn first: your hearthstone is set only there
 step
     .isOnQuest 93948 -- Deliver the Signet
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Donaal Downbreeze::255940|r.
@@ -7335,6 +7347,9 @@ step << Horde
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Tal::2995|r.
     .fly Orgrimmar >>Fly to Orgrimmar
     .target Tal::2995
+step << Horde
+    .bindlocation 1637
+    .goto 1454/1,-4439.41,1633.87,15 >>Go to the inn first: your hearthstone is set only there
 step << Horde
     .goto 1454/1,-4439.41,1633.87--c:Orgrimmar,54.10,68.42
 	>>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Gryshka::6929|r

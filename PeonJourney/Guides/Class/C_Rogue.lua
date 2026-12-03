@@ -106,6 +106,23 @@ step
     .accept 2359 >>Accept Klaven's Tower
     .target Agent Kearnen
 step
+    .goto 1433,22.97,52.32
+    >>Talk to |cRXP_FRIENDLY_Arantir|r
+    .accept 2358 >>Accept Horns of Nez'ra
+    .target Arantir
+step
+    .goto 1433,61.3,53.34
+    >>Collect |cRXP_LOOT_[Horns of Nez'ra]|r from |cRXP_ENEMY_Incinerator Gar'im|r, |cRXP_ENEMY_Blackrock Champion|r, |cRXP_ENEMY_Blackrock Shadowcaster|r
+    *Return the Horns of Nez'ra to Arantir's Shadow in Lakeshire.
+    .complete 2358,1 --Horns of Nez'ra
+    .mob Incinerator Gar'im
+    .mob Blackrock Champion
+step
+    .goto 1433,22.97,52.32
+    >>Talk to |cRXP_FRIENDLY_Arantir|r
+    .turnin 2358 >>Turn in Horns of Nez'ra
+    .target Arantir
+step
     .goto 1436,70.41,73.93
     >>Collect |cRXP_LOOT_[Klaven Mortwake's Journal]|r from |cRXP_PICK_Duskwood Chest|r. Collect |cRXP_LOOT_[Defias Tower Key]|r from |cRXP_ENEMY_Malformed Defias Drone|r
     *Steal the Defias Tower Key, break into the Defias Tower and uncover the contents of the Duskwood Chest. Take whatever information you find back to Mathias Shaw in Stormwind. Read Kearnen's Journal to gain insight about the tower.
@@ -123,23 +140,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Doc Mixilpixil|r
     .turnin 2607 >>Turn in The Touch of Zanzil
     .target Doc Mixilpixil
-step
-    .goto 1433,22.97,52.32
-    >>Talk to |cRXP_FRIENDLY_Arantir|r
-    .accept 2358 >>Accept Horns of Nez'ra
-    .target Arantir
-step
-    .goto 1433,61.3,53.34
-    >>Collect |cRXP_LOOT_[Horns of Nez'ra]|r from |cRXP_ENEMY_Incinerator Gar'im|r, |cRXP_ENEMY_Blackrock Champion|r, |cRXP_ENEMY_Blackrock Shadowcaster|r
-    *Return the Horns of Nez'ra to Arantir's Shadow in Lakeshire.
-    .complete 2358,1 --Horns of Nez'ra
-    .mob Incinerator Gar'im
-    .mob Blackrock Champion
-step
-    .goto 1433,22.97,52.32
-    >>Talk to |cRXP_FRIENDLY_Arantir|r
-    .turnin 2358 >>Turn in Horns of Nez'ra
-    .target Arantir
 step
     +|cRXP_WARN_Done:|r Poisons. Enjoy the loot. Click to finish.
 ]])

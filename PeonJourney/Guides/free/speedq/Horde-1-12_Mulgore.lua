@@ -618,6 +618,9 @@ step
     .turnin 1656 >>Turn in A Task Unfinished
     .target Innkeeper Kauth
 step
+    .bindlocation 222
+    .goto 1412/1,-347.70,-2365.25,15 >>Go to the inn first: your hearthstone is set only there
+step
     #label BloodhoofHome
     .goto 1412/1,-347.70,-2365.25--c:Mulgore,46.63,61.09
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Kauth|r
@@ -1377,6 +1380,9 @@ step
     >>|cRXP_WARN_He is|r |T132320:0|t[Stealthed]
     .accept 76156 >>Accept Stalk With The Earthmother
     .target Boarton Shadetotem
+step
+    .bindlocation 1638
+    .goto 1456/1,38.32,-1300.48,15 >>Go to the inn first: your hearthstone is set only there
 step
     #label TBHome
     .goto 1456/1,38.32,-1300.48--c:Thunder Bluff,45.83,64.74
@@ -2464,6 +2470,9 @@ step
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Gazrog|r
     .accept 869 >>Accept Raptor Thieves
     .target Gazrog
+step << skip
+    .bindlocation 380
+    .goto 1413/1,-2645.40,-406.94,15 >>Go to the inn first: your hearthstone is set only there
 step << skip
     .goto 1413/1,-2645.40,-406.94--c:The Barrens,51.99,29.89
     >>|Tinterface/worldmap/chatbubble_64grey.blp:20|tTalk to |cRXP_FRIENDLY_Innkeeper Boorand|r

@@ -222,6 +222,8 @@ step
 >>Talk to |cRXP_FRIENDLY_William Pestle|r
     .accept 60 >> Accept Kobold Candles
 step
+    .goto 1429/0,16.20,-9462.65,15 >>Go to the inn first: your hearthstone is set only there
+step
     .goto 1429/0,16.20,-9462.65
 .target Innkeeper Farley
 >>Talk to |cRXP_FRIENDLY_Innkeeper Farley|r
@@ -1034,6 +1036,8 @@ step
     >>Upstairs
     .goto 1426/0,-537.29,-5587.70
     .trainer >> Train your class spells
+step
+    .goto 1426/0,-532.37,-5600.83,15 >>Go to the inn first: your hearthstone is set only there
 step
     .goto 1426/0,-532.37,-5600.83
     .home >> Set your Hearthstone to Thunderbrew Distillery
