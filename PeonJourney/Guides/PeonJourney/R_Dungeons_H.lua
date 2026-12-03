@@ -179,7 +179,7 @@ step
     .accept 99156,2,356 >>Accept Rear Guard Patrol << Orc/Undead
     .target Deathguard Linnea
 step
-    .goto 1420,81.89,44.44
+    .goto 1420,81.89,44.45
     >>Collect |cRXP_LOOT_[Riptear's Heart]|r from |cRXP_ENEMY_Riptear|r
     *Bring Riptear's Heart to Deathguard Linnea.
     .complete -99156,1 << Orc/Undead --Rear Guard Patrol
@@ -195,7 +195,7 @@ step
     .accept 447 >>Accept A Recipe For Death
     .target Apothecary Renferrel
 step
-    .goto 1429,74.23,40.77
+    .goto 1429,73.86,41.77
     >>Collect |cRXP_LOOT_[Grizzled Bear Heart]|r from |cRXP_ENEMY_Elmpaw|r, |cRXP_ENEMY_Giant Grizzled Bear|r, |cRXP_ENEMY_Old Vicejaw|r
     *Collect 6 Grizzled Bear Hearts and 6 samples of Skittering Blood and deliver them to Master Apothecary Faranell in the Undercity.
     .complete -447,1 --A Recipe For Death
@@ -468,24 +468,10 @@ step
     .accept 877,2,870 >>Accept The Stagnant Oasis
     .target Tonga Runetotem
 step
-    .goto 1413,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .accept 865 >>Accept Raptor Horns
-    .target Mebok Mizzyrix
-step
     .goto 1413,55.61,42.75
-    >>Click |cRXP_PICK_Bubbling Fissure|r. Collect |cRXP_LOOT_[Intact Raptor Horn]|r from |cRXP_ENEMY_Sunscale Scytheclaw|r, |cRXP_ENEMY_Ishamuhale|r, |cRXP_ENEMY_Takk the Leaper|r
+    >>Click |cRXP_PICK_Bubbling Fissure|r
     *Return to Tonga at The Crossroads, after investigating the Stagnant Oasis.
-    *Gather 5 Intact Raptor Horns from Sunscale Scytheclaws, and bring them to Mebok Mizzyrix in Ratchet.
     .complete -877,1 --The Stagnant Oasis
-    .complete -865,1 --Raptor Horns
-    .mob Sunscale Scytheclaw
-    .mob Ishamuhale
-step
-    .goto 1413,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .turnin -865 >>Turn in Raptor Horns
-    .target Mebok Mizzyrix
 step
     .goto 1413,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
@@ -508,6 +494,23 @@ step
     .turnin -880 >>Turn in Altered Beings
     .target Tonga Runetotem
 step
+    .goto 1413,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 865 >>Accept Raptor Horns
+    .target Mebok Mizzyrix
+step
+    .goto 1413,52.98,51.23
+    >>Collect |cRXP_LOOT_[Intact Raptor Horn]|r from |cRXP_ENEMY_Sunscale Scytheclaw|r, |cRXP_ENEMY_Ishamuhale|r, |cRXP_ENEMY_Takk the Leaper|r
+    *Gather 5 Intact Raptor Horns from Sunscale Scytheclaws, and bring them to Mebok Mizzyrix in Ratchet.
+    .complete -865,1 --Raptor Horns
+    .mob Sunscale Scytheclaw
+    .mob Ishamuhale
+step
+    .goto 1413,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .turnin -865 >>Turn in Raptor Horns
+    .target Mebok Mizzyrix
+step
     +|cRXP_WARN_Pre-quests done.|r Next: Wailing Caverns itself. That guide tells you when to find a group. Click to continue.
 ]])
 
@@ -522,11 +525,21 @@ RXPGuides.RegisterGuide([[
 #displayname 15-24 Wailing Caverns
 #next 20-30 Shadowfang Keep
 step
-    +|cRXP_WARN_Wailing Caverns|r (levels 15-24). Pick up 9 dungeon quests solo (roughly 45 min with the hand-ins), then ONE run with a group (roughly 1 h 20 min). No group needed until the run step. Click to start.
+    +|cRXP_WARN_Wailing Caverns|r (levels 15-24). Pick up 9 dungeon quests solo (roughly 40 min with the hand-ins), then ONE run with a group (roughly 1 h 20 min). No group needed until the run step. Click to start.
     *Its 4 pre-quests are in the guide before this one. Skipped them? Some quests below won't be offered: skip those steps.
 step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
+step
+    .goto 1413,62.37,37.62
+    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
+    .accept 1491,2,865 >>Accept Smart Drinks
+    .target Mebok Mizzyrix
+step
+    .goto 1413,63.09,37.61
+    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
+    .accept 959 >>Accept Trouble at the Docks
+    .target Crane Operator Bigglefuzz
 step
     .goto 1413,52.26,31.93
     >>Talk to |cRXP_FRIENDLY_Tonga Runetotem|r
@@ -542,16 +555,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Ebru|r
     .accept 1487 >>Accept Deviate Eradication
     .target Ebru
-step
-    .goto 1413,62.37,37.62
-    >>Talk to |cRXP_FRIENDLY_Mebok Mizzyrix|r
-    .accept 1491,2,865 >>Accept Smart Drinks
-    .target Mebok Mizzyrix
-step
-    .goto 1413,63.09,37.61
-    >>Talk to |cRXP_FRIENDLY_Crane Operator Bigglefuzz|r
-    .accept 959 >>Accept Trouble at the Docks
-    .target Crane Operator Bigglefuzz
 step
     .goto 1456,22.81,20.89
     >>Talk to |cRXP_FRIENDLY_Apothecary Zamah|r
@@ -1638,7 +1641,7 @@ RXPGuides.RegisterGuide([[
 #displayname 35-40 The Drowned City pre-quests
 #next 35-40 The Drowned City
 step
-    +|cRXP_WARN_The Drowned City: pre-quests|r. 4 quests, solo (no group needed), roughly 20 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_The Drowned City: pre-quests|r. 4 quests, solo (no group needed), roughly 25 min. The run guide comes after this one. Click to start.
     *Pre-quests: The Vile Reef, The Gurubashi Legends of Old, Locating the Lost City, Enemies in the Water
 step
     .goto 1434,32.27,27.71
@@ -1676,23 +1679,26 @@ step
     .accept 95773,2,95748 >>Accept Enemies in the Water
     .target Commander Aggro'gosh
 step
-    .goto 1434,32.27,27.71
-    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
-    .accept 95770,2,95748 >>Accept Locating the Lost City
-    .target Kin'weelay
-step
-    .goto 1434,22.22,25.89
-    >>Collect |cRXP_LOOT_[Brinescale Trident]|r from |cRXP_ENEMY_Brinescale Skirmisher|r. Find the Drowned City Entrance
+    .goto 1434,21.81,26.05
+    >>Collect |cRXP_LOOT_[Brinescale Trident]|r from |cRXP_ENEMY_Brinescale Skirmisher|r
     *Gather 10 Brinescale Tridents from Brinescale Skirmishers.
-    *Explore the Vile Reef and find the cavern entrance.
     .complete -95773,1 --Enemies in the Water
-    .complete -95770,1 --Locating the Lost City
     .mob Brinescale Skirmisher
 step
     .goto 1434,32.17,28.9
     >>Talk to |cRXP_FRIENDLY_Commander Aggro'gosh|r
     .turnin -95773 >>Turn in Enemies in the Water
     .target Commander Aggro'gosh
+step
+    .goto 1434,32.27,27.71
+    >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
+    .accept 95770,2,95748 >>Accept Locating the Lost City
+    .target Kin'weelay
+step
+    .goto 1434,22.07,27.47
+    >>Find the Drowned City Entrance
+    *Explore the Vile Reef and find the cavern entrance.
+    .complete -95770,1 --Locating the Lost City
 step
     .goto 1434,32.27,27.71
     >>Talk to |cRXP_FRIENDLY_Kin'weelay|r
@@ -2279,8 +2285,22 @@ RXPGuides.RegisterGuide([[
 #displayname 44-54 Zul'Farrak pre-quests
 #next 44-54 Zul'Farrak
 step
-    +|cRXP_WARN_Zul'Farrak: pre-quests|r. 4 quests, solo (no group needed), roughly 55 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Zul'Farrak: pre-quests|r. 4 quests, solo (no group needed), roughly 1 h 5 min. The run guide comes after this one. Click to start.
     *Pre-quests: Venom Bottles, Undamaged Venom Sac, Consult Master Gadrin, Screecher Spirits
+step
+    .goto 1425,23.54,58.8
+    >>Click the |cRXP_PICK_Venom Bottle|r
+    .accept 2933 >>Accept Venom Bottles
+step
+    .goto 1424,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .turnin -2933 >>Turn in Venom Bottles
+    .target Apothecary Lydon
+step
+    .goto 1424,61.44,19.06
+    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
+    .accept 2934,2,2933 >>Accept Undamaged Venom Sac
+    .target Apothecary Lydon
 step
     .goto 1446,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -2296,20 +2316,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .turnin -3520 >>Turn in Screecher Spirits
     .target Yeh'kinya
-step
-    .goto 1425,23.54,58.8
-    >>Click the |cRXP_PICK_Venom Bottle|r
-    .accept 2933 >>Accept Venom Bottles
-step
-    .goto 1424,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .turnin -2933 >>Turn in Venom Bottles
-    .target Apothecary Lydon
-step
-    .goto 1424,61.44,19.06
-    >>Talk to |cRXP_FRIENDLY_Apothecary Lydon|r
-    .accept 2934,2,2933 >>Accept Undamaged Venom Sac
-    .target Apothecary Lydon
 step
     .goto 1425,33.26,69.27
     >>Collect |cRXP_LOOT_[Undamaged Venom Sac]|r from |cRXP_ENEMY_Witherbark Broodguard|r
@@ -2503,17 +2509,27 @@ RXPGuides.RegisterGuide([[
 #displayname 46-55 Maraudon pre-quests
 #next 46-55 Maraudon
 step
-    +|cRXP_WARN_Maraudon: pre-quests|r. 7 quests, solo (no group needed), roughly 30 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Maraudon: pre-quests|r. 7 quests, solo (no group needed), roughly 50 min. The run guide comes after this one. Click to start.
     *Pre-quests: Strange Pylons, A Brief History Lesson, Forlorn Gardens, Meeting the Magister, Word of the Woods, Fragments of the Pylons, Powering the Pylons
 step
-    .goto 2652,43.71,34.42
+    .goto 2652,43.68,34.74
     >>Click the |cRXP_PICK_Shen'dralar Pylon|r
     .accept 92914 >>Accept Strange Pylons
 step
-    .goto 2652,47.46,76.58
-    >>Temple pylon found
+    .goto 2652,43.68,34.74
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
     *Explore Shen'dralas in an effort to find other pylons like the one you found.
     .complete -92914,1 --Strange Pylons
+step
+    .goto 2652,73.62,23.07
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    *Explore Shen'dralas in an effort to find other pylons like the one you found.
+    .complete -92914,2 --Strange Pylons
+step
+    .goto 2652,47.38,77.31
+    >>Temple pylon found
+    *Explore Shen'dralas in an effort to find other pylons like the one you found.
+    .complete -92914,3 --Strange Pylons
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -2525,7 +2541,7 @@ step
     .accept 96010,2,92914 >>Accept Fragments of the Pylons
     .target Mordent Evenshade
 step
-    .goto 1443,68.06,78.91
+    .goto 1443,68.06,78.9
     >>Collect |cRXP_LOOT_[Pylon Fragment]|r from |cRXP_PICK_Pylon Shard|r
     *Recover shards and fragments of the pylons, found guarded at the Magram and Gelkis villages. Return them to Mordent Evenshade.
     .complete -96010,1 --Fragments of the Pylons
@@ -2544,6 +2560,21 @@ step
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96018,2,96010 >>Accept Powering the Pylons
     .target Mordent Evenshade
+step
+    .goto 2652,46.02,78.06
+    >>Collect |cRXP_LOOT_[Mana Sieve]|r from |cRXP_PICK_Mana Sieve|r
+    *Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+    .complete -96018,1 --Powering the Pylons
+step
+    .goto 2652,43.68,34.74
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    *Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+    .complete -96018,2 --Powering the Pylons
+step
+    .goto 2652,73.62,23.07
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    *Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+    .complete -96018,3 --Powering the Pylons
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -2582,7 +2613,7 @@ step
     .accept 93341,2,93394 >>Accept Forlorn Gardens
     .target Mithera
 step
-    .goto 2652,70.33,79.76
+    .goto 2652,70.3,79.71
     >>Pedestal examined
     *Investigate the Forlorn Gardens near Shen'dralas and then return to Mithera at the nearby temple.
     .complete -93341,1 --Forlorn Gardens
@@ -2673,7 +2704,7 @@ step
     >>Kill |cRXP_ENEMY_Woodwyrd|r
     *Venture to Maraudon and recover a Vial of Earth Song Water and return it to Woodwyrd at the Forlorn Gardens in Desolace.
     *|cRXP_WARN_Elite targets here. Group up or skip.|r
-    .complete -93404,1 --Rot and Regret
+    .complete -93404,2 --Rot and Regret
     .mob Woodwyrd
 step
     #completewith next
@@ -2699,7 +2730,7 @@ step
     .complete -7044,2 --Legends of Maraudon
     .complete -7064,1 --Corruption of Earth and Seed
     .complete -7067,1 --The Pariah's Instructions
-    .complete -93404,2 --Rot and Regret
+    .complete -93404,1 --Rot and Regret
     .complete -96776,1 --An'she's Radiance
 step
     #completewith next
@@ -2825,7 +2856,7 @@ RXPGuides.RegisterGuide([[
 #displayname 48-53 Alcaz Prison
 #next 50-60 The Temple of Atal'Hakkar pre-quests
 step
-    +|cRXP_WARN_Alcaz Prison|r (levels 48-53). Pick up 10 dungeon quests solo (roughly 1 h 15 min with the hand-ins), then ONE run with a group (roughly 3 h 30 min). No group needed until the run step. Click to start.
+    +|cRXP_WARN_Alcaz Prison|r (levels 48-53). Pick up 10 dungeon quests solo (roughly 1 h 20 min with the hand-ins), then ONE run with a group (roughly 3 h 30 min). No group needed until the run step. Click to start.
     *New Forever dungeon on Alcaz Island off Dustwallow Marsh. The portal is in the basement of the big central keep. Elite naga patrol the climb up.
     *Its 2 pre-quests are in the guide before this one. Skipped them? Some quests below won't be offered: skip those steps.
 step
@@ -2844,17 +2875,6 @@ step
     .accept 95283 >>Accept The Missing Kor'kron
     .target Eitrigg
 step
-    .goto 1454,32.3,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .accept 96376 >>Accept State Secrets
-    .target Nazgrel
-step
-    .goto 1434,29.41,72.73,20,0
-    .goto 1434,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
-    .accept 96379 >>Accept State Secrets
-    .target Rix Xizzix
-step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in.|r
 step
@@ -2867,11 +2887,9 @@ step
     *No Orc Left Behind: Enter the Alcaz Prison and find Commander Folkar.
     *Blood Red Bandanas: Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.
     *The Man in the Iron Chains: Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.
-    *State Secrets
     .complete -95309,1 --No Orc Left Behind
     .complete -96334,1 --Blood Red Bandanas
     .complete -96335,1 --The Man in the Iron Chains
-    .complete -96376,1 --State Secrets
 step
     #completewith next
     +|cRXP_WARN_Hand everything in (go back inside for quest givers in the dungeon)|r
@@ -2896,17 +2914,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Eitrigg|r
     .turnin -96334 >>Turn in Blood Red Bandanas
     .target Eitrigg
-step
-    .goto 1454,32.3,35.75
-    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
-    .turnin -96376 >>Turn in State Secrets
-    .target Nazgrel
-step
-    .goto 1434,29.41,72.73,20,0
-    .goto 1434,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
-    .turnin -96379 >>Turn in State Secrets
-    .target Rix Xizzix
 step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in. (run 2)|r
@@ -2938,9 +2945,23 @@ step
     >>Inside Alcaz Prison: these quests start from a drop or an object in the dungeon
     .turnin -95454 >>Turn in The Honor of the Kor'kron
 step
-    .goto 1436,43.42,67.89
+    .goto 1436,43.42,67.9
     >>Click the |cRXP_PICK_Connery's Trunk|r
     .turnin -96337 >>Turn in More Valuable Than Gold
+step
+    #completewith next
+    +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
+step
+    .goto 1454,32.3,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .accept 96376,2,96337 >>Accept State Secrets
+    .target Nazgrel
+step
+    .goto 1434,29.41,72.73,20,0
+    .goto 1434,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    .accept 96379,2,96337 >>Accept State Secrets
+    .target Rix Xizzix
 step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in. (run 3)|r
@@ -2949,6 +2970,11 @@ step
     >>Inside Alcaz Prison: these quests start from a drop or an object in the dungeon
     .accept 96369,2,95454 >>Accept Bad News for Folkar
 step
+    .goto 1445,75,15
+    >>Enter |cRXP_WARN_Alcaz Prison|r with your group. Quest goals inside:
+    *State Secrets
+    .complete -96376,1 --State Secrets
+step
     #completewith next
     +|cRXP_WARN_Hand everything in (go back inside for quest givers in the dungeon)|r
     *Done inside? Hearth out if your hearthstone is set near the hand-ins. Otherwise leave the group: about a minute later you are ported out to the nearest graveyard (in Forever no longer to your hearthstone).
@@ -2956,6 +2982,17 @@ step
     .goto 1445,75,15
     >>Inside Alcaz Prison: these quests start from a drop or an object in the dungeon
     .turnin -96369 >>Turn in Bad News for Folkar
+step
+    .goto 1454,32.3,35.75
+    >>Talk to |cRXP_FRIENDLY_Nazgrel|r
+    .turnin -96376 >>Turn in State Secrets
+    .target Nazgrel
+step
+    .goto 1434,29.41,72.73,20,0
+    .goto 1434,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    .turnin -96379 >>Turn in State Secrets
+    .target Rix Xizzix
 step
     .goto 1445,75,15
     +Dungeon entrance: Alcaz Prison. Done with this dungeon? Click to finish.
@@ -2972,8 +3009,43 @@ RXPGuides.RegisterGuide([[
 #displayname 50-60 The Temple of Atal'Hakkar pre-quests
 #next 50-60 The Temple of Atal'Hakkar
 step
-    +|cRXP_WARN_The Temple of Atal'Hakkar: pre-quests|r. 8 quests, solo (no group needed), roughly 2 h 20 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_The Temple of Atal'Hakkar: pre-quests|r. 8 quests, solo (no group needed), roughly 2 h 30 min. The run guide comes after this one. Click to start.
     *Pre-quests: Pool of Tears, The Atal'ai Exile, Return to Fel'Zerul, Screecher Spirits, The Prophecy of Mosh'aru, Larion and Muigin, Marvon's Workshop, The Ancient Egg
+step
+    .goto 1435,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .accept 1424 >>Accept Pool of Tears
+    .target Fel'zerul
+step
+    .goto 1435,70.35,50.71
+    >>Collect |cRXP_LOOT_[Atal'ai Artifact]|r from |cRXP_PICK_Atal'ai Artifact|r, |cRXP_PICK_Atal'ai Artifact|r
+    *Fel'zerul in Stonard wants you to gather 10 Atal'ai Artifacts.
+    .complete -1424,1 --Pool of Tears
+step
+    .goto 1435,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .turnin -1424 >>Turn in Pool of Tears
+    .target Fel'zerul
+step
+    .goto 1435,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .accept 1429,2,1424 >>Accept The Atal'ai Exile
+    .target Fel'zerul
+step
+    .goto 1425,33.75,75.21
+    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
+    .turnin -1429 >>Turn in The Atal'ai Exile
+    .target Atal'ai Exile
+step
+    .goto 1425,33.75,75.21
+    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
+    .accept 1444,2,1429 >>Accept Return to Fel'Zerul
+    .target Atal'ai Exile
+step
+    .goto 1435,47.93,54.78
+    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
+    .turnin -1444 >>Turn in Return to Fel'Zerul
+    .target Fel'zerul
 step
     .goto 1446,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -3011,53 +3083,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 4787,2,3527 >>Accept The Ancient Egg
     .target Yeh'kinya
-step
-    .goto 1435,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .accept 1424 >>Accept Pool of Tears
-    .target Fel'zerul
-step
-    .goto 1435,70.35,50.71
-    >>Collect |cRXP_LOOT_[Atal'ai Artifact]|r from |cRXP_PICK_Atal'ai Artifact|r, |cRXP_PICK_Atal'ai Artifact|r
-    *Fel'zerul in Stonard wants you to gather 10 Atal'ai Artifacts.
-    .complete -1424,1 --Pool of Tears
-step
-    .goto 1435,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .turnin -1424 >>Turn in Pool of Tears
-    .target Fel'zerul
-step
-    .goto 1435,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .accept 1429,2,1424 >>Accept The Atal'ai Exile
-    .target Fel'zerul
-step
-    .goto 1425,33.75,75.21
-    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
-    .turnin -1429 >>Turn in The Atal'ai Exile
-    .target Atal'ai Exile
-step
-    .goto 1425,33.75,75.21
-    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
-    .accept 1444,2,1429 >>Accept Return to Fel'Zerul
-    .target Atal'ai Exile
-step
-    .goto 1425,59,78,20,0
-    .goto 1425,57.58,86.79
-    >>Collect |cRXP_LOOT_[Ancient Egg]|r from |cRXP_PICK_Ancient Egg|r
-    *Bring the Ancient Egg to Yeh'kinya in Tanaris.
-    .complete -4787,1 --The Ancient Egg
-step
-    .goto 1425,59,78,20,0
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin -4787 >>Turn in The Ancient Egg
-    .target Yeh'kinya
-step
-    .goto 1435,47.93,54.78
-    >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
-    .turnin -1444 >>Turn in Return to Fel'Zerul
-    .target Fel'zerul
 step
     .goto 1449,45.54,8.72
     >>Talk to |cRXP_FRIENDLY_Larion|r
@@ -3099,6 +3124,18 @@ step
     .turnin -4147 >>Turn in Marvon's Workshop
     .target Liv Rizzlefix
 step
+    .goto 1425,59,78,20,0
+    .goto 1425,57.58,86.79
+    >>Collect |cRXP_LOOT_[Ancient Egg]|r from |cRXP_PICK_Ancient Egg|r
+    *Bring the Ancient Egg to Yeh'kinya in Tanaris.
+    .complete -4787,1 --The Ancient Egg
+step
+    .goto 1425,59,78,20,0
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin -4787 >>Turn in The Ancient Egg
+    .target Yeh'kinya
+step
     +|cRXP_WARN_Pre-quests done.|r Next: The Temple of Atal'Hakkar itself. That guide tells you when to find a group. Click to continue.
 ]])
 
@@ -3119,10 +3156,10 @@ step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
 step
-    .goto 1413,62.45,38.73
-    >>Talk to |cRXP_FRIENDLY_Liv Rizzlefix|r
-    .accept 4146,2,4147 >>Accept Zapper Fuel
-    .target Liv Rizzlefix
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 3528,2,4787 >>Accept The God Hakkar
+    .target Yeh'kinya
 step
     .goto 1435,47.93,54.78
     >>Talk to |cRXP_FRIENDLY_Fel'zerul|r
@@ -3139,10 +3176,10 @@ step
     .accept 3380 >>Accept The Sunken Temple
     .target Witch Doctor Uzer'i
 step
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .accept 3528,2,4787 >>Accept The God Hakkar
-    .target Yeh'kinya
+    .goto 1413,62.45,38.73
+    >>Talk to |cRXP_FRIENDLY_Liv Rizzlefix|r
+    .accept 4146,2,4147 >>Accept Zapper Fuel
+    .target Liv Rizzlefix
 step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in.|r
@@ -4039,7 +4076,7 @@ step
     .goto 1448,64.66,3.13,20,0
     .goto 1448,65.4,6.88,20,0
     .goto 1448,65.1,8,20,0
-    .goto 1447,66.27,19.06
+    .goto 1447,66.31,19.03
     >>Kill |cRXP_ENEMY_Prince Halanox|r
     *Plant the Timbermaw War Banner at the Legashi Stronghold in Azshara. Kill Prince Halanox, report your victory to Gatekeeper Rageroar at Ursolan.
     *|cRXP_WARN_Elite targets here. Group up or skip.|r
@@ -4082,7 +4119,7 @@ step
     .accept 92066 >>Accept The Twin Bears
     .target Lorekeeper Nok
 step
-    .goto 1447,36.54,29.36
+    .goto 1447,36.55,29.38
     >>Loot |cRXP_LOOT_[Feathered Charm Necklace]|r from |cRXP_ENEMY_Impaan the Imprisoner|r, |cRXP_ENEMY_Varrox Bleakhoof|r, |cRXP_ENEMY_Legashi Subjugator|r, then click it to start the quest
     .accept 92070 >>Accept A Lost Memento
     .use 249698
@@ -4104,7 +4141,7 @@ step
     .accept 97198 >>Accept Blackmaw Magic
     .target Muln Earthfury
 step
-    .goto 1447,36.54,29.36
+    .goto 1447,36.55,29.38
     >>Collect |cRXP_LOOT_[Feathered Charm Necklace]|r from |cRXP_ENEMY_Impaan the Imprisoner|r, |cRXP_ENEMY_Varrox Bleakhoof|r, |cRXP_ENEMY_Legashi Subjugator|r
     *Find the owner of the Feathered Charm Necklace.
     .complete -92070,1 --A Lost Memento
@@ -4920,29 +4957,8 @@ RXPGuides.RegisterGuide([[
 #displayname 58-60 Stratholme Undead pre-quests
 #next 58-60 Stratholme Undead
 step
-    +|cRXP_WARN_Stratholme Undead: pre-quests|r. 7 quests, solo (no group needed), roughly 1 h 15 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Stratholme Undead: pre-quests|r. 7 quests, solo (no group needed), roughly 1 h 10 min. The run guide comes after this one. Click to start.
     *Pre-quests: Doctor Theolen Krastinov, the Butcher, Kirtonos the Herald, The Human, Ras Frostwhisper, The Dying, Ras Frostwhisper, Krastinov's Bag of Horrors, The Ranger Lord's Behest, Duskwing, Oh How I Hate Thee...
-step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6133 >>Accept The Ranger Lord's Behest
-    .target Nathanos Blightcaller
-step
-    .goto 1423,46.69,13.18
-    >>Kill |cRXP_ENEMY_Pathstrider|r. Kill |cRXP_ENEMY_Ranger|r. Kill |cRXP_ENEMY_Woodsman|r. Collect |cRXP_LOOT_[Quel'Thalas Registry]|r from |cRXP_PICK_Quel'Thalas Registry|r
-    *Travel to the northern borders of the Eastern Plaguelands and recover the Quel'Thalas Registry. The item is somewhere in the Quel'Lithien lodge.
-    .complete -6133,1 --The Ranger Lord's Behest
-    .complete -6133,2 --The Ranger Lord's Behest
-    .complete -6133,3 --The Ranger Lord's Behest
-    .complete -6133,4 --The Ranger Lord's Behest
-    .mob Pathstrider
-    .mob Ranger
-    .mob Woodsman
-step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin -6133 >>Turn in The Ranger Lord's Behest
-    .target Nathanos Blightcaller
 step
     .goto 1422,70.22,73.71
     >>Talk to |cRXP_FRIENDLY_Eva Sarkhoff|r
@@ -4998,22 +5014,6 @@ step
     .accept 5461,2,5384 >>Accept The Human, Ras Frostwhisper
     .target Magistrate Marduke
 step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6135,2,6133 >>Accept Duskwing, Oh How I Hate Thee...
-    .target Nathanos Blightcaller
-step
-    .goto 1423,26.08,59.03
-    >>Collect |cRXP_LOOT_[Patch of Duskwing's Fur]|r from |cRXP_ENEMY_Duskwing|r
-    *Find Duskwing and slay him. From the corpse, recover a Patch of Duskwing's Fur and return it to Nathanos Blightcaller.
-    .complete -6135,1 --Duskwing, Oh How I Hate Thee...
-    .mob Duskwing
-step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .turnin -6135 >>Turn in Duskwing, Oh How I Hate Thee...
-    .target Nathanos Blightcaller
-step
     .goto 1417,17.91,69.41
     >>Collect |cRXP_LOOT_[Keepsake of Remembrance]|r from |cRXP_PICK_Keepsake of Remembrance|r
     *Travel to the Arathi Highlands, to the ruins of Stromgarde. Search Stromgarde for a Keepsake of Remembrance. If you find such an item, return with it to Magistrate Marduke.
@@ -5033,6 +5033,43 @@ step
     >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
     .turnin -5462 >>Turn in The Dying, Ras Frostwhisper
     .target Leonid Barthalomew the Revered
+step
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .accept 6133 >>Accept The Ranger Lord's Behest
+    .target Nathanos Blightcaller
+step
+    .goto 1423,46.69,13.18
+    >>Kill |cRXP_ENEMY_Pathstrider|r. Kill |cRXP_ENEMY_Ranger|r. Kill |cRXP_ENEMY_Woodsman|r. Collect |cRXP_LOOT_[Quel'Thalas Registry]|r from |cRXP_PICK_Quel'Thalas Registry|r
+    *Travel to the northern borders of the Eastern Plaguelands and recover the Quel'Thalas Registry. The item is somewhere in the Quel'Lithien lodge.
+    .complete -6133,1 --The Ranger Lord's Behest
+    .complete -6133,2 --The Ranger Lord's Behest
+    .complete -6133,3 --The Ranger Lord's Behest
+    .complete -6133,4 --The Ranger Lord's Behest
+    .mob Pathstrider
+    .mob Ranger
+    .mob Woodsman
+step
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin -6133 >>Turn in The Ranger Lord's Behest
+    .target Nathanos Blightcaller
+step
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .accept 6135,2,6133 >>Accept Duskwing, Oh How I Hate Thee...
+    .target Nathanos Blightcaller
+step
+    .goto 1423,26.08,59.03
+    >>Collect |cRXP_LOOT_[Patch of Duskwing's Fur]|r from |cRXP_ENEMY_Duskwing|r
+    *Find Duskwing and slay him. From the corpse, recover a Patch of Duskwing's Fur and return it to Nathanos Blightcaller.
+    .complete -6135,1 --Duskwing, Oh How I Hate Thee...
+    .mob Duskwing
+step
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .turnin -6135 >>Turn in Duskwing, Oh How I Hate Thee...
+    .target Nathanos Blightcaller
 step
     +|cRXP_WARN_Pre-quests done.|r Next: Stratholme Undead itself. That guide tells you when to find a group. Click to continue.
 ]])
@@ -5055,26 +5092,26 @@ step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
 step
-    .goto 1423,71.89,48.29
-    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
-    .accept 5243 >>Accept Houses of the Holy
-    .accept 5463,2,5462 >>Accept Menethil's Gift
-    .target Leonid Barthalomew the Revered
-step
-    .goto 1423,71.66,49.94
-    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
-    .accept 5212 >>Accept The Flesh Does Not Lie
-    .target Betina Bigglezink
+    .goto 1423,22.23,63.51
+    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
+    .accept 6163,2,6135 >>Accept Ramstein
+    .target Nathanos Blightcaller
 step
     .goto 1423,71.63,50.09
     >>Talk to |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .accept 5263,2,5262 >>Accept Above and Beyond
     .target Duke Nicholas Zverenhoff
 step
-    .goto 1423,22.23,63.51
-    >>Talk to |cRXP_FRIENDLY_Nathanos Blightcaller|r
-    .accept 6163,2,6135 >>Accept Ramstein
-    .target Nathanos Blightcaller
+    .goto 1423,71.66,49.94
+    >>Talk to |cRXP_FRIENDLY_Betina Bigglezink|r
+    .accept 5212 >>Accept The Flesh Does Not Lie
+    .target Betina Bigglezink
+step
+    .goto 1423,71.89,48.29
+    >>Talk to |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
+    .accept 5243 >>Accept Houses of the Holy
+    .accept 5463,2,5462 >>Accept Menethil's Gift
+    .target Leonid Barthalomew the Revered
 step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in.|r

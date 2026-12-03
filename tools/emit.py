@@ -253,18 +253,20 @@ class Emitter:
             f"    .zone {st['to'][0]} >>Ride to {lua_safe(st['dest'])}"] + st.get("extra", [])
 
     def hs(self, st, info):
-        out = ["step"]
-        if st.get("optional"):
-            out.append("    #completewith next")
-            out.append(f"    .hs >>Hearth to {lua_safe(st['dest'])}: faster than walking back. Hearthstone on "
-                       "cooldown? Walk.")
-        else:
-            out.append(f"    .hs >>Hearth to {lua_safe(st['dest'])}")
-        return out + st.get("extra", [])
+        # never blocks: on cooldown you ride or fly, and the next step takes over
+        why = "faster than walking back" if st.get("optional") else "the fastest way on"
+        return ["step", "    #completewith next",
+                f"    .hs >>Hearth to {lua_safe(st['dest'])}: {why}. Hearthstone on cooldown? Ride or fly instead."] \
+            + st.get("extra", [])
 
     def home(self, st, info):
+        """Two steps. RestedXP's .home picks the "make this inn your home" option at ANY innkeeper you talk to while
+        the step is active and counts any bind (Taha 12-03: it set the hearthstone wherever he was). So the bind step
+        only starts once you stand at this inn: the step before it finishes when you get there."""
         npc = lua_safe(st["npc"]) if st.get("npc") else None
-        out = ["step"] + goto(st["loc"])
+        x, y = fmt(round(st["loc"][1], 2)), fmt(round(st["loc"][2], 2))
+        out = ["step", f"    .goto {st['loc'][0]},{x},{y},15 >>Go to the inn at {lua_safe(st['dest'])}"] + st.get("extra", [])
+        out += ["step"] + goto(st["loc"])
         out.append(f"    >>Talk to {c('npc', npc)}" if npc else "    >>Talk to the innkeeper")
         out.append(f"    .home >>Set your Hearthstone to {lua_safe(st['dest'])}: this zone's quests bring you back here")
         if npc:

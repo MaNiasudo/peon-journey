@@ -25,8 +25,8 @@ class, profession and gold guides, the planner and the look are Peon Journey's o
 | **Professions** | 1-300 for all 12 professions, with Forever's recipe changes, trainer waypoints and gathering loop routes |
 | **Gold** | The weekly "In Demand" quest, writs and crates, farm spots at 60 |
 
-Estimated play time from level 21 in our model (not measured in game): Speed (with Dungeons) about 87-97 hours,
-Speed (no Dungeons) about 90-98 hours, Full Journey about 250-256 hours. Since 2.2.0 the model counts real travel
+Estimated play time from level 21 in our model (not measured in game): Speed (with Dungeons) about 93-100 hours,
+Speed (no Dungeons) about 97-106 hours, Full Journey about 255-261 hours. Since 2.2.0 the model counts real travel
 (distances, flights, boats), so these are higher than the 2.1 numbers. `data/route_report.txt` has the leg-by-leg numbers.
 
 - **It adapts in game (2.2.0):** a quest is skipped when it would be gray (or, on the Speed routes, no longer worth the
@@ -36,6 +36,9 @@ Speed (no Dungeons) about 90-98 hours, Full Journey about 250-256 hours. Since 2
   Forever's new ones) and your hearthstone; it sets your hearthstone in a zone you keep coming back to, hearths you back,
   suggests a death skip where the graveyard is next to where you go (normal realms only), and arrows go through cave
   entrances and up cliff paths instead of through the rock.
+- **Zone order (2.2.1):** a zone starts with the quests at your level and opens the higher ones as you level; quests
+  that kill or loot the same mobs are picked up first and done in one pass. The hearthstone is only set once you
+  stand at that inn, and a flight-path step waits for that flight path.
 - Quest chains that start in a capital or another zone are included: their lead-in quests are done on the way in.
 - Where no quest beats killing mobs at your level, the Speed routes say "grind to N" (rare; none at the moment).
 

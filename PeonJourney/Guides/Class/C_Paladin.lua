@@ -507,54 +507,54 @@ step
     .goto 1421,43.4,41.1
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
     .turnin 91858 >>Turn in Diplomatic Incident << Undead
-    .accept 91859 >>Accept A Curious Pair
+    .accept 91859 >>Accept A Curious Pair << Undead
     .target Trevan Rol
 step
     .goto 1421,45.81,41.88
     >>Talk to |cRXP_FRIENDLY_Deathguard Baldren|r
-    .turnin 91859 >>Turn in A Curious Pair
-    .accept 91860 >>Accept A Grim Fate
+    .turnin 91859 >>Turn in A Curious Pair << Undead
+    .accept 91860 >>Accept A Grim Fate << Undead
     .target Deathguard Baldren
 step
     .goto 1421,65.02,34.1
     >>Click |cRXP_PICK_Charred Remains|r
     *Investigate Fenris Isle to the east and learn the fate of the Earthen Ring traveling party.
-    .complete 91860,1 --A Grim Fate
+    .complete 91860,1 << Undead --A Grim Fate
 step
     .goto 1421,65.02,34.1
     >>Click the |cRXP_PICK_Charred Remains|r
-    .turnin 91860 >>Turn in A Grim Fate
+    .turnin 91860 >>Turn in A Grim Fate << Undead
     .accept 91861 >>Accept Into Fenris Keep << Undead
 step
     .goto 1421,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
     .turnin 91861 >>Turn in Into Fenris Keep << Undead
-    .accept 91862 >>Accept Lumina Windsinger
+    .accept 91862 >>Accept Lumina Windsinger << Undead
     .target Lumina Windsinger
 step
     .goto 1421,66.36,23.5
     >>Collect |cRXP_LOOT_[Fenris Isle Key]|r from |cRXP_ENEMY_Rot Hide Savage|r, |cRXP_ENEMY_Raging Rot Hide|r, |cRXP_ENEMY_Rot Hide Bruiser|r
     *Retrieve the Fenris Isle Key from the Rot Hide Gnolls and use it to free Lumina Windsinger.
-    .complete 91862,1 --Lumina Windsinger
+    .complete 91862,1 << Undead --Lumina Windsinger
     .mob Rot Hide Savage
     .mob Raging Rot Hide
 step
     .goto 1421,65.55,23.27
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
-    .turnin 91862 >>Turn in Lumina Windsinger
-    .accept 96204 >>Accept The Windshaper's Wrath
+    .turnin 91862 >>Turn in Lumina Windsinger << Undead
+    .accept 96204 >>Accept The Windshaper's Wrath << Undead
     .target Lumina Windsinger
 step
     .goto 1421,65.55,23.27
     >>Kill |cRXP_ENEMY_Lumina Windsinger|r. Escort Lumina Windsinger to safety
     *Accompany Lumina Windsinger and help her escape Fenris Keep.
-    .complete 96204,1 --The Windshaper's Wrath
-    .complete 96204,2 --The Windshaper's Wrath
+    .complete 96204,1 << Undead --The Windshaper's Wrath
+    .complete 96204,2 << Undead --The Windshaper's Wrath
     .mob Lumina Windsinger
 step
     .goto 1421,43.4,40.99
     >>Talk to |cRXP_FRIENDLY_Lumina Windsinger|r
-    .turnin 96204 >>Turn in The Windshaper's Wrath
+    .turnin 96204 >>Turn in The Windshaper's Wrath << Undead
     .accept 95034 >>Accept The Debt << Undead
     .target Lumina Windsinger
 step
@@ -570,10 +570,9 @@ step
     .accept 95036 >>Accept A Moon-Kissed Blade << Undead
     .target Lumina Windsinger
 step
-    >>Collect |cRXP_LOOT_[Trevan's Weapon Notes]|r. Collect |cRXP_LOOT_[Enchanted Silver Ingot]|r from |cRXP_PICK_Enchanted Silver Ingot|r. Collect |cRXP_LOOT_[Purified Kor Gem]|r
+    >>Collect |cRXP_LOOT_[Trevan's Weapon Notes]|r. Collect |cRXP_LOOT_[Purified Kor Gem]|r
     *Speak with Trevan Rol in the Sepulcher and bring him the materials he requires.
     .complete 95036,1 << Undead --A Moon-Kissed Blade
-    .complete 95036,3 << Undead --A Moon-Kissed Blade
     .complete 95036,4 << Undead --A Moon-Kissed Blade
 step
     .goto 1436,42.5,71.7
@@ -583,33 +582,39 @@ step
     .complete 95036,2 << Undead --A Moon-Kissed Blade
     .mob Goblin Woodcarver
 step
+    .goto 1421,44.8,67.8
+    *|cRXP_WARN_Inside Shadowfang Keep: bring a group.|r
+    >>Collect |cRXP_LOOT_[Enchanted Silver Ingot]|r from |cRXP_PICK_Enchanted Silver Ingot|r
+    *Speak with Trevan Rol in the Sepulcher and bring him the materials he requires.
+    .complete 95036,3 << Undead --A Moon-Kissed Blade
+step
     .goto 1421,43.4,41.1
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
     .turnin 95036 >>Turn in A Moon-Kissed Blade << Undead
-    .accept 95111 >>Accept An Underrated Talent
+    .accept 95111 >>Accept An Underrated Talent << Undead
     .target Trevan Rol
 step
     .goto 1424,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95111 >>Turn in An Underrated Talent
-    .accept 95125 >>Accept Ott's Masterwork
+    .turnin 95111 >>Turn in An Underrated Talent << Undead
+    .accept 95125 >>Accept Ott's Masterwork << Undead
     .target Ott
 step
     .goto 1424,60.43,26.18
     >>Kill |cRXP_ENEMY_Ott|r
     *Watch as Ott forges your blade.
-    .complete 95125,1 --Ott's Masterwork
+    .complete 95125,1 << Undead --Ott's Masterwork
     .mob Ott
 step
     .goto 1424,60.43,26.18
     >>Talk to |cRXP_FRIENDLY_Ott|r
-    .turnin 95125 >>Turn in Ott's Masterwork
-    .accept 95126 >>Accept The Moonsilver Blade
+    .turnin 95125 >>Turn in Ott's Masterwork << Undead
+    .accept 95126 >>Accept The Moonsilver Blade << Undead
     .target Ott
 step
     .goto 1421,43.4,41.1
     >>Talk to |cRXP_FRIENDLY_Trevan Rol|r
-    .turnin 95126 >>Turn in The Moonsilver Blade
+    .turnin 95126 >>Turn in The Moonsilver Blade << Undead
     .target Trevan Rol
 step
     .goto 1421,43.4,40.99
@@ -617,7 +622,7 @@ step
     .accept 95140 >>Accept Old Fire-Eye << Undead
     .target Lumina Windsinger
 step
-    .goto 1421,47.27,84.96
+    .goto 1421,47.35,84.89
     >>Kill |cRXP_ENEMY_Old Fire-Eye|r
     *Use the Moonsilver Blade to destroy Old Fire-Eye in Silverpine Forest.
     *|cRXP_WARN_Elite targets here. Group up or skip.|r

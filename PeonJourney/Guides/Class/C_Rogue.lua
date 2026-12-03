@@ -165,6 +165,16 @@ step
     >>Click the |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos
 step
+    .goto 1442,58.22,51.74
+    >>Kill |cRXP_ENEMY_Veenix|r
+    *Find The Horn of Xelthos inside of Shadowfang Keep. Then, return it to C's dead drop near Pyrewood Village. You must complete the job alone.
+    .complete 78261,1 --The Horn of Xelthos
+    .mob Veenix
+step
+    >>Collect |cRXP_LOOT_[Horn of Xelthos]|r from |cRXP_PICK_Ornamented Chest|r
+    *Find The Horn of Xelthos inside of Shadowfang Keep. Then, return it to C's dead drop near Pyrewood Village. You must complete the job alone.
+    .complete 78261,2 --The Horn of Xelthos
+step
     .goto 1421,47.12,70.99
     >>Click the |cRXP_PICK_Dead Drop|r
     .turnin 78261 >>Turn in The Horn of Xelthos
@@ -221,7 +231,7 @@ step
     .accept 8234 >>Accept Sealed Azure Bag
     .target Lord Jorach Ravenholdt
 step
-    .goto 1447,45.48,25.9
+    .goto 1447,45.48,25.89
     >>Collect |cRXP_LOOT_[Sealed Azure Bag]|r from |cRXP_ENEMY_Blackmaw Shaman|r
     *Retrieve the Sealed Azure Bag from the Timbermaw Shaman in Azshara. Then take the bag to Archmage Xylem, also found in Azshara.
     .complete 8234,1 --Sealed Azure Bag
@@ -416,6 +426,16 @@ step
     >>Click the |cRXP_PICK_Dead Drop|r
     .accept 78261 >>Accept The Horn of Xelthos
 step
+    .goto 1442,58.22,51.74
+    >>Kill |cRXP_ENEMY_Veenix|r
+    *Find The Horn of Xelthos inside of Shadowfang Keep. Then, return it to C's dead drop near Pyrewood Village. You must complete the job alone.
+    .complete 78261,1 --The Horn of Xelthos
+    .mob Veenix
+step
+    >>Collect |cRXP_LOOT_[Horn of Xelthos]|r from |cRXP_PICK_Ornamented Chest|r
+    *Find The Horn of Xelthos inside of Shadowfang Keep. Then, return it to C's dead drop near Pyrewood Village. You must complete the job alone.
+    .complete 78261,2 --The Horn of Xelthos
+step
     .goto 1421,47.12,70.99
     >>Click the |cRXP_PICK_Dead Drop|r
     .turnin 78261 >>Turn in The Horn of Xelthos
@@ -472,7 +492,7 @@ step
     .accept 8234 >>Accept Sealed Azure Bag
     .target Lord Jorach Ravenholdt
 step
-    .goto 1447,45.48,25.9
+    .goto 1447,45.48,25.89
     >>Collect |cRXP_LOOT_[Sealed Azure Bag]|r from |cRXP_ENEMY_Blackmaw Shaman|r
     *Retrieve the Sealed Azure Bag from the Timbermaw Shaman in Azshara. Then take the bag to Archmage Xylem, also found in Azshara.
     .complete 8234,1 --Sealed Azure Bag

@@ -4,7 +4,7 @@ local ADDON = ...
 local PJ = _G.PeonJourney or {}
 _G.PeonJourney = PJ
 
-PJ.version = "2.2.0"
+PJ.version = "2.2.1"
 PJ.tex = "Interface/AddOns/" .. ADDON .. "/Textures/"
 
 PJ.colors = {

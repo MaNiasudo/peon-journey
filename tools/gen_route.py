@@ -611,7 +611,8 @@ def plan_leg(zones, faction, player, done, cap, low, thr, min_quests=0):
         r = Router(db, faction, fixes=FIX)
         early = {q for q in extra & cands if giver_ui(q) not in uis}
         steps, info, left = r.route(sorted(cands), ui, lvl, cap, external_done=done,
-                                    start_pos=fm[2] if fm else None, early=early)
+                                    start_pos=fm[2] if fm else None, early=early,
+                                    xp=(player.level, player.xp, lambda q, lv: quest_xp(q, lv) * KILL_FACTOR, NEED))
         placed = {q for q in info if q not in left}
         gray = gray_at_turnin(steps, player, placed)
         if not gray:
@@ -753,7 +754,7 @@ def render_zone(it, caps, lcap, lead):
     info = leg["info"]
     zone_cap = max([lcap] + [caps.get(q, 60) for q in lead]) if lcap else None
     mx = [f"    .maxlevel {zone_cap}"] if zone_cap and zone_cap < 60 else []
-    for st in it["pre_travel"] + it["travel"]:
+    for st in it["pre_travel"] + it["travel"] + [x for x in it["main"] if x["type"] == "home"]:
         st["extra"] = list(mx)
     body = []
     if it["tagline"]:
@@ -774,13 +775,12 @@ def render_zone(it, caps, lcap, lead):
              f"    *How: {lua_safe(how)}",
              f"    *Level for this part: {it['lo']}-{it['hi']}. {len(leg['placed'])} quests, roughly "
              f"{T.fmt_min(it['minutes'])} with the travel.{skip}"] + mx
-    if it["new_fp"]:
-        # completewith next: never blocks if you already know this flight path
-        fp = fm[3] or fm[1]
-        body += ["step", "    #completewith next",
-                 f"    .goto {fm[2][0]},{fmt(round(fm[2][1], 2))},{fmt(round(fm[2][2], 2))},15,0",
-                 f"    >>Talk to |cRXP_FRIENDLY_{lua_safe(fm[1])}|r if you don't have this flight path yet",
-                 f"    .fp {lua_safe(fp)} >>Get the {lua_safe(fp)} flight path", f"    .target {lua_safe(fm[1])}"] + mx
+    if it["new_fp"] and fm[3]:
+        # Taha 12-03: the step counted as done when the next one finished, wherever you were. Now it waits for THIS
+        # flight path (RestedXP's .fp matches the node by name; done at once if you already have it)
+        body += ["step", f"    .goto {fm[2][0]},{fmt(round(fm[2][1], 2))},{fmt(round(fm[2][2], 2))}",
+                 f"    >>Talk to |cRXP_FRIENDLY_{lua_safe(fm[1])}|r",
+                 f"    .fp {lua_safe(fm[3])} >>Get the {lua_safe(fm[3])} flight path", f"    .target {lua_safe(fm[1])}"] + mx
     body += em.render(it["main"], info, caps, prev=prev)
     return body
 

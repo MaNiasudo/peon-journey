@@ -132,7 +132,7 @@ step
     .skill tailoring,260 >>Craft 12x Runecloth Boots until 260
 step
     #completewith next
-    .goto 2482,48.22,33.75
+    .goto 2482,48.21,33.73
     >>Buy the recipe from |cRXP_FRIENDLY_Pexmit|r
     .target Pexmit
 step

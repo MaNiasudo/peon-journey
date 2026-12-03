@@ -107,25 +107,7 @@ step
     .goto 1429,41.15,66.23
     >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
     .turnin 94863 >>Turn in Taming the Beast
-    .accept 94864 >>Accept Taming the Beast
     .target Josephine Carson
-step
-    .goto 1429,47.02,79.67
-    >>Kill |cRXP_ENEMY_Young Forest Bear|r
-    *Use the Taming Rod to tame a Young Forest Bear. Practice your skills, then return the Taming Rod to Josephine Carson.
-    .complete 94864,1 --Taming the Beast
-    .mob Young Forest Bear
-step
-    .goto 1429,41.15,66.23
-    >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
-    .turnin 94864 >>Turn in Taming the Beast
-    .accept 94793 >>Accept Training the Beast
-    .target Josephine Carson
-step
-    .goto 1429,41.79,66.37
-    >>Talk to |cRXP_FRIENDLY_Isaac Chan|r
-    .turnin 94793 >>Turn in Training the Beast
-    .target Isaac Chan
 step
     +|cRXP_WARN_Done:|r Taming the Beast. Enjoy the loot. Click to finish.
 ]])
@@ -169,24 +151,24 @@ step
     .goto 1429,41.15,66.23
     >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
     .turnin 94863 >>Turn in Taming the Beast
-    .accept 94864 >>Accept Taming the Beast
+    .accept 94864 >>Accept Taming the Beast << Dwarf/NightElf
     .target Josephine Carson
 step
     .goto 1429,47.02,79.67
     >>Kill |cRXP_ENEMY_Young Forest Bear|r
     *Use the Taming Rod to tame a Young Forest Bear. Practice your skills, then return the Taming Rod to Josephine Carson.
-    .complete 94864,1 --Taming the Beast
+    .complete 94864,1 << Dwarf/NightElf --Taming the Beast
     .mob Young Forest Bear
 step
     .goto 1429,41.15,66.23
     >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
-    .turnin 94864 >>Turn in Taming the Beast
-    .accept 94793 >>Accept Training the Beast
+    .turnin 94864 >>Turn in Taming the Beast << Dwarf/NightElf
+    .accept 94793 >>Accept Training the Beast << Dwarf/NightElf
     .target Josephine Carson
 step
     .goto 1429,41.79,66.37
     >>Talk to |cRXP_FRIENDLY_Isaac Chan|r
-    .turnin 94793 >>Turn in Training the Beast
+    .turnin 94793 >>Turn in Training the Beast << Dwarf/NightElf
     .target Isaac Chan
 step
     .goto 1426,45.81,53.04
@@ -259,24 +241,24 @@ step
     .goto 1429,41.15,66.23
     >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
     .turnin 94863 >>Turn in Taming the Beast
-    .accept 94864 >>Accept Taming the Beast
+    .accept 94864 >>Accept Taming the Beast << Dwarf/NightElf
     .target Josephine Carson
 step
     .goto 1429,47.02,79.67
     >>Kill |cRXP_ENEMY_Young Forest Bear|r
     *Use the Taming Rod to tame a Young Forest Bear. Practice your skills, then return the Taming Rod to Josephine Carson.
-    .complete 94864,1 --Taming the Beast
+    .complete 94864,1 << Dwarf/NightElf --Taming the Beast
     .mob Young Forest Bear
 step
     .goto 1429,41.15,66.23
     >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
-    .turnin 94864 >>Turn in Taming the Beast
-    .accept 94793 >>Accept Training the Beast
+    .turnin 94864 >>Turn in Taming the Beast << Dwarf/NightElf
+    .accept 94793 >>Accept Training the Beast << Dwarf/NightElf
     .target Josephine Carson
 step
     .goto 1429,41.79,66.37
     >>Talk to |cRXP_FRIENDLY_Isaac Chan|r
-    .turnin 94793 >>Turn in Training the Beast
+    .turnin 94793 >>Turn in Training the Beast << Dwarf/NightElf
     .target Isaac Chan
 step
     .goto 1438,56.68,59.49
@@ -328,7 +310,7 @@ step
     .accept 94978 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,47.69,49.59
+    .goto 2521,48.15,50.11
     >>Kill |cRXP_ENEMY_Windsong Crawler|r
     *Use the Taming Rod to tame a Windsong Crawler found near bodies of water.
     .complete 94978,1 << Skyborne --Taming the Beast
@@ -346,7 +328,7 @@ step
     .accept 94979 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,49.65,78.99
+    .goto 2521,49.85,78.47
     >>Kill |cRXP_ENEMY_Ornery Galestrider|r
     *Use the Taming Rod to tame an Ornery Galestrider in the Gustberry Lowlands.
     .complete 94979,1 << Skyborne --Taming the Beast
@@ -358,7 +340,7 @@ step
     .accept 94013 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,51.21,80.32
+    .goto 2521,51.18,79.64
     >>Kill |cRXP_ENEMY_Vuldren Alpha|r
     *Use the Taming Rod to tame a Vuldren Alpha in the Gustberry Lowlands. Practice your skills, then return the Taming Rod to Quel'ana Quickgale in Valanaar.
     .complete 94013,1 << Skyborne --Taming the Beast
@@ -401,25 +383,7 @@ step
     .goto 1429,41.15,66.23
     >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
     .turnin 94863 >>Turn in Taming the Beast
-    .accept 94864 >>Accept Taming the Beast
     .target Josephine Carson
-step
-    .goto 1429,47.02,79.67
-    >>Kill |cRXP_ENEMY_Young Forest Bear|r
-    *Use the Taming Rod to tame a Young Forest Bear. Practice your skills, then return the Taming Rod to Josephine Carson.
-    .complete 94864,1 --Taming the Beast
-    .mob Young Forest Bear
-step
-    .goto 1429,41.15,66.23
-    >>Talk to |cRXP_FRIENDLY_Josephine Carson|r
-    .turnin 94864 >>Turn in Taming the Beast
-    .accept 94793 >>Accept Training the Beast
-    .target Josephine Carson
-step
-    .goto 1429,41.79,66.37
-    >>Talk to |cRXP_FRIENDLY_Isaac Chan|r
-    .turnin 94793 >>Turn in Training the Beast
-    .target Isaac Chan
 step
     +|cRXP_WARN_Done:|r Taming the Beast. Enjoy the loot. Click to finish.
 ]])
@@ -614,7 +578,7 @@ step
     .accept 94978 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,47.69,49.59
+    .goto 2521,48.15,50.11
     >>Kill |cRXP_ENEMY_Windsong Crawler|r
     *Use the Taming Rod to tame a Windsong Crawler found near bodies of water.
     .complete 94978,1 << Skyborne --Taming the Beast
@@ -632,7 +596,7 @@ step
     .accept 94979 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,49.65,78.99
+    .goto 2521,49.85,78.47
     >>Kill |cRXP_ENEMY_Ornery Galestrider|r
     *Use the Taming Rod to tame an Ornery Galestrider in the Gustberry Lowlands.
     .complete 94979,1 << Skyborne --Taming the Beast
@@ -644,7 +608,7 @@ step
     .accept 94013 >>Accept Taming the Beast << Skyborne
     .target Quel'ana Quickgale
 step
-    .goto 2521,51.21,80.32
+    .goto 2521,51.18,79.64
     >>Kill |cRXP_ENEMY_Vuldren Alpha|r
     *Use the Taming Rod to tame a Vuldren Alpha in the Gustberry Lowlands. Practice your skills, then return the Taming Rod to Quel'ana Quickgale in Valanaar.
     .complete 94013,1 << Skyborne --Taming the Beast

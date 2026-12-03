@@ -262,7 +262,7 @@ step
     .accept 7602 >>Accept Flawless Fel Essence
     .target Impsy
 step
-    .goto 1447,64.95,18.89
+    .goto 1447,65.36,18.86
     >>Collect |cRXP_LOOT_[Flawless Fel Essence (Azshara)]|r from |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Blackguard|r
     *Impsy in Felwood has asked that you bring him three Flawless Fel Essences originating from three distinct locations.
     .complete 7602,1 --Flawless Fel Essence
@@ -509,20 +509,6 @@ step
     .goto 1413,49.31,57.1
     >>Talk to |cRXP_FRIENDLY_Takar the Seer|r
     .turnin 1716 >>Turn in Devourer of Souls
-    .target Takar the Seer
-step
-    .goto 1455,47.63,9.26
-    >>Talk to |cRXP_FRIENDLY_Lago Blackwrench|r
-    .accept 1717 >>Accept Gakin's Summons
-    .target Lago Blackwrench
-step
-    .goto 1453,39.22,85.23
-    >>Talk to |cRXP_FRIENDLY_Gakin the Darkbinder|r
-    .turnin 1717 >>Turn in Gakin's Summons
-    .target Gakin the Darkbinder
-step
-    .goto 1413,49.31,57.1
-    >>Talk to |cRXP_FRIENDLY_Takar the Seer|r
     .accept 1738 >>Accept Heartswood
     .target Takar the Seer
 step
@@ -546,6 +532,16 @@ step
     .goto 1453,39.22,85.23
     >>Talk to |cRXP_FRIENDLY_Gakin the Darkbinder|r
     .turnin 1739 >>Turn in The Binding
+    .target Gakin the Darkbinder
+step
+    .goto 1455,47.63,9.26
+    >>Talk to |cRXP_FRIENDLY_Lago Blackwrench|r
+    .accept 1717 >>Accept Gakin's Summons
+    .target Lago Blackwrench
+step
+    .goto 1453,39.22,85.23
+    >>Talk to |cRXP_FRIENDLY_Gakin the Darkbinder|r
+    .turnin 1717 >>Turn in Gakin's Summons
     .target Gakin the Darkbinder
 step
     +|cRXP_WARN_Done:|r Voidwalker. Enjoy the loot. Click to finish.
@@ -1000,11 +996,6 @@ step
     *|cRXP_WARN_Needs a group for part of it.|r
     *Forever: classic unchanged (removed from retail in 4.0.3a, still in Classic and Forever; final quest exists on Wowhead Forever)
 step
-    .goto 1413,62.51,35.45
-    >>Talk to |cRXP_FRIENDLY_Menara Voidrender|r
-    .accept 1799 >>Accept Fragments of the Orb of Orahil
-    .target Menara Voidrender
-step
     .goto 1458,86.21,15.93
     >>Talk to |cRXP_FRIENDLY_Kaal Soulreaper|r
     .accept 4969 >>Accept Knowledge of the Orb of Orahil
@@ -1013,6 +1004,7 @@ step
     .goto 1413,62.51,35.45
     >>Talk to |cRXP_FRIENDLY_Menara Voidrender|r
     .turnin 4969 >>Turn in Knowledge of the Orb of Orahil
+    .accept 1799 >>Accept Fragments of the Orb of Orahil
     .target Menara Voidrender
 step
     .goto 1443,80.3,76.98
@@ -1081,7 +1073,7 @@ step
     .accept 7602 >>Accept Flawless Fel Essence
     .target Impsy
 step
-    .goto 1447,64.95,18.89
+    .goto 1447,65.36,18.86
     >>Collect |cRXP_LOOT_[Flawless Fel Essence (Azshara)]|r from |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Blackguard|r
     *Impsy in Felwood has asked that you bring him three Flawless Fel Essences originating from three distinct locations.
     .complete 7602,1 --Flawless Fel Essence
@@ -1247,28 +1239,6 @@ step
     +|cRXP_WARN_MUST DO: Imp|r. Click to start.
     *Reward: Summon Imp (now a level 1-4 quest, not known at level 1)
 step
-    .goto 1411,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
-    .accept 788 >>Accept Cutting Teeth
-    .target Gornek
-step
-    .goto 1411,43.96,65.96
-    >>Kill |cRXP_ENEMY_Mottled Boar|r
-    *Kill 10 Mottled Boars then return to Gornek at the Den.
-    .complete 788,1 --Cutting Teeth
-    .mob Mottled Boar
-step
-    .goto 1411,42.06,68.33
-    >>Talk to |cRXP_FRIENDLY_Gornek|r
-    .turnin 788 >>Turn in Cutting Teeth
-    .accept 3090 >>Accept Tainted Parchment
-    .target Gornek
-step
-    .goto 1411,40.65,68.52
-    >>Talk to |cRXP_FRIENDLY_Nartok|r
-    .turnin 3090 >>Turn in Tainted Parchment
-    .target Nartok
-step
     .goto 1420,30.22,71.65
     >>Talk to |cRXP_FRIENDLY_Undertaker Mordo|r
     .accept 363 >>Accept Rude Awakening << Undead
@@ -1298,6 +1268,28 @@ step
     >>Talk to |cRXP_FRIENDLY_Maximillion|r
     .turnin 3099 >>Turn in Tainted Scroll << Undead
     .target Maximillion
+step
+    .goto 1411,42.06,68.33
+    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    .accept 788 >>Accept Cutting Teeth
+    .target Gornek
+step
+    .goto 1411,43.96,65.96
+    >>Kill |cRXP_ENEMY_Mottled Boar|r
+    *Kill 10 Mottled Boars then return to Gornek at the Den.
+    .complete 788,1 --Cutting Teeth
+    .mob Mottled Boar
+step
+    .goto 1411,42.06,68.33
+    >>Talk to |cRXP_FRIENDLY_Gornek|r
+    .turnin 788 >>Turn in Cutting Teeth
+    .accept 3090 >>Accept Tainted Parchment
+    .target Gornek
+step
+    .goto 1411,40.65,68.52
+    >>Talk to |cRXP_FRIENDLY_Nartok|r
+    .turnin 3090 >>Turn in Tainted Parchment
+    .target Nartok
 step
     +|cRXP_WARN_Done:|r Imp. Enjoy the loot. Click to finish.
 ]])

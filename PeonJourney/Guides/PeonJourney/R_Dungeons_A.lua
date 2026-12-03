@@ -382,11 +382,6 @@ step
     .isQuestTurnedIn 92742
     .isQuestTurnedIn 92744
 step
-    .goto 1436,56.33,47.52
-    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .accept 65 >>Accept The Defias Brotherhood
-    .target Gryan Stoutmantle
-step
     .goto 1436,44.8,23.12
     >>Kill |cRXP_ENEMY_Kobold Digger|r
     *Slay 4 Kobold Diggers in the Jangolode Mine and 6 Riverpaw Miners in the Gold Coast Quarry.
@@ -424,15 +419,10 @@ step
     .accept 92748,2,92747 >>Accept Explosive Consultation
     .target Alba Fairmoon
 step
-    .goto 1433,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
-    .turnin -65 >>Turn in The Defias Brotherhood
-    .target Wiley the Black
-step
-    .goto 1433,21.39,45.35
-    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
-    .accept 132,2,65 >>Accept The Defias Brotherhood
-    .target Wiley the Black
+    .goto 1436,56.33,47.52
+    >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .accept 65 >>Accept The Defias Brotherhood
+    .target Gryan Stoutmantle
 step
     .goto 1453,61.88,30.56
     >>Talk to |cRXP_FRIENDLY_Sprite Jumpsprocket|r
@@ -476,6 +466,21 @@ step
     .isQuestTurnedIn 92749
     .isQuestTurnedIn 92751
 step
+    .goto 1433,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    .turnin -65 >>Turn in The Defias Brotherhood
+    .target Wiley the Black
+step
+    .goto 1433,21.39,45.35
+    >>Talk to |cRXP_FRIENDLY_Wiley the Black|r
+    .accept 132,2,65 >>Accept The Defias Brotherhood
+    .target Wiley the Black
+step
+    .goto 1436,52.48,52.97
+    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
+    .turnin -92752 >>Turn in Explosive Consultation
+    .target Alba Fairmoon
+step
     .goto 1436,56.33,47.52
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin -132 >>Turn in The Defias Brotherhood
@@ -485,11 +490,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .accept 135,2,132 >>Accept The Defias Brotherhood
     .target Gryan Stoutmantle
-step
-    .goto 1436,52.48,52.97
-    >>Talk to |cRXP_FRIENDLY_Alba Fairmoon|r
-    .turnin -92752 >>Turn in Explosive Consultation
-    .target Alba Fairmoon
 step
     .goto 1453,78.31,70.74
     >>Talk to |cRXP_FRIENDLY_Master Mathias Shaw|r
@@ -939,24 +939,16 @@ step
     +|cRXP_WARN_Excavation Site: Wetlands: pre-quests|r. 4 quests, solo (no group needed), roughly 35 min. The run guide comes after this one. Click to start.
     *Pre-quests: Blisters on The Land, Tramping Paws, Fire Taboo, Young Crocolisk Skins
 step
-    .goto 1437,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
-    .accept 484 >>Accept Young Crocolisk Skins
-    .target James Halloran
-step
     .goto 1437,56.37,40.4
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .accept 276 >>Accept Tramping Paws
     .target Rethiel the Greenwarden
 step
     .goto 1437,60.33,73.77
-    >>Collect |cRXP_LOOT_[Young Crocolisk Skin]|r from |cRXP_ENEMY_Young Wetlands Crocolisk|r. Kill |cRXP_ENEMY_Mosshide Gnoll|r. Kill |cRXP_ENEMY_Mosshide Mongrel|r
-    *Obtain 4 Young Crocolisk Skins for James Halloran in Menethil Harbor.
+    >>Kill |cRXP_ENEMY_Mosshide Gnoll|r. Kill |cRXP_ENEMY_Mosshide Mongrel|r
     *Kill 15 Mosshide Gnolls and 10 Mosshide Mongrels, then return to Rethiel the Greenwarden in the Wetlands.
-    .complete -484,1 --Young Crocolisk Skins
     .complete -276,1 --Tramping Paws
     .complete -276,2 --Tramping Paws
-    .mob Young Wetlands Crocolisk
     .mob Mosshide Gnoll
     .mob Mosshide Mongrel
 step
@@ -995,13 +987,24 @@ step
 step
     .goto 1437,8.55,55.74
     >>Talk to |cRXP_FRIENDLY_James Halloran|r
-    .turnin -484 >>Turn in Young Crocolisk Skins
+    .accept 484 >>Accept Young Crocolisk Skins
     .target James Halloran
 step
     .goto 1437,56.37,40.4
     >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .turnin -275 >>Turn in Blisters on The Land
     .target Rethiel the Greenwarden
+step
+    .goto 1437,65.39,71.01
+    >>Collect |cRXP_LOOT_[Young Crocolisk Skin]|r from |cRXP_ENEMY_Young Wetlands Crocolisk|r
+    *Obtain 4 Young Crocolisk Skins for James Halloran in Menethil Harbor.
+    .complete -484,1 --Young Crocolisk Skins
+    .mob Young Wetlands Crocolisk
+step
+    .goto 1437,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .turnin -484 >>Turn in Young Crocolisk Skins
+    .target James Halloran
 step
     +|cRXP_WARN_Pre-quests done.|r Next: Excavation Site: Wetlands itself. That guide tells you when to find a group. Click to continue.
 ]])
@@ -1024,20 +1027,20 @@ step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
 step
-    .goto 1437,56.37,40.4
-    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
-    .accept 95646,2,275 >>Accept Horrors in the Highland
-    .target Rethiel the Greenwarden
+    .goto 1437,8.55,55.74
+    >>Talk to |cRXP_FRIENDLY_James Halloran|r
+    .accept 98815,2,484 >>Accept Highland Hides
+    .target James Halloran
 step
     .goto 1437,11.88,58.82
     >>Talk to |cRXP_FRIENDLY_Caitlin Grassman|r
     .accept 95647 >>Accept Lost in the Thicket Things
     .target Caitlin Grassman
 step
-    .goto 1437,8.55,55.74
-    >>Talk to |cRXP_FRIENDLY_James Halloran|r
-    .accept 98815,2,484 >>Accept Highland Hides
-    .target James Halloran
+    .goto 1437,56.37,40.4
+    >>Talk to |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    .accept 95646,2,275 >>Accept Horrors in the Highland
+    .target Rethiel the Greenwarden
 step
     .goto 1440,34.98,48.46
     >>Talk to |cRXP_FRIENDLY_Llana|r
@@ -1254,7 +1257,7 @@ step
     .accept 96609 >>Accept A Taste of Home
     .target Arille Azuregaze
 step
-    .goto 1447,66.3,28.12
+    .goto 1447,66.38,29.05
     >>Collect |cRXP_LOOT_[Silvermoon Shimmerwine]|r from |cRXP_ENEMY_Blood Elf Surveyor|r, |cRXP_ENEMY_Blood Elf Reclaimer|r, |cRXP_ENEMY_Blood Elf Defender|r
     *Bring 10 bottles of Silvermoon Shimmerwine to Arille Azuregaze in Dalaran city.
     .complete -96609,1 --A Taste of Home
@@ -2177,7 +2180,7 @@ RXPGuides.RegisterGuide([[
 #displayname 40-45 Krol'dok Stronghold pre-quests
 #next 40-45 Krol'dok Stronghold
 step
-    +|cRXP_WARN_Krol'dok Stronghold: pre-quests|r. 7 quests, solo (no group needed), roughly 40 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Krol'dok Stronghold: pre-quests|r. 7 quests, solo (no group needed), roughly 45 min. The run guide comes after this one. Click to start.
     *Pre-quests: Scraps of Knowledge, Curious Trinkets, The Western Front, No Soldier Left Behind, Carving a Path, Bring Me His Head, A Small Favor
 step
     .goto 2548,66.75,81.1
@@ -2185,7 +2188,7 @@ step
     .accept 94881 >>Accept Curious Trinkets
     .target Ashe Amberhall
 step
-    .goto 2548,46.75,47.66
+    .goto 2548,47.06,48.25
     >>Collect |cRXP_LOOT_[Twilight Charm]|r from |cRXP_ENEMY_Twilight Shadowmancer|r, |cRXP_ENEMY_Twilight Neophyte|r
     *Retrieve 25 Twilight Charms from Twilight Shadowmancers and Twilight Neophytes in Sunnyglade for Ashe Amberhall in Farholde Keep.
     .complete -94881,1 --Curious Trinkets
@@ -2195,11 +2198,6 @@ step
     .goto 2548,66.75,81.1
     >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
     .turnin -94881 >>Turn in Curious Trinkets
-    .target Ashe Amberhall
-step
-    .goto 2548,66.75,81.1
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .accept 94907,2,94881 >>Accept A Small Favor
     .accept 94879 >>Accept Scraps of Knowledge
     .target Ashe Amberhall
 step
@@ -2218,10 +2216,26 @@ step
     .accept 94886,2,94879 >>Accept The Western Front
     .target Demar Brant
 step
+    .goto 2548,66.75,81.1
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94907,2,94881 >>Accept A Small Favor
+    .target Ashe Amberhall
+step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .turnin -94886 >>Turn in The Western Front
     .target Sergeant Riftan
+step
+    .goto 2548,26.61,47.76
+    >>Kill |cRXP_ENEMY_Twilight Thrall|r
+    *Summon a Twilight's Thrall from a conduit within the Twilight Shroud and capture it with Amberhall's Soulstone.
+    .complete -94907,1 --A Small Favor
+    .mob Twilight Thrall
+step
+    .goto 2548,66.75,81.1
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .turnin -94907 >>Turn in A Small Favor
+    .target Ashe Amberhall
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
@@ -2229,26 +2243,22 @@ step
     .accept 94889,2,94886 >>Accept Carving a Path
     .target Sergeant Riftan
 step
-    .goto 2548,30.71,49.06
-    >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
-    .turnin -94888 >>Turn in No Soldier Left Behind
-    .target Sergeant Riftan
-step
-    .goto 2548,26.62,47.77
-    >>Kill |cRXP_ENEMY_Twilight Thrall|r. Kill |cRXP_ENEMY_Twilight Fanatic|r. Kill |cRXP_ENEMY_Twilight Corrupter|r. Kill |cRXP_ENEMY_Twilight Champion|r
-    *Summon a Twilight's Thrall from a conduit within the Twilight Shroud and capture it with Amberhall's Soulstone.
+    .goto 2548,28.11,43.85
+    >>Kill |cRXP_ENEMY_Farholde Scout|r. Kill |cRXP_ENEMY_Twilight Fanatic|r. Kill |cRXP_ENEMY_Twilight Corrupter|r. Kill |cRXP_ENEMY_Twilight Champion|r
+    *Rescue 5 Farholde Scouts within the Twilight's Shroud for Sergeant Riftan.
     *Defeat 8 Twilight Fanatics, 8 Twilight Corrupters, and 8 Twilight Champions within the Twilight's Shroud for Sergeant Riftan.
-    .complete -94907,1 --A Small Favor
+    .complete -94888,1 --No Soldier Left Behind
     .complete -94889,1 --Carving a Path
     .complete -94889,2 --Carving a Path
     .complete -94889,3 --Carving a Path
-    .mob Twilight Thrall
+    .mob Farholde Scout
     .mob Twilight Fanatic
     .mob Twilight Corrupter
     .mob Twilight Champion
 step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
+    .turnin -94888 >>Turn in No Soldier Left Behind
     .turnin -94889 >>Turn in Carving a Path
     .target Sergeant Riftan
 step
@@ -2269,11 +2279,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .turnin -94890 >>Turn in Bring Me His Head
     .target Sergeant Riftan
-step
-    .goto 2548,66.75,81.1
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .turnin -94907 >>Turn in A Small Favor
-    .target Ashe Amberhall
 step
     +|cRXP_WARN_Pre-quests done.|r Next: Krol'dok Stronghold itself. That guide tells you when to find a group. Click to continue.
 ]])
@@ -2296,20 +2301,20 @@ step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
 step
-    .goto 2548,66.75,81.1
-    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
-    .accept 94984,2,94907 >>Accept Tome of Twilight
-    .target Ashe Amberhall
-step
-    .goto 2548,66.67,81.01
-    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
-    .accept 94982 >>Accept Eye of Mugg
-    .target Demar Brant
-step
     .goto 2548,30.71,49.06
     >>Talk to |cRXP_FRIENDLY_Sergeant Riftan|r
     .accept 94983,2,94890 >>Accept Twilight Mementos
     .target Sergeant Riftan
+step
+    .goto 2548,66.67,81.01
+    >>Talk to |cRXP_FRIENDLY_Demar Brant|r
+    .accept 94982,2,94890 >>Accept Eye of Mugg
+    .target Demar Brant
+step
+    .goto 2548,66.75,81.1
+    >>Talk to |cRXP_FRIENDLY_Ashe Amberhall|r
+    .accept 94984,2,94907 >>Accept Tome of Twilight
+    .target Ashe Amberhall
 step
     .goto 1416,17.8,65.95
     >>Talk to |cRXP_FRIENDLY_Ranath Nightstride|r
@@ -2967,17 +2972,27 @@ RXPGuides.RegisterGuide([[
 #displayname 46-55 Maraudon pre-quests
 #next 46-55 Maraudon
 step
-    +|cRXP_WARN_Maraudon: pre-quests|r. 7 quests, solo (no group needed), roughly 30 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_Maraudon: pre-quests|r. 7 quests, solo (no group needed), roughly 50 min. The run guide comes after this one. Click to start.
     *Pre-quests: Strange Pylons, A Brief History Lesson, Forlorn Gardens, Meeting the Magister, Word of the Woods, Fragments of the Pylons, Powering the Pylons
 step
-    .goto 2652,43.71,34.42
+    .goto 2652,43.68,34.74
     >>Click the |cRXP_PICK_Shen'dralar Pylon|r
     .accept 92914 >>Accept Strange Pylons
 step
-    .goto 2652,47.46,76.58
-    >>Temple pylon found
+    .goto 2652,43.68,34.74
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
     *Explore Shen'dralas in an effort to find other pylons like the one you found.
     .complete -92914,1 --Strange Pylons
+step
+    .goto 2652,73.62,23.07
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    *Explore Shen'dralas in an effort to find other pylons like the one you found.
+    .complete -92914,2 --Strange Pylons
+step
+    .goto 2652,47.38,77.31
+    >>Temple pylon found
+    *Explore Shen'dralas in an effort to find other pylons like the one you found.
+    .complete -92914,3 --Strange Pylons
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -2989,7 +3004,7 @@ step
     .accept 96010,2,92914 >>Accept Fragments of the Pylons
     .target Mordent Evenshade
 step
-    .goto 1443,68.06,78.91
+    .goto 1443,68.06,78.9
     >>Collect |cRXP_LOOT_[Pylon Fragment]|r from |cRXP_PICK_Pylon Shard|r
     *Recover shards and fragments of the pylons, found guarded at the Magram and Gelkis villages. Return them to Mordent Evenshade.
     .complete -96010,1 --Fragments of the Pylons
@@ -3008,6 +3023,21 @@ step
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
     .accept 96018,2,96010 >>Accept Powering the Pylons
     .target Mordent Evenshade
+step
+    .goto 2652,46.02,78.06
+    >>Collect |cRXP_LOOT_[Mana Sieve]|r from |cRXP_PICK_Mana Sieve|r
+    *Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+    .complete -96018,1 --Powering the Pylons
+step
+    .goto 2652,43.68,34.74
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    *Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+    .complete -96018,2 --Powering the Pylons
+step
+    .goto 2652,73.62,23.07
+    >>Click |cRXP_PICK_Shen'dralar Pylon|r
+    *Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+    .complete -96018,3 --Powering the Pylons
 step
     .goto 2652,35.17,46.61
     >>Talk to |cRXP_FRIENDLY_Mordent Evenshade|r
@@ -3046,7 +3076,7 @@ step
     .accept 93341,2,93394 >>Accept Forlorn Gardens
     .target Mithera
 step
-    .goto 2652,70.33,79.76
+    .goto 2652,70.3,79.71
     >>Pedestal examined
     *Investigate the Forlorn Gardens near Shen'dralas and then return to Mithera at the nearby temple.
     .complete -93341,1 --Forlorn Gardens
@@ -3136,7 +3166,7 @@ step
     >>Kill |cRXP_ENEMY_Woodwyrd|r
     *Venture to Maraudon and recover a Vial of Earth Song Water and return it to Woodwyrd at the Forlorn Gardens in Desolace.
     *|cRXP_WARN_Elite targets here. Group up or skip.|r
-    .complete -93404,1 --Rot and Regret
+    .complete -93404,2 --Rot and Regret
     .mob Woodwyrd
 step
     #completewith next
@@ -3161,7 +3191,7 @@ step
     .complete -7044,2 --Legends of Maraudon
     .complete -7065,1 --Corruption of Earth and Seed
     .complete -7067,1 --The Pariah's Instructions
-    .complete -93404,2 --Rot and Regret
+    .complete -93404,1 --Rot and Regret
 step
     #completewith next
     +|cRXP_WARN_Hand everything in (go back inside for quest givers in the dungeon)|r
@@ -3241,7 +3271,7 @@ RXPGuides.RegisterGuide([[
 #displayname 48-53 Alcaz Prison
 #next 50-60 The Temple of Atal'Hakkar pre-quests
 step
-    +|cRXP_WARN_Alcaz Prison|r (levels 48-53). Pick up 6 dungeon quests solo (roughly 1 h 15 min with the hand-ins), then ONE run with a group (roughly 2 h 20 min). No group needed until the run step. Click to start.
+    +|cRXP_WARN_Alcaz Prison|r (levels 48-53). Pick up 6 dungeon quests solo (roughly 1 h 10 min with the hand-ins), then ONE run with a group (roughly 3 h 30 min). No group needed until the run step. Click to start.
     *New Forever dungeon on Alcaz Island off Dustwallow Marsh. The portal is in the basement of the big central keep. Elite naga patrol the climb up.
 step
     #completewith next
@@ -3252,27 +3282,21 @@ step
     .accept 95194 >>Accept Our Man in Theramore
     .target Master Mathias Shaw
 step
-    .goto 1453,78.29,71.14
-    >>Talk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
-    .accept 96377 >>Accept State Secrets
-    .target Renzik "The Shiv"
-step
-    .goto 1434,29.41,72.73,20,0
-    .goto 1434,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
-    .accept 96379 >>Accept State Secrets
-    .target Rix Xizzix
-step
-    .goto 1434,29.41,72.73,20,0
     .goto 1416,15.3,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
     .accept 96772 >>Accept The Dragon's Journal
     .target Archmage Lan'dalock
 step
-    .goto 1445,66.24,45.14
-    >>Find Shaw's Agent in Theramore
+    .goto 1445,66.21,45.08
+    >>Kill |cRXP_ENEMY_Sully McCleary|r
     *Seek out the SI:7 agent stationed on Theramore Isle.
     .complete -95194,1 --Our Man in Theramore
+    .mob Sully McCleary
+step
+    .goto 1445,66.36,45.46
+    >>Find Shaw's Agent in Theramore
+    *Seek out the SI:7 agent stationed on Theramore Isle.
+    .complete -95194,2 --Our Man in Theramore
 step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in.|r
@@ -3284,10 +3308,8 @@ step
     .goto 1445,75,15
     >>Enter |cRXP_WARN_Alcaz Prison|r with your group. Quest goals inside:
     *The Man in the Iron Chains: Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison.
-    *State Secrets
     *The Dragon's Journal: Recover Zarla's Journal from the depths of Alcaz Prison.
     .complete -96335,1 --The Man in the Iron Chains
-    .complete -96377,1 --State Secrets
     .complete -96772,1 --The Dragon's Journal
 step
     #completewith next
@@ -3303,18 +3325,6 @@ step
     .turnin -95194 >>Turn in Our Man in Theramore
     .target Sully McCleary
 step
-    .goto 1453,78.29,71.14
-    >>Talk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
-    .turnin -96377 >>Turn in State Secrets
-    .target Renzik "The Shiv"
-step
-    .goto 1434,29.41,72.73,20,0
-    .goto 1434,28.51,75.77
-    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
-    .turnin -96379 >>Turn in State Secrets
-    .target Rix Xizzix
-step
-    .goto 1434,29.41,72.73,20,0
     .goto 1416,15.3,73.93
     >>Talk to |cRXP_FRIENDLY_Archmage Lan'dalock|r
     .turnin -96772 >>Turn in The Dragon's Journal
@@ -3339,9 +3349,46 @@ step
     +|cRXP_WARN_Hand everything in (go back inside for quest givers in the dungeon)|r
     *Done inside? Hearth out if your hearthstone is set near the hand-ins. Otherwise leave the group: about a minute later you are ported out to the nearest graveyard (in Forever no longer to your hearthstone).
 step
-    .goto 1436,43.42,67.89
+    .goto 1436,43.42,67.9
     >>Click the |cRXP_PICK_Connery's Trunk|r
     .turnin -96337 >>Turn in More Valuable Than Gold
+step
+    #completewith next
+    +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
+step
+    .goto 1453,78.29,71.14
+    >>Talk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
+    .accept 96377,2,96337 >>Accept State Secrets
+    .target Renzik "The Shiv"
+step
+    .goto 1434,29.41,72.73,20,0
+    .goto 1434,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    .accept 96379,2,96337 >>Accept State Secrets
+    .target Rix Xizzix
+step
+    #completewith next
+    +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in. (run 3)|r
+step
+    .goto 1445,75,15
+    >>Enter |cRXP_WARN_Alcaz Prison|r with your group. Quest goals inside:
+    *State Secrets
+    .complete -96377,1 --State Secrets
+step
+    #completewith next
+    +|cRXP_WARN_Hand everything in (go back inside for quest givers in the dungeon)|r
+    *Done inside? Hearth out if your hearthstone is set near the hand-ins. Otherwise leave the group: about a minute later you are ported out to the nearest graveyard (in Forever no longer to your hearthstone).
+step
+    .goto 1453,78.29,71.14
+    >>Talk to |cRXP_FRIENDLY_Renzik "The Shiv"|r
+    .turnin -96377 >>Turn in State Secrets
+    .target Renzik "The Shiv"
+step
+    .goto 1434,29.41,72.73,20,0
+    .goto 1434,28.51,75.77
+    >>Talk to |cRXP_FRIENDLY_Rix Xizzix|r
+    .turnin -96379 >>Turn in State Secrets
+    .target Rix Xizzix
 step
     .goto 1445,75,15
     +Dungeon entrance: Alcaz Prison. Done with this dungeon? Click to finish.
@@ -3358,8 +3405,13 @@ RXPGuides.RegisterGuide([[
 #displayname 50-60 The Temple of Atal'Hakkar pre-quests
 #next 50-60 The Temple of Atal'Hakkar
 step
-    +|cRXP_WARN_The Temple of Atal'Hakkar: pre-quests|r. 11 quests, solo (no group needed), roughly 3 h 45 min. The run guide comes after this one. Click to start.
+    +|cRXP_WARN_The Temple of Atal'Hakkar: pre-quests|r. 11 quests, solo (no group needed), roughly 3 h 30 min. The run guide comes after this one. Click to start.
     *Pre-quests: In Search of The Temple, To The Hinterlands, Gryphon Master Talonaxe, Rhapsody Shindigger, Rhapsody's Kalimdor Kocktail, Rhapsody's Tale, The Stone Circle, The Sunken Temple, Screecher Spirits, The Prophecy of Mosh'aru, The Ancient Egg
+step
+    .goto 1453,69.45,40.4
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .accept 1448 >>Accept In Search of The Temple
+    .target Brohann Caskbelly
 step
     .goto 1446,66.99,22.36
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
@@ -3392,31 +3444,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .turnin -3527 >>Turn in The Prophecy of Mosh'aru
     .target Yeh'kinya
-step
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .accept 4787,2,3527 >>Accept The Ancient Egg
-    .target Yeh'kinya
-step
-    .goto 1453,69.45,40.4
-    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .accept 1448 >>Accept In Search of The Temple
-    .target Brohann Caskbelly
-step
-    .goto 1444,31.83,45.61
-    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
-    .accept 3445 >>Accept The Sunken Temple
-    .target Angelas Moonbreeze
-step
-    .goto 1446,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin -3445 >>Turn in The Sunken Temple
-    .target Marvon Rivetseeker
-step
-    .goto 1446,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .accept 3444,2,3445 >>Accept The Stone Circle
-    .target Marvon Rivetseeker
 step
     .goto 1435,70.01,52.88
     >>Search for the Temple of Atal'Hakkar
@@ -3465,18 +3492,6 @@ step
     .accept 1452,2,1451 >>Accept Rhapsody's Kalimdor Kocktail
     .target Rhapsody Shindigger
 step
-    .goto 1425,59,78,20,0
-    .goto 1425,57.58,86.79
-    >>Collect |cRXP_LOOT_[Ancient Egg]|r from |cRXP_PICK_Ancient Egg|r
-    *Bring the Ancient Egg to Yeh'kinya in Tanaris.
-    .complete -4787,1 --The Ancient Egg
-step
-    .goto 1425,59,78,20,0
-    .goto 1446,66.99,22.36
-    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
-    .turnin -4787 >>Turn in The Ancient Egg
-    .target Yeh'kinya
-step
     .goto 1446,48.23,41.35
     >>Collect |cRXP_LOOT_[Roc Gizzard]|r from |cRXP_ENEMY_Roc|r, |cRXP_ENEMY_Fire Roc|r, |cRXP_ENEMY_Searing Roc|r
     *Rhapsody Shindigger in The Hinterlands wants you to bring him 3 Roc Gizzards, 3 Groddoc Livers and 3 Ironfur Livers.
@@ -3484,15 +3499,10 @@ step
     .mob Roc
     .mob Fire Roc
 step
-    .goto 1413,62.5,38.54
-    >>Collect |cRXP_LOOT_[Stone Circle]|r from |cRXP_PICK_Marvon's Chest|r
-    *Retrieve the Stone Circle from Marvon Rivetseeker's workshop in Ratchet.
-    .complete -3444,1 --The Stone Circle
-step
-    .goto 1446,52.71,45.92
-    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
-    .turnin -3444 >>Turn in The Stone Circle
-    .target Marvon Rivetseeker
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .accept 4787,2,3527 >>Accept The Ancient Egg
+    .target Yeh'kinya
 step
     .goto 1444,83.31,42.46
     >>Collect |cRXP_LOOT_[Ironfur Liver]|r from |cRXP_ENEMY_Ironfur Bear|r, |cRXP_ENEMY_Grizzled Ironfur Bear|r, |cRXP_ENEMY_Ironfur Patriarch|r
@@ -3508,6 +3518,11 @@ step
     .mob Groddoc Chestpounder
     .mob Groddoc Thunderer
 step
+    .goto 1444,31.83,45.61
+    >>Talk to |cRXP_FRIENDLY_Angelas Moonbreeze|r
+    .accept 3445 >>Accept The Sunken Temple
+    .target Angelas Moonbreeze
+step
     .goto 1425,26.94,48.59
     >>Talk to |cRXP_FRIENDLY_Rhapsody Shindigger|r
     .turnin -1452 >>Turn in Rhapsody's Kalimdor Kocktail
@@ -3518,10 +3533,42 @@ step
     .accept 1469,2,1452 >>Accept Rhapsody's Tale
     .target Rhapsody Shindigger
 step
+    .goto 1425,59,78,20,0
+    .goto 1425,57.58,86.79
+    >>Collect |cRXP_LOOT_[Ancient Egg]|r from |cRXP_PICK_Ancient Egg|r
+    *Bring the Ancient Egg to Yeh'kinya in Tanaris.
+    .complete -4787,1 --The Ancient Egg
+step
+    .goto 1425,59,78,20,0
+    .goto 1446,66.99,22.36
+    >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
+    .turnin -4787 >>Turn in The Ancient Egg
+    .target Yeh'kinya
+step
+    .goto 1446,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin -3445 >>Turn in The Sunken Temple
+    .target Marvon Rivetseeker
+step
+    .goto 1446,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .accept 3444,2,3445 >>Accept The Stone Circle
+    .target Marvon Rivetseeker
+step
     .goto 1453,69.45,40.4
     >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
     .turnin -1469 >>Turn in Rhapsody's Tale
     .target Brohann Caskbelly
+step
+    .goto 1413,62.5,38.54
+    >>Collect |cRXP_LOOT_[Stone Circle]|r from |cRXP_PICK_Marvon's Chest|r
+    *Retrieve the Stone Circle from Marvon Rivetseeker's workshop in Ratchet.
+    .complete -3444,1 --The Stone Circle
+step
+    .goto 1446,52.71,45.92
+    >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
+    .turnin -3444 >>Turn in The Stone Circle
+    .target Marvon Rivetseeker
 step
     +|cRXP_WARN_Pre-quests done.|r Next: The Temple of Atal'Hakkar itself. That guide tells you when to find a group. Click to continue.
 ]])
@@ -3543,16 +3590,6 @@ step
     #completewith next
     +|cRXP_WARN_Pick up the dungeon quests (solo, no group yet)|r
 step
-    .goto 1453,69.45,40.4
-    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
-    .accept 1475,2,1469 >>Accept Into The Temple of Atal'Hakkar
-    .target Brohann Caskbelly
-step
-    .goto 1425,33.75,75.21
-    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
-    .accept 1446 >>Accept Jammal'an the Prophet
-    .target Atal'ai Exile
-step
     .goto 1446,52.71,45.92
     >>Talk to |cRXP_FRIENDLY_Marvon Rivetseeker|r
     .accept 3446,2,3444 >>Accept Into the Depths
@@ -3563,6 +3600,16 @@ step
     >>Talk to |cRXP_FRIENDLY_Yeh'kinya|r
     .accept 3528,2,4787 >>Accept The God Hakkar
     .target Yeh'kinya
+step
+    .goto 1425,33.75,75.21
+    >>Talk to |cRXP_FRIENDLY_Atal'ai Exile|r
+    .accept 1446 >>Accept Jammal'an the Prophet
+    .target Atal'ai Exile
+step
+    .goto 1453,69.45,40.4
+    >>Talk to |cRXP_FRIENDLY_Brohann Caskbelly|r
+    .accept 1475,2,1469 >>Accept Into The Temple of Atal'Hakkar
+    .target Brohann Caskbelly
 step
     #completewith next
     +|cRXP_WARN_Run the dungeon. Find a group now (Group Finder or /4 LookingForGroup). Dungeon quests can't be shared: everyone takes them before going in.|r
@@ -4514,7 +4561,7 @@ step
     .goto 1448,64.66,3.13,20,0
     .goto 1448,65.4,6.88,20,0
     .goto 1448,65.1,8,20,0
-    .goto 1447,66.27,19.06
+    .goto 1447,66.31,19.03
     >>Kill |cRXP_ENEMY_Prince Halanox|r
     *Plant the Timbermaw War Banner at the Legashi Stronghold in Azshara. Kill Prince Halanox, report your victory to Gatekeeper Rageroar at Ursolan.
     *|cRXP_WARN_Elite targets here. Group up or skip.|r
@@ -4557,7 +4604,7 @@ step
     .accept 92066 >>Accept The Twin Bears
     .target Lorekeeper Nok
 step
-    .goto 1447,36.54,29.36
+    .goto 1447,36.55,29.38
     >>Loot |cRXP_LOOT_[Feathered Charm Necklace]|r from |cRXP_ENEMY_Impaan the Imprisoner|r, |cRXP_ENEMY_Varrox Bleakhoof|r, |cRXP_ENEMY_Legashi Subjugator|r, then click it to start the quest
     .accept 92070 >>Accept A Lost Memento
     .use 249698
@@ -4579,7 +4626,7 @@ step
     .accept 97173 >>Accept Blackmaw Magic
     .target Archmage Timear
 step
-    .goto 1447,36.54,29.36
+    .goto 1447,36.55,29.38
     >>Collect |cRXP_LOOT_[Feathered Charm Necklace]|r from |cRXP_ENEMY_Impaan the Imprisoner|r, |cRXP_ENEMY_Varrox Bleakhoof|r, |cRXP_ENEMY_Legashi Subjugator|r
     *Find the owner of the Feathered Charm Necklace.
     .complete -92070,1 --A Lost Memento

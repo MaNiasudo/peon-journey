@@ -332,7 +332,7 @@ step
     .accept 8251 >>Accept Magic Dust
     .target Archmage Xylem
 step
-    .goto 1447,65.94,29.34
+    .goto 1447,65.94,29.3
     >>Collect |cRXP_LOOT_[Glittering Dust]|r from |cRXP_ENEMY_Blood Elf Defender|r, |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Evin Schmidtt|r
     *Bring 10 Glittering Dust to Archmage Xylem.
     .complete 8251,1 --Magic Dust
@@ -633,7 +633,7 @@ step
     .accept 8251 >>Accept Magic Dust
     .target Archmage Xylem
 step
-    .goto 1447,65.94,29.34
+    .goto 1447,65.94,29.3
     >>Collect |cRXP_LOOT_[Glittering Dust]|r from |cRXP_ENEMY_Blood Elf Defender|r, |cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Evin Schmidtt|r
     *Bring 10 Glittering Dust to Archmage Xylem.
     .complete 8251,1 --Magic Dust

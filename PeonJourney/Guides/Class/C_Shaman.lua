@@ -5,8 +5,8 @@ RXPGuides.RegisterGuide([[
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 01-19
-#name 10-14 Call of Fire (Human/Night Elf/Gnome/Skyborne)
-#displayname 10-14 Call of Fire (Human/Night Elf/Gnome/Skyborne)
+#name 10-11 Call of Fire (Human/Night Elf/Gnome/Skyborne)
+#displayname 10-11 Call of Fire (Human/Night Elf/Gnome/Skyborne)
 step
     +|cRXP_WARN_ITEM: Call of Fire|r. Click to start.
     *Reward: Fire Totem + Totem of Charged Flames (relic: -5 mana on Flame Shock and Lightning Bolt) + Searing Totem
@@ -21,37 +21,7 @@ step
     .goto 1432,32.17,65.97
     >>Talk to |cRXP_FRIENDLY_Braldir Ashmantle|r
     .turnin 94465 >>Turn in Call of Fire
-    .accept 94466 >>Accept Call of Fire
     .target Braldir Ashmantle
-step
-    .goto 1413,59.14,25.06
-    >>Collect |cRXP_LOOT_[Fire Tar]|r from |cRXP_ENEMY_Tunnel Rat Geomancer|r, |cRXP_ENEMY_Razormane Seer|r, |cRXP_ENEMY_Razormane Geomancer|r
-    *Bring 1 Fire Tar and 1 Reagent Pouch to Braldir Ashmantle in Loch Modan.
-    .complete 94466,1 --Call of Fire
-    .mob Tunnel Rat Geomancer
-    .mob Razormane Seer
-step
-    .goto 1432,34.01,85.01
-    >>Collect |cRXP_LOOT_[Reagent Pouch]|r from |cRXP_ENEMY_Stonesplinter Seer|r
-    *Bring 1 Fire Tar and 1 Reagent Pouch to Braldir Ashmantle in Loch Modan.
-    .complete 94466,2 --Call of Fire
-    .mob Stonesplinter Seer
-step
-    .goto 1432,32.17,65.97
-    >>Talk to |cRXP_FRIENDLY_Braldir Ashmantle|r
-    .turnin 94466 >>Turn in Call of Fire
-    .accept 94467 >>Accept Call of Fire
-    .target Braldir Ashmantle
-step
-    .goto 2521,50.3,85.03
-    >>Collect |cRXP_LOOT_[Glowing Ember]|r from |cRXP_ENEMY_Manifestation of Flames|r
-    *Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
-    .complete 94467,1 --Call of Fire
-    .mob Manifestation of Flames
-step
-    .goto 1432,31.79,64.52
-    >>Click the |cRXP_PICK_Brazier of the Dormant Flame|r
-    .turnin 94467 >>Turn in Call of Fire
 step
     +|cRXP_WARN_Done:|r Call of Fire. Enjoy the loot. Click to finish.
 ]])
@@ -86,37 +56,37 @@ step
     .goto 1432,32.17,65.97
     >>Talk to |cRXP_FRIENDLY_Braldir Ashmantle|r
     .turnin 94465 >>Turn in Call of Fire
-    .accept 94466 >>Accept Call of Fire
+    .accept 94466 >>Accept Call of Fire << Dwarf
     .target Braldir Ashmantle
 step
     .goto 1413,59.14,25.06
     >>Collect |cRXP_LOOT_[Fire Tar]|r from |cRXP_ENEMY_Tunnel Rat Geomancer|r, |cRXP_ENEMY_Razormane Seer|r, |cRXP_ENEMY_Razormane Geomancer|r
     *Bring 1 Fire Tar and 1 Reagent Pouch to Braldir Ashmantle in Loch Modan.
-    .complete 94466,1 --Call of Fire
+    .complete 94466,1 << Dwarf --Call of Fire
     .mob Tunnel Rat Geomancer
     .mob Razormane Seer
 step
     .goto 1432,34.01,85.01
     >>Collect |cRXP_LOOT_[Reagent Pouch]|r from |cRXP_ENEMY_Stonesplinter Seer|r
     *Bring 1 Fire Tar and 1 Reagent Pouch to Braldir Ashmantle in Loch Modan.
-    .complete 94466,2 --Call of Fire
+    .complete 94466,2 << Dwarf --Call of Fire
     .mob Stonesplinter Seer
 step
     .goto 1432,32.17,65.97
     >>Talk to |cRXP_FRIENDLY_Braldir Ashmantle|r
-    .turnin 94466 >>Turn in Call of Fire
-    .accept 94467 >>Accept Call of Fire
+    .turnin 94466 >>Turn in Call of Fire << Dwarf
+    .accept 94467 >>Accept Call of Fire << Dwarf
     .target Braldir Ashmantle
 step
     .goto 2521,50.3,85.03
     >>Collect |cRXP_LOOT_[Glowing Ember]|r from |cRXP_ENEMY_Manifestation of Flames|r
     *Defeat the Minor Manifestation of Fire, and place the Glowing Ember in the brazier atop the Shrine of Eternal Flame.
-    .complete 94467,1 --Call of Fire
+    .complete 94467,1 << Dwarf --Call of Fire
     .mob Manifestation of Flames
 step
     .goto 1432,31.79,64.52
     >>Click the |cRXP_PICK_Brazier of the Dormant Flame|r
-    .turnin 94467 >>Turn in Call of Fire
+    .turnin 94467 >>Turn in Call of Fire << Dwarf
     .accept 94468 >>Accept Call of Fire << Dwarf
 step
     .goto 1426,87.94,44.8
@@ -130,12 +100,12 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Alliance Shaman
+<< Alliance Shaman Human/Alliance Shaman NightElf/Alliance Shaman Gnome/Alliance Shaman Skyborne
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 30-39
-#name 30-43 Rage of the Storm
-#displayname 30-43 Rage of the Storm
+#name 30-40 Rage of the Storm (Human/Night Elf/Gnome/Skyborne)
+#displayname 30-40 Rage of the Storm (Human/Night Elf/Gnome/Skyborne)
 step
     +|cRXP_WARN_ITEM: Rage of the Storm|r. Click to start.
     *Reward: Choose Rage of the Storm (two-hand mace, +10% Stormstrike damage), Lightning's Grasp (main-hand fist, +46 spell power, +1% Lightning Bolt crit) or Tidebringer's Claw (main-hand fist, +86 healing, +2% Healing Wave crit); 
@@ -165,52 +135,101 @@ step
     .goto 1417,59.84,27.57
     >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
     .turnin 96264 >>Turn in Elemental Aid
-    .accept 79358 >>Accept Storm, Earth, and Fire
+    .accept 96016 >>Accept The Tempest's Weapons
+    .target Veyric Thunderhame
+step
+    .goto 1416,80.5,66.92
+    >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
+    .turnin 96016 >>Turn in The Tempest's Weapons
+    .target Bath'rah the Windwatcher
+step
+    +|cRXP_WARN_Done:|r Rage of the Storm. Enjoy the loot. Click to finish.
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+#version 1
+<< Alliance Shaman Dwarf
+#group Peon Journey - Class Quests
+#groupweight 75
+#subgroup Levels 30-39
+#name 30-43 Rage of the Storm (Dwarf)
+#displayname 30-43 Rage of the Storm (Dwarf)
+step
+    +|cRXP_WARN_ITEM: Rage of the Storm|r. Click to start.
+    *Reward: Choose Rage of the Storm (two-hand mace, +10% Stormstrike damage), Lightning's Grasp (main-hand fist, +46 spell power, +1% Lightning Bolt crit) or Tidebringer's Claw (main-hand fist, +86 healing, +2% Healing Wave crit); 
+    *|cff40ff40GOOD|r [Rage of the Storm]: Two-Hand Mace, 35.56 DPS, +16 Strength, +15 Stamina - rare ilvl 40 2H at req 30 for enhancement shaman; Stormstrike bonus needs the level 40 talent. json reqlevel 30 (jsonEquip says 1)
+    *Why: Spec-specific item level 40 weapon; kill Charlga Razorflank in Razorfen Kraul, farm 20 Twisted Totems in four zones, then the Thousand Needles event
+    *|cRXP_WARN_Needs a group for part of it.|r
+    *Forever: new in Forever (Heed My Call event has elite waves and the elite Ravaging Tempest; group of 3-5 advised; Rage of the Storm stats changed several times in beta, check tooltip)
+step
+    .goto 1455,47.1,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .accept 94789 >>Accept Call of Air
+    .target Eldrun Stormbreaker
+step
+    .goto 1417,59.84,27.57
+    >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
+    .turnin 94789 >>Turn in Call of Air
+    .accept 96264 >>Accept Elemental Aid
+    .target Veyric Thunderhame
+step
+    .goto 1413,42.9,90.2
+    *|cRXP_WARN_Inside Razorfen Kraul: bring a group.|r
+    >>Collect |cRXP_LOOT_[Tattered Note]|r from |cRXP_ENEMY_Charlga Razorflank|r
+    *Defeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.
+    .complete 96264,1 --Elemental Aid
+    .mob Charlga Razorflank
+step
+    .goto 1417,59.84,27.57
+    >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
+    .turnin 96264 >>Turn in Elemental Aid
+    .accept 79358 >>Accept Storm, Earth, and Fire << Dwarf
     .target Veyric Thunderhame
 step
     .goto 1445,57.96,11.2
     >>Collect |cRXP_LOOT_[Twisted Water Totem]|r from |cRXP_ENEMY_Mirefin Puddlejumper|r, |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Warrior|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.
-    .complete 79358,1 --Storm, Earth, and Fire
+    .complete 79358,1 << Dwarf --Storm, Earth, and Fire
     .mob Mirefin Puddlejumper
     .mob Mirefin Murloc
 step
     .goto 1435,60.94,23.86
     >>Collect |cRXP_LOOT_[Twisted Earth Totem]|r from |cRXP_ENEMY_Lost One Mudlurker|r, |cRXP_ENEMY_Lost One Fisherman|r, |cRXP_ENEMY_Lost One Hunter|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.
-    .complete 79358,2 --Storm, Earth, and Fire
+    .complete 79358,2 << Dwarf --Storm, Earth, and Fire
     .mob Lost One Mudlurker
     .mob Lost One Fisherman
 step
     .goto 1418,10.59,77.63
     >>Collect |cRXP_LOOT_[Twisted Fire Totem]|r from |cRXP_ENEMY_Dustbelcher Ogre|r, |cRXP_ENEMY_Dustbelcher Brute|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.
-    .complete 79358,3 --Storm, Earth, and Fire
+    .complete 79358,3 << Dwarf --Storm, Earth, and Fire
     .mob Dustbelcher Ogre
     .mob Dustbelcher Brute
 step
     .goto 1443,30.76,55.71
     >>Collect |cRXP_LOOT_[Twisted Air Totem]|r from |cRXP_ENEMY_Maraudine Scout|r, |cRXP_ENEMY_Maraudine Wrangler|r, |cRXP_ENEMY_Maraudine Mauler|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.
-    .complete 79358,4 --Storm, Earth, and Fire
+    .complete 79358,4 << Dwarf --Storm, Earth, and Fire
     .mob Maraudine Scout
     .mob Maraudine Wrangler
 step
     .goto 1417,59.84,27.57
     >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
-    .turnin 79358 >>Turn in Storm, Earth, and Fire
-    .accept 96135 >>Accept Heed My Call
+    .turnin 79358 >>Turn in Storm, Earth, and Fire << Dwarf
+    .accept 96135 >>Accept Heed My Call << Dwarf
     .target Veyric Thunderhame
 step
     .goto 1441,36.71,39.17
     >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
     *Use the Twisted Totems to put an end to the quilboar ritual.
-    .complete 96135,1 --Heed My Call
+    .complete 96135,1 << Dwarf --Heed My Call
     .mob Ravaging Tempest
 step
     .goto 1417,59.84,27.57
     >>Talk to |cRXP_FRIENDLY_Veyric Thunderhame|r
-    .turnin 96135 >>Turn in Heed My Call
+    .turnin 96135 >>Turn in Heed My Call << Dwarf
     .accept 96016 >>Accept The Tempest's Weapons
     .target Veyric Thunderhame
 step
@@ -346,12 +365,12 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Alliance Shaman Human/Alliance Shaman NightElf/Alliance Shaman Gnome/Alliance Shaman Skyborne
+<< Alliance Shaman Human/Alliance Shaman NightElf/Alliance Shaman Skyborne
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 20-29
-#name 20-23 Call of Water (Human/Night Elf/Gnome/Skyborne)
-#displayname 20-23 Call of Water (Human/Night Elf/Gnome/Skyborne)
+#name 20 Call of Water (Human/Night Elf/Skyborne)
+#displayname 20 Call of Water (Human/Night Elf/Skyborne)
 step
     +|cRXP_WARN_MUST DO: Call of Water|r. Click to start.
     *Reward: Water Totem + Healing Stream Totem (Horde: Islen Waterseer, 3 waterskins; Dwarf: nine-quest chain via Norric Lochthane across five zones; no Skyborne version in beta data). Takes 1-2 hours of travel
@@ -364,60 +383,7 @@ step
     .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 94494 >>Turn in Call of Water
-    .accept 94495 >>Accept Call of Water
     .target Norric Lochthane
-step
-    .goto 1437,65.76,76.52
-    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94495 >>Turn in Call of Water
-    .accept 94497 >>Accept Call of Water
-    .target Hervdana Saegrund
-step
-    >>Collect |cRXP_LOOT_[Full Brown Waterskin]|r
-    *Fill the Empty Brown Waterskin at the bottom of the waterfalls below Hervdana's cave and return it to her in the Wetlands.
-    .complete 94497,1 --Call of Water
-step
-    .goto 1437,65.76,76.52
-    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94497 >>Turn in Call of Water
-    .accept 94499 >>Accept Call of Water
-    .target Hervdana Saegrund
-step
-    >>Collect |cRXP_LOOT_[Full Red Waterskin]|r
-    *Fill the Empty Red Waterskin at Stonewatch Falls near the Nightcrawler Murlocs and return to Hervdana Saegrund in the Wetlands.
-    .complete 94499,1 --Call of Water
-step
-    .goto 1437,65.76,76.52
-    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94499 >>Turn in Call of Water
-    .accept 94500 >>Accept Call of Water
-    .target Hervdana Saegrund
-step
-    >>Collect |cRXP_LOOT_[Full Blue Waterskin]|r
-    *Fill the Unfilled Blue Waterskin at the waters of Astranaar in Ashenvale and return to Hervdana Saegrund in the Wetlands.
-    .complete 94500,1 --Call of Water
-step
-    .goto 1437,65.76,76.52
-    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94500 >>Turn in Call of Water
-    .accept 94501 >>Accept Call of Water
-    .target Hervdana Saegrund
-step
-    .goto 1432,41.77,19.05
-    >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
-    .turnin 94501 >>Turn in Call of Water
-    .accept 94502 >>Accept Call of Water
-    .target Norric Lochthane
-step
-    .goto 1421,38.78,44.26
-    >>Collect |cRXP_LOOT_[Corrupt Manifestation's Bracers]|r from |cRXP_ENEMY_Corrupt Minor Manifestation of Water|r
-    *Drink the Water Sapta and Cleanse the corruption at Stendel's Pond in Westfall.
-    .complete 94502,1 --Call of Water
-    .mob Corrupt Minor Manifestation of Water
-step
-    .goto 1436,45.59,59.91
-    >>Click the |cRXP_PICK_Forgotten Shrine|r
-    .turnin 94502 >>Turn in Call of Water
 step
     +|cRXP_WARN_Done:|r Call of Water. Enjoy the loot. Click to finish.
 ]])
@@ -443,65 +409,136 @@ step
     .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
     .turnin 94494 >>Turn in Call of Water
-    .accept 94495 >>Accept Call of Water
+    .accept 94495 >>Accept Call of Water << Dwarf
     .target Norric Lochthane
 step
     .goto 1437,65.76,76.52
     >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94495 >>Turn in Call of Water
-    .accept 94497 >>Accept Call of Water
+    .turnin 94495 >>Turn in Call of Water << Dwarf
+    .accept 94497 >>Accept Call of Water << Dwarf/Gnome
     .target Hervdana Saegrund
 step
     >>Collect |cRXP_LOOT_[Full Brown Waterskin]|r
     *Fill the Empty Brown Waterskin at the bottom of the waterfalls below Hervdana's cave and return it to her in the Wetlands.
-    .complete 94497,1 --Call of Water
+    .complete 94497,1 << Dwarf/Gnome --Call of Water
 step
     .goto 1437,65.76,76.52
     >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94497 >>Turn in Call of Water
-    .accept 94499 >>Accept Call of Water
+    .turnin 94497 >>Turn in Call of Water << Dwarf/Gnome
+    .accept 94499 >>Accept Call of Water << Dwarf/Gnome
     .target Hervdana Saegrund
 step
     >>Collect |cRXP_LOOT_[Full Red Waterskin]|r
     *Fill the Empty Red Waterskin at Stonewatch Falls near the Nightcrawler Murlocs and return to Hervdana Saegrund in the Wetlands.
-    .complete 94499,1 --Call of Water
+    .complete 94499,1 << Dwarf/Gnome --Call of Water
 step
     .goto 1437,65.76,76.52
     >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94499 >>Turn in Call of Water
-    .accept 94500 >>Accept Call of Water
+    .turnin 94499 >>Turn in Call of Water << Dwarf/Gnome
+    .accept 94500 >>Accept Call of Water << Dwarf/Gnome
     .target Hervdana Saegrund
 step
     >>Collect |cRXP_LOOT_[Full Blue Waterskin]|r
     *Fill the Unfilled Blue Waterskin at the waters of Astranaar in Ashenvale and return to Hervdana Saegrund in the Wetlands.
-    .complete 94500,1 --Call of Water
+    .complete 94500,1 << Dwarf/Gnome --Call of Water
 step
     .goto 1437,65.76,76.52
     >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
-    .turnin 94500 >>Turn in Call of Water
-    .accept 94501 >>Accept Call of Water
+    .turnin 94500 >>Turn in Call of Water << Dwarf/Gnome
+    .accept 94501 >>Accept Call of Water << Dwarf
     .target Hervdana Saegrund
 step
     .goto 1432,41.77,19.05
     >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
-    .turnin 94501 >>Turn in Call of Water
-    .accept 94502 >>Accept Call of Water
+    .turnin 94501 >>Turn in Call of Water << Dwarf
+    .accept 94502 >>Accept Call of Water << Dwarf/Gnome
     .target Norric Lochthane
 step
     .goto 1421,38.78,44.26
     >>Collect |cRXP_LOOT_[Corrupt Manifestation's Bracers]|r from |cRXP_ENEMY_Corrupt Minor Manifestation of Water|r
     *Drink the Water Sapta and Cleanse the corruption at Stendel's Pond in Westfall.
-    .complete 94502,1 --Call of Water
+    .complete 94502,1 << Dwarf/Gnome --Call of Water
     .mob Corrupt Minor Manifestation of Water
 step
     .goto 1436,45.59,59.91
     >>Click the |cRXP_PICK_Forgotten Shrine|r
-    .turnin 94502 >>Turn in Call of Water
+    .turnin 94502 >>Turn in Call of Water << Dwarf/Gnome
     .accept 94503 >>Accept Call of Water << Dwarf
 step
     .goto 1436,45.59,59.91
     >>Click the |cRXP_PICK_Forgotten Shrine|r
     .turnin 94503 >>Turn in Call of Water << Dwarf
+step
+    +|cRXP_WARN_Done:|r Call of Water. Enjoy the loot. Click to finish.
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+#version 1
+<< Alliance Shaman Gnome
+#group Peon Journey - Class Quests
+#groupweight 75
+#subgroup Levels 20-29
+#name 20-23 Call of Water (Gnome)
+#displayname 20-23 Call of Water (Gnome)
+step
+    +|cRXP_WARN_MUST DO: Call of Water|r. Click to start.
+    *Reward: Water Totem + Healing Stream Totem (Horde: Islen Waterseer, 3 waterskins; Dwarf: nine-quest chain via Norric Lochthane across five zones; no Skyborne version in beta data). Takes 1-2 hours of travel
+step
+    .goto 1455,47.1,13.79
+    >>Talk to |cRXP_FRIENDLY_Eldrun Stormbreaker|r
+    .accept 94494 >>Accept Call of Water
+    .target Eldrun Stormbreaker
+step
+    .goto 1432,41.77,19.05
+    >>Talk to |cRXP_FRIENDLY_Norric Lochthane|r
+    .turnin 94494 >>Turn in Call of Water
+    .accept 94502 >>Accept Call of Water << Dwarf/Gnome
+    .target Norric Lochthane
+step
+    .goto 1437,65.76,76.52
+    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
+    .accept 94497 >>Accept Call of Water << Dwarf/Gnome
+    .target Hervdana Saegrund
+step
+    >>Collect |cRXP_LOOT_[Full Brown Waterskin]|r
+    *Fill the Empty Brown Waterskin at the bottom of the waterfalls below Hervdana's cave and return it to her in the Wetlands.
+    .complete 94497,1 << Dwarf/Gnome --Call of Water
+step
+    .goto 1437,65.76,76.52
+    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
+    .turnin 94497 >>Turn in Call of Water << Dwarf/Gnome
+    .accept 94499 >>Accept Call of Water << Dwarf/Gnome
+    .target Hervdana Saegrund
+step
+    >>Collect |cRXP_LOOT_[Full Red Waterskin]|r
+    *Fill the Empty Red Waterskin at Stonewatch Falls near the Nightcrawler Murlocs and return to Hervdana Saegrund in the Wetlands.
+    .complete 94499,1 << Dwarf/Gnome --Call of Water
+step
+    .goto 1437,65.76,76.52
+    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
+    .turnin 94499 >>Turn in Call of Water << Dwarf/Gnome
+    .accept 94500 >>Accept Call of Water << Dwarf/Gnome
+    .target Hervdana Saegrund
+step
+    >>Collect |cRXP_LOOT_[Full Blue Waterskin]|r
+    *Fill the Unfilled Blue Waterskin at the waters of Astranaar in Ashenvale and return to Hervdana Saegrund in the Wetlands.
+    .complete 94500,1 << Dwarf/Gnome --Call of Water
+step
+    .goto 1437,65.76,76.52
+    >>Talk to |cRXP_FRIENDLY_Hervdana Saegrund|r
+    .turnin 94500 >>Turn in Call of Water << Dwarf/Gnome
+    .target Hervdana Saegrund
+step
+    .goto 1421,38.78,44.26
+    >>Collect |cRXP_LOOT_[Corrupt Manifestation's Bracers]|r from |cRXP_ENEMY_Corrupt Minor Manifestation of Water|r
+    *Drink the Water Sapta and Cleanse the corruption at Stendel's Pond in Westfall.
+    .complete 94502,1 << Dwarf/Gnome --Call of Water
+    .mob Corrupt Minor Manifestation of Water
+step
+    .goto 1436,45.59,59.91
+    >>Click the |cRXP_PICK_Forgotten Shrine|r
+    .turnin 94502 >>Turn in Call of Water << Dwarf/Gnome
 step
     +|cRXP_WARN_Done:|r Call of Water. Enjoy the loot. Click to finish.
 ]])
@@ -578,18 +615,6 @@ step
 step
     .goto 2521,51.24,86.19
     >>Talk to |cRXP_FRIENDLY_Olariaan Swiftburn|r
-    .accept 97244 >>Accept Call of Fire
-    .target Olariaan Swiftburn
-step
-    .goto 2521,64.43,63.71
-    >>Collect |cRXP_LOOT_[Faladiel's Heart]|r from |cRXP_ENEMY_Skypriest Faladiel|r
-    *Slay Skypriest Faladiel in the Gustberry Lowlands and collect Faladiel's Heart.
-    .complete 97244,1 --Call of Fire
-    .mob Skypriest Faladiel
-step
-    .goto 2521,51.24,86.19
-    >>Talk to |cRXP_FRIENDLY_Olariaan Swiftburn|r
-    .turnin 97244 >>Turn in Call of Fire
     .accept 97245 >>Accept Call of Fire
     .target Olariaan Swiftburn
 step
@@ -690,18 +715,18 @@ step
     .goto 2521,51.24,86.19
     >>Talk to |cRXP_FRIENDLY_Olariaan Swiftburn|r
     .turnin 97243 >>Turn in Call of Fire << Skyborne
-    .accept 97244 >>Accept Call of Fire
+    .accept 97244 >>Accept Call of Fire << Skyborne
     .target Olariaan Swiftburn
 step
     .goto 2521,64.43,63.71
     >>Collect |cRXP_LOOT_[Faladiel's Heart]|r from |cRXP_ENEMY_Skypriest Faladiel|r
     *Slay Skypriest Faladiel in the Gustberry Lowlands and collect Faladiel's Heart.
-    .complete 97244,1 --Call of Fire
+    .complete 97244,1 << Skyborne --Call of Fire
     .mob Skypriest Faladiel
 step
     .goto 2521,51.24,86.19
     >>Talk to |cRXP_FRIENDLY_Olariaan Swiftburn|r
-    .turnin 97244 >>Turn in Call of Fire
+    .turnin 97244 >>Turn in Call of Fire << Skyborne
     .accept 97245 >>Accept Call of Fire
     .target Olariaan Swiftburn
 step
@@ -811,12 +836,12 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Horde Shaman
+<< Horde Shaman Orc/Horde Shaman Tauren/Horde Shaman Troll
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 30-39
-#name 30-43 Rage of the Storm
-#displayname 30-43 Rage of the Storm
+#name 30-43 Rage of the Storm (Orc/Tauren/Troll)
+#displayname 30-43 Rage of the Storm (Orc/Tauren/Troll)
 step
     +|cRXP_WARN_ITEM: Rage of the Storm|r. Click to start.
     *Reward: Choose Rage of the Storm (two-hand mace, +10% Stormstrike damage), Lightning's Grasp (main-hand fist, +46 spell power, +1% Lightning Bolt crit) or Tidebringer's Claw (main-hand fist, +86 healing, +2% Healing Wave crit); 
@@ -856,40 +881,115 @@ step
     .goto 1441,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
     .turnin 79364 >>Turn in Eyes on the Sky
-    .accept 79361 >>Accept Storm, Earth, and Fire
+    .accept 79361 >>Accept Storm, Earth, and Fire << Orc/Tauren/Troll
     .target Prate Cloudseer
 step
     .goto 1445,57.96,11.2
     >>Collect |cRXP_LOOT_[Twisted Water Totem]|r from |cRXP_ENEMY_Mirefin Puddlejumper|r, |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Warrior|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,1 --Storm, Earth, and Fire
+    .complete 79361,1 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Mirefin Puddlejumper
     .mob Mirefin Murloc
 step
     .goto 1435,60.94,23.86
     >>Collect |cRXP_LOOT_[Twisted Earth Totem]|r from |cRXP_ENEMY_Lost One Mudlurker|r, |cRXP_ENEMY_Lost One Fisherman|r, |cRXP_ENEMY_Lost One Hunter|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,2 --Storm, Earth, and Fire
+    .complete 79361,2 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Lost One Mudlurker
     .mob Lost One Fisherman
 step
     .goto 1418,10.59,77.63
     >>Collect |cRXP_LOOT_[Twisted Fire Totem]|r from |cRXP_ENEMY_Dustbelcher Ogre|r, |cRXP_ENEMY_Dustbelcher Brute|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,3 --Storm, Earth, and Fire
+    .complete 79361,3 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Dustbelcher Ogre
     .mob Dustbelcher Brute
 step
     .goto 1443,30.76,55.71
     >>Collect |cRXP_LOOT_[Twisted Air Totem]|r from |cRXP_ENEMY_Maraudine Scout|r, |cRXP_ENEMY_Maraudine Wrangler|r, |cRXP_ENEMY_Maraudine Mauler|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,4 --Storm, Earth, and Fire
+    .complete 79361,4 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Maraudine Scout
     .mob Maraudine Wrangler
 step
     .goto 1441,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
-    .turnin 79361 >>Turn in Storm, Earth, and Fire
+    .turnin 79361 >>Turn in Storm, Earth, and Fire << Orc/Tauren/Troll
+    .target Prate Cloudseer
+step
+    .goto 1441,46.14,51.71
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
+    .accept 79366 >>Accept Heed My Call
+    .target Rau Cliffrunner
+step
+    .goto 1441,36.71,39.17
+    >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
+    *Use the Twisted Totems to put an end to the quilboar ritual.
+    .complete 79366,1 --Heed My Call
+    .mob Ravaging Tempest
+step
+    .goto 1441,46.14,51.71
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
+    .turnin 79366 >>Turn in Heed My Call
+    .accept 79442 >>Accept The Tempest's Weapons
+    .target Rau Cliffrunner
+step
+    .goto 1416,80.5,66.92
+    >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
+    .turnin 79442 >>Turn in The Tempest's Weapons
+    .target Bath'rah the Windwatcher
+step
+    +|cRXP_WARN_Done:|r Rage of the Storm. Enjoy the loot. Click to finish.
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+#version 1
+<< Horde Shaman Undead/Horde Shaman Skyborne
+#group Peon Journey - Class Quests
+#groupweight 75
+#subgroup Levels 30-39
+#name 30-40 Rage of the Storm (Undead/Skyborne)
+#displayname 30-40 Rage of the Storm (Undead/Skyborne)
+step
+    +|cRXP_WARN_ITEM: Rage of the Storm|r. Click to start.
+    *Reward: Choose Rage of the Storm (two-hand mace, +10% Stormstrike damage), Lightning's Grasp (main-hand fist, +46 spell power, +1% Lightning Bolt crit) or Tidebringer's Claw (main-hand fist, +86 healing, +2% Healing Wave crit); 
+    *|cff40ff40GOOD|r [Rage of the Storm]: Two-Hand Mace, 35.56 DPS, +16 Strength, +15 Stamina - rare ilvl 40 2H at req 30 for enhancement shaman; Stormstrike bonus needs the level 40 talent. json reqlevel 30 (jsonEquip says 1)
+    *Why: Spec-specific item level 40 weapon; kill Charlga Razorflank in Razorfen Kraul, farm 20 Twisted Totems in four zones, then the Thousand Needles event
+    *|cRXP_WARN_Needs a group for part of it.|r
+    *Forever: new in Forever (Heed My Call event has elite waves and the elite Ravaging Tempest; group of 3-5 advised; Rage of the Storm stats changed several times in beta, check tooltip)
+step
+    .goto 1454,37.96,37.73
+    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
+    .accept 1531 >>Accept Call of Air
+    .target Searn Firewarder
+step
+    .goto 1441,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 1531 >>Turn in Call of Air
+    .target Prate Cloudseer
+step
+    .goto 1441,46.14,51.71
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
+    .accept 79360 >>Accept Elemental Aid
+    .target Rau Cliffrunner
+step
+    .goto 1413,42.9,90.2
+    *|cRXP_WARN_Inside Razorfen Kraul: bring a group.|r
+    >>Collect |cRXP_LOOT_[Tattered Note]|r from |cRXP_ENEMY_Charlga Razorflank|r
+    *Defeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.
+    .complete 79360,1 --Elemental Aid
+    .mob Charlga Razorflank
+step
+    .goto 1441,46.14,51.71
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
+    .turnin 79360 >>Turn in Elemental Aid
+    .accept 79364 >>Accept Eyes on the Sky
+    .target Rau Cliffrunner
+step
+    .goto 1441,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 79364 >>Turn in Eyes on the Sky
     .target Prate Cloudseer
 step
     .goto 1441,46.14,51.71
@@ -1030,7 +1130,7 @@ step
     .accept 92461 >>Accept Harmony in Balance
     .target Rorian the Dayseeker
 step
-    .goto 2521,42.71,25.7
+    .goto 2521,42.72,25.71
     >>Kill |cRXP_ENEMY_Juvenile Vuldren|r
     *Slay 8 Vuldren Juveniles in Thendal Grove.
     .complete 92461,1 --Harmony in Balance
@@ -1063,20 +1163,38 @@ step
     +|cRXP_WARN_MUST DO: Call of Earth|r. Click to start.
     *Reward: Earth Totem + Stoneskin Totem (Orc/Troll: Canaga Earthcaller; Tauren: Seer Ravenfeather; Dwarf: Teo Hammerstorm; Skyborne: Windshaper Boro, opens at 3)
 step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .accept 92466 >>Accept Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,35.08,33.38
+    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
+    *Bring a Signet of Akir to Windshaper Boro.
+    .complete 92466,1 --Call of Earth
+    .mob Al'Aketh Brute
+    .mob Al'Aketh Convert
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92466 >>Turn in Call of Earth
+    .accept 92467 >>Accept Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,49.67,23.8
+    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
+    .turnin 92467 >>Turn in Call of Earth
+    .accept 92468 >>Accept Call of Earth
+    .target Minor Manifestation of Earth
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92468 >>Turn in Call of Earth
+    .target Windshaper Boro
+step
     .goto 1411,42.4,69.17
     >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
     .accept 1516 >>Accept Call of Earth
-    .target Canaga Earthcaller
-step
-    .goto 1411,42.97,52.1
-    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
-    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
-    .complete 1516,1 --Call of Earth
-    .mob Felstalker
-step
-    .goto 1411,42.4,69.17
-    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
-    .turnin 1516 >>Turn in Call of Earth
     .accept 1517 >>Accept Call of Earth
     .target Canaga Earthcaller
 step
@@ -1092,6 +1210,17 @@ step
     .turnin 1518 >>Turn in Call of Earth
     .target Canaga Earthcaller
 step
+    .goto 1411,42.97,52.1
+    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
+    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
+    .complete 1516,1 --Call of Earth
+    .mob Felstalker
+step
+    .goto 1411,42.4,69.17
+    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
+    .turnin 1516 >>Turn in Call of Earth
+    .target Canaga Earthcaller
+step
     .goto 1412,44.35,76.77
     >>Talk to |cRXP_FRIENDLY_Seer Ravenfeather|r
     .turnin 1521 >>Turn in Call of Earth
@@ -1102,35 +1231,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1520 >>Turn in Call of Earth
     .target Minor Manifestation of Earth
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .accept 92466 >>Accept Call of Earth
-    .accept 92467 >>Accept Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,49.67,23.8
-    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
-    .turnin 92467 >>Turn in Call of Earth
-    .accept 92468 >>Accept Call of Earth
-    .target Minor Manifestation of Earth
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92468 >>Turn in Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,35.08,33.41
-    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
-    *Bring a Signet of Akir to Windshaper Boro.
-    .complete 92466,1 --Call of Earth
-    .mob Al'Aketh Brute
-    .mob Al'Aketh Convert
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92466 >>Turn in Call of Earth
-    .target Windshaper Boro
 step
     +|cRXP_WARN_Done:|r Call of Earth. Enjoy the loot. Click to finish.
 ]])
@@ -1148,20 +1248,38 @@ step
     +|cRXP_WARN_MUST DO: Call of Earth|r. Click to start.
     *Reward: Earth Totem + Stoneskin Totem (Orc/Troll: Canaga Earthcaller; Tauren: Seer Ravenfeather; Dwarf: Teo Hammerstorm; Skyborne: Windshaper Boro, opens at 3)
 step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .accept 92466 >>Accept Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,35.08,33.38
+    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
+    *Bring a Signet of Akir to Windshaper Boro.
+    .complete 92466,1 --Call of Earth
+    .mob Al'Aketh Brute
+    .mob Al'Aketh Convert
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92466 >>Turn in Call of Earth
+    .accept 92467 >>Accept Call of Earth
+    .target Windshaper Boro
+step
+    .goto 2521,49.67,23.8
+    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
+    .turnin 92467 >>Turn in Call of Earth
+    .accept 92468 >>Accept Call of Earth
+    .target Minor Manifestation of Earth
+step
+    .goto 2521,42.79,23.58
+    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
+    .turnin 92468 >>Turn in Call of Earth
+    .target Windshaper Boro
+step
     .goto 1411,42.4,69.17
     >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
     .accept 1516 >>Accept Call of Earth
-    .target Canaga Earthcaller
-step
-    .goto 1411,42.97,52.1
-    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
-    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
-    .complete 1516,1 --Call of Earth
-    .mob Felstalker
-step
-    .goto 1411,42.4,69.17
-    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
-    .turnin 1516 >>Turn in Call of Earth
     .accept 1517 >>Accept Call of Earth
     .target Canaga Earthcaller
 step
@@ -1175,6 +1293,17 @@ step
     .goto 1411,42.4,69.17
     >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
     .turnin 1518 >>Turn in Call of Earth
+    .target Canaga Earthcaller
+step
+    .goto 1411,42.97,52.1
+    >>Collect |cRXP_LOOT_[Felstalker Hoof]|r from |cRXP_ENEMY_Felstalker|r
+    *Bring 2 Felstalker Hooves to Canaga Earthcaller in the Valley of Trials.
+    .complete 1516,1 --Call of Earth
+    .mob Felstalker
+step
+    .goto 1411,42.4,69.17
+    >>Talk to |cRXP_FRIENDLY_Canaga Earthcaller|r
+    .turnin 1516 >>Turn in Call of Earth
     .target Canaga Earthcaller
 step
     .goto 1412,44.35,76.77
@@ -1199,35 +1328,6 @@ step
     >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
     .turnin 1520 >>Turn in Call of Earth
     .target Minor Manifestation of Earth
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .accept 92466 >>Accept Call of Earth
-    .accept 92467 >>Accept Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,49.67,23.8
-    >>Talk to |cRXP_FRIENDLY_Minor Manifestation of Earth|r
-    .turnin 92467 >>Turn in Call of Earth
-    .accept 92468 >>Accept Call of Earth
-    .target Minor Manifestation of Earth
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92468 >>Turn in Call of Earth
-    .target Windshaper Boro
-step
-    .goto 2521,35.08,33.41
-    >>Collect |cRXP_LOOT_[Signet of Akir]|r from |cRXP_ENEMY_Al'Aketh Brute|r, |cRXP_ENEMY_Al'Aketh Convert|r, |cRXP_ENEMY_Al'Aketh Neophyte|r
-    *Bring a Signet of Akir to Windshaper Boro.
-    .complete 92466,1 --Call of Earth
-    .mob Al'Aketh Brute
-    .mob Al'Aketh Convert
-step
-    .goto 2521,42.79,23.58
-    >>Talk to |cRXP_FRIENDLY_Windshaper Boro|r
-    .turnin 92466 >>Turn in Call of Earth
-    .target Windshaper Boro
 step
     +|cRXP_WARN_Done:|r Call of Earth. Enjoy the loot. Click to finish.
 ]])
@@ -1363,12 +1463,12 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Horde Shaman Orc/Horde Shaman Undead/Horde Shaman Tauren/Horde Shaman Troll
+<< Horde Shaman Orc/Horde Shaman Tauren/Horde Shaman Troll
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 30-39
-#name 30-43 Call of Air (Orc/Undead/Tauren/Troll)
-#displayname 30-43 Call of Air (Orc/Undead/Tauren/Troll)
+#name 30-43 Call of Air (Orc/Tauren/Troll)
+#displayname 30-43 Call of Air (Orc/Tauren/Troll)
 step
     +|cRXP_WARN_MUST DO: Call of Air|r. Click to start.
     *Reward: Air Totem (no spell) and opens The Tempest's Weapons; Horde: Searn Firewarder / Xanis Flameweaver to Prate Cloudseer; Dwarf: Eldrun Stormbreaker to Veyric Thunderhame
@@ -1415,40 +1515,40 @@ step
     .goto 1441,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
     .turnin 79364 >>Turn in Eyes on the Sky
-    .accept 79361 >>Accept Storm, Earth, and Fire
+    .accept 79361 >>Accept Storm, Earth, and Fire << Orc/Tauren/Troll
     .target Prate Cloudseer
 step
     .goto 1445,57.96,11.2
     >>Collect |cRXP_LOOT_[Twisted Water Totem]|r from |cRXP_ENEMY_Mirefin Puddlejumper|r, |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Warrior|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,1 --Storm, Earth, and Fire
+    .complete 79361,1 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Mirefin Puddlejumper
     .mob Mirefin Murloc
 step
     .goto 1435,60.94,23.86
     >>Collect |cRXP_LOOT_[Twisted Earth Totem]|r from |cRXP_ENEMY_Lost One Mudlurker|r, |cRXP_ENEMY_Lost One Fisherman|r, |cRXP_ENEMY_Lost One Hunter|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,2 --Storm, Earth, and Fire
+    .complete 79361,2 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Lost One Mudlurker
     .mob Lost One Fisherman
 step
     .goto 1418,10.59,77.63
     >>Collect |cRXP_LOOT_[Twisted Fire Totem]|r from |cRXP_ENEMY_Dustbelcher Ogre|r, |cRXP_ENEMY_Dustbelcher Brute|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,3 --Storm, Earth, and Fire
+    .complete 79361,3 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Dustbelcher Ogre
     .mob Dustbelcher Brute
 step
     .goto 1443,30.76,55.71
     >>Collect |cRXP_LOOT_[Twisted Air Totem]|r from |cRXP_ENEMY_Maraudine Scout|r, |cRXP_ENEMY_Maraudine Wrangler|r, |cRXP_ENEMY_Maraudine Mauler|r
     *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,4 --Storm, Earth, and Fire
+    .complete 79361,4 << Orc/Tauren/Troll --Storm, Earth, and Fire
     .mob Maraudine Scout
     .mob Maraudine Wrangler
 step
     .goto 1441,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
-    .turnin 79361 >>Turn in Storm, Earth, and Fire
+    .turnin 79361 >>Turn in Storm, Earth, and Fire << Orc/Tauren/Troll
     .target Prate Cloudseer
 step
     .goto 1441,46.14,51.71
@@ -1479,31 +1579,15 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 #version 1
-<< Horde Shaman Skyborne
+<< Horde Shaman Undead
 #group Peon Journey - Class Quests
 #groupweight 75
 #subgroup Levels 30-39
-#name 30-43 Call of Air (Skyborne)
-#displayname 30-43 Call of Air (Skyborne)
+#name 30-33 Call of Air (Undead)
+#displayname 30-33 Call of Air (Undead)
 step
     +|cRXP_WARN_MUST DO: Call of Air|r. Click to start.
     *Reward: Air Totem (no spell) and opens The Tempest's Weapons; Horde: Searn Firewarder / Xanis Flameweaver to Prate Cloudseer; Dwarf: Eldrun Stormbreaker to Veyric Thunderhame
-    *|cff40ff40GOOD|r [Rage of the Storm]: Two-Hand Mace, 35.56 DPS, +16 Strength, +15 Stamina - rare ilvl 40 2H at req 30 for enhancement shaman; Stormstrike bonus needs the level 40 talent. json reqlevel 30 (jsonEquip says 1)
-step
-    .goto 1412,33.38,22.57
-    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
-    .accept 96136 >>Accept Call of Air << Skyborne
-    .target Alaana Stormwalker
-step
-    .goto 1441,53.54,42.65
-    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
-    .turnin 96136 >>Turn in Call of Air << Skyborne
-    .target Prate Cloudseer
-step
-    .goto 1441,46.14,51.71
-    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
-    .accept 79360 >>Accept Elemental Aid
-    .target Rau Cliffrunner
 step
     .goto 1454,37.96,37.73
     >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
@@ -1514,6 +1598,11 @@ step
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
     .turnin 1531 >>Turn in Call of Air
     .target Prate Cloudseer
+step
+    .goto 1441,46.14,51.71
+    >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
+    .accept 79360 >>Accept Elemental Aid
+    .target Rau Cliffrunner
 step
     .goto 1456,25.16,20.51
     >>Talk to |cRXP_FRIENDLY_Xanis Flameweaver|r
@@ -1541,63 +1630,76 @@ step
     .goto 1441,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
     .turnin 79364 >>Turn in Eyes on the Sky
-    .accept 79361 >>Accept Storm, Earth, and Fire
     .target Prate Cloudseer
 step
-    .goto 1445,57.96,11.2
-    >>Collect |cRXP_LOOT_[Twisted Water Totem]|r from |cRXP_ENEMY_Mirefin Puddlejumper|r, |cRXP_ENEMY_Mirefin Murloc|r, |cRXP_ENEMY_Mirefin Warrior|r
-    *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,1 --Storm, Earth, and Fire
-    .mob Mirefin Puddlejumper
-    .mob Mirefin Murloc
+    +|cRXP_WARN_Done:|r Call of Air. Enjoy the loot. Click to finish.
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+#version 1
+<< Horde Shaman Skyborne
+#group Peon Journey - Class Quests
+#groupweight 75
+#subgroup Levels 30-39
+#name 30-35 Call of Air (Skyborne)
+#displayname 30-35 Call of Air (Skyborne)
 step
-    .goto 1435,60.94,23.86
-    >>Collect |cRXP_LOOT_[Twisted Earth Totem]|r from |cRXP_ENEMY_Lost One Mudlurker|r, |cRXP_ENEMY_Lost One Fisherman|r, |cRXP_ENEMY_Lost One Hunter|r
-    *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,2 --Storm, Earth, and Fire
-    .mob Lost One Mudlurker
-    .mob Lost One Fisherman
+    +|cRXP_WARN_MUST DO: Call of Air|r. Click to start.
+    *Reward: Air Totem (no spell) and opens The Tempest's Weapons; Horde: Searn Firewarder / Xanis Flameweaver to Prate Cloudseer; Dwarf: Eldrun Stormbreaker to Veyric Thunderhame
 step
-    .goto 1418,10.59,77.63
-    >>Collect |cRXP_LOOT_[Twisted Fire Totem]|r from |cRXP_ENEMY_Dustbelcher Ogre|r, |cRXP_ENEMY_Dustbelcher Brute|r, |cRXP_ENEMY_Dustbelcher Wyrmhunter|r
-    *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,3 --Storm, Earth, and Fire
-    .mob Dustbelcher Ogre
-    .mob Dustbelcher Brute
-step
-    .goto 1443,30.76,55.71
-    >>Collect |cRXP_LOOT_[Twisted Air Totem]|r from |cRXP_ENEMY_Maraudine Scout|r, |cRXP_ENEMY_Maraudine Wrangler|r, |cRXP_ENEMY_Maraudine Mauler|r
-    *Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.
-    .complete 79361,4 --Storm, Earth, and Fire
-    .mob Maraudine Scout
-    .mob Maraudine Wrangler
+    .goto 1454,37.96,37.73
+    >>Talk to |cRXP_FRIENDLY_Searn Firewarder|r
+    .accept 1531 >>Accept Call of Air
+    .target Searn Firewarder
 step
     .goto 1441,53.54,42.65
     >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
-    .turnin 79361 >>Turn in Storm, Earth, and Fire
+    .turnin 1531 >>Turn in Call of Air
     .target Prate Cloudseer
 step
     .goto 1441,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
-    .accept 79366 >>Accept Heed My Call
+    .accept 79360 >>Accept Elemental Aid
     .target Rau Cliffrunner
 step
-    .goto 1441,36.71,39.17
-    >>Collect |cRXP_LOOT_[Eye of the Tempest]|r from |cRXP_ENEMY_Ravaging Tempest|r
-    *Use the Twisted Totems to put an end to the quilboar ritual.
-    .complete 79366,1 --Heed My Call
-    .mob Ravaging Tempest
+    .goto 1456,25.16,20.51
+    >>Talk to |cRXP_FRIENDLY_Xanis Flameweaver|r
+    .accept 1532 >>Accept Call of Air
+    .target Xanis Flameweaver
+step
+    .goto 1441,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 1532 >>Turn in Call of Air
+    .target Prate Cloudseer
+step
+    .goto 1413,42.9,90.2
+    *|cRXP_WARN_Inside Razorfen Kraul: bring a group.|r
+    >>Collect |cRXP_LOOT_[Tattered Note]|r from |cRXP_ENEMY_Charlga Razorflank|r
+    *Defeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.
+    .complete 79360,1 --Elemental Aid
+    .mob Charlga Razorflank
 step
     .goto 1441,46.14,51.71
     >>Talk to |cRXP_FRIENDLY_Rau Cliffrunner|r
-    .turnin 79366 >>Turn in Heed My Call
-    .accept 79442 >>Accept The Tempest's Weapons
+    .turnin 79360 >>Turn in Elemental Aid
+    .accept 79364 >>Accept Eyes on the Sky
     .target Rau Cliffrunner
 step
-    .goto 1416,80.5,66.92
-    >>Talk to |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
-    .turnin 79442 >>Turn in The Tempest's Weapons
-    .target Bath'rah the Windwatcher
+    .goto 1441,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 79364 >>Turn in Eyes on the Sky
+    .target Prate Cloudseer
+step
+    .goto 1412,33.38,22.57
+    >>Talk to |cRXP_FRIENDLY_Alaana Stormwalker|r
+    .accept 96136 >>Accept Call of Air << Skyborne
+    .target Alaana Stormwalker
+step
+    .goto 1441,53.54,42.65
+    >>Talk to |cRXP_FRIENDLY_Prate Cloudseer|r
+    .turnin 96136 >>Turn in Call of Air << Skyborne
+    .target Prate Cloudseer
 step
     +|cRXP_WARN_Done:|r Call of Air. Enjoy the loot. Click to finish.
 ]])

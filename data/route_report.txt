@@ -1,250 +1,245 @@
-  search no dungeons, quest bar 0.0 x median XP/min: reaches 60 True, ~112.8 h per faction
-  search no dungeons, quest bar 0.3 x median XP/min: reaches 60 True, ~103.6 h per faction
-  search no dungeons, quest bar 0.5 x median XP/min: reaches 60 True, ~95.7 h per faction
-  search no dungeons, quest bar 0.7 x median XP/min: reaches 60 True, ~93.7 h per faction
-  search no dungeons, quest bar 0.9 x median XP/min: reaches 60 True, ~100.2 h per faction
-  search with dungeons, quest bar 0.0 x median XP/min: reaches 60 True, ~116.5 h per faction
-  search with dungeons, quest bar 0.3 x median XP/min: reaches 60 True, ~104.8 h per faction
-  search with dungeons, quest bar 0.5 x median XP/min: reaches 60 True, ~97.8 h per faction
-  search with dungeons, quest bar 0.7 x median XP/min: reaches 60 True, ~91.8 h per faction
-  search with dungeons, quest bar 0.9 x median XP/min: reaches 60 True, ~98.1 h per faction
+  search no dungeons, quest bar 0.0 x median XP/min: reaches 60 True, ~124.0 h per faction
+  search no dungeons, quest bar 0.3 x median XP/min: reaches 60 True, ~113.5 h per faction
+  search no dungeons, quest bar 0.5 x median XP/min: reaches 60 True, ~105.2 h per faction
+  search no dungeons, quest bar 0.7 x median XP/min: reaches 60 True, ~101.7 h per faction
+  search no dungeons, quest bar 0.9 x median XP/min: reaches 60 True, ~117.4 h per faction
+  search with dungeons, quest bar 0.0 x median XP/min: reaches 60 True, ~119.4 h per faction
+  search with dungeons, quest bar 0.3 x median XP/min: reaches 60 True, ~114.2 h per faction
+  search with dungeons, quest bar 0.5 x median XP/min: reaches 60 True, ~101.9 h per faction
+  search with dungeons, quest bar 0.7 x median XP/min: reaches 60 True, ~96.3 h per faction
+  search with dungeons, quest bar 0.9 x median XP/min: reaches 60 True, ~99.1 h per faction
   picked: no dungeons 0.7, with dungeons 0.7
 == Alliance Speed (with Dungeons)
   A S DUNGEON Wailing Caverns                 21.0 ->  22.1  pre  1 quests  5  ~1.2 h
-  A S Ashenvale/Stonetalon            22.1 ->  25.1  quests  34  ~4.8 h  (310 xp/min)
-  A S skip dungeon Blackfathom Deeps (239 xp/min vs zones 487)
-  A S skip dungeon The Stockade (241 xp/min vs zones 487)
-  A S Duskwood/Redridge               25.1 ->  27.4  quests  37  ~3.1 h  (487 xp/min)
-  A S skip dungeon Excavation Site: Wetlands (128 xp/min vs zones 621)
-  A S Wetlands                        27.4 ->  30.2  quests  40  ~3.4 h  (621 xp/min)
-  A S skip dungeon City of Dalaran (213 xp/min vs zones 722)
-  A S skip dungeon Gnomeregan (378 xp/min vs zones 722)
-  A S Stranglethorn Vale              30.2 ->  31.6  quests  23  ~2.1 h  (722 xp/min)
-  A S Hillsbrad/Alterac               31.6 ->  32.4  quests  13  ~2.0 h  (379 xp/min)
-  A S Swamp of Sorrows/Badlands       32.4 ->  33.4  quests  13  ~1.7 h  (591 xp/min)
-  A S Desolace                        33.4 ->  34.2  quests  12  ~1.2 h  (969 xp/min)  [gap filler]
+  A S Ashenvale/Stonetalon            22.1 ->  25.1  quests  34  ~5.2 h  (289 xp/min)
+  A S skip dungeon Blackfathom Deeps (239 xp/min vs zones 491)
+  A S skip dungeon The Stockade (241 xp/min vs zones 491)
+  A S Duskwood/Redridge               25.1 ->  27.4  quests  37  ~3.0 h  (491 xp/min)
+  A S skip dungeon Excavation Site: Wetlands (127 xp/min vs zones 573)
+  A S Wetlands                        27.4 ->  30.2  quests  39  ~3.6 h  (573 xp/min)
+  A S skip dungeon City of Dalaran (213 xp/min vs zones 579)
+  A S skip dungeon Gnomeregan (378 xp/min vs zones 579)
+  A S Stranglethorn Vale              30.2 ->  31.6  quests  23  ~2.2 h  (579 xp/min)
+  A S Hillsbrad/Alterac               31.6 ->  32.4  quests  13  ~2.2 h  (338 xp/min)
+  A S Swamp of Sorrows/Badlands       32.4 ->  33.3  quests  13  ~2.1 h  (463 xp/min)
+  A S Desolace                        33.3 ->  34.2  quests  12  ~1.3 h  (923 xp/min)  [gap filler]
   A S Ashenvale/Stonetalon            34.2 ->  34.8  quests  10  ~1.2 h  (543 xp/min)  [second visit]
-  A S Dustwallow Marsh                34.8 ->  35.5  quests  15  ~1.6 h  (440 xp/min)  [gap filler]
-  A S skip dungeon The Drowned City (160 xp/min vs zones 384)
-  A S Desolace                        35.5 ->  36.0  quests   9  ~1.4 h  (418 xp/min)  [second visit]
-  A S Thousand Needles                36.0 ->  36.3  quests   8  ~1.9 h  (266 xp/min)  [gap filler]
-  A S Riverglades                     36.3 ->  39.6  quests  67  ~5.9 h  (750 xp/min)
-  A S Arathi Highlands                39.6 ->  40.4  quests  15  ~2.9 h  (416 xp/min)
-  A S skip dungeon Krol'dok Stronghold (391 xp/min vs zones 619)
-  A S Tanaris                         40.4 ->  41.2  quests  14  ~2.3 h  (619 xp/min)
-  A S skip dungeon Uldaman (608 xp/min vs zones 855)
-  A S Feralas                         41.2 ->  42.6  quests  30  ~3.0 h  (855 xp/min)
-  A S Dustwallow Marsh                42.6 ->  43.0  quests   9  ~0.7 h  (1016 xp/min)  [second visit]
-  A S Riverglades                     43.0 ->  44.0  quests  19  ~1.9 h  (1045 xp/min)  [second visit]
-  A S skip dungeon Zul'Farrak (618 xp/min vs zones 873)
-  A S Searing Gorge                   44.0 ->  44.8  quests  13  ~1.6 h  (938 xp/min)  [gap filler]
-  A S Stranglethorn Vale              44.8 ->  45.6  quests  17  ~2.1 h  (808 xp/min)  [second visit]
-  A S Un'Goro Crater                  45.6 ->  46.4  quests  15  ~2.2 h  (783 xp/min)
-  A S skip dungeon Maraudon (674 xp/min vs zones 1061)
-  A S Azshara                         46.4 ->  47.6  quests  24  ~2.6 h  (1061 xp/min)
-  A S Tanaris                         47.6 ->  48.2  quests  12  ~1.2 h  (1084 xp/min)  [second visit]
-  A S skip dungeon Alcaz Prison (418 xp/min vs zones 1118)
-  A S Blasted Lands/Burning Steppes   48.2 ->  49.0  quests  13  ~2.0 h  (1118 xp/min)
-  A S Searing Gorge                   49.0 ->  49.3  quests   9  ~0.6 h  (1309 xp/min)  [second visit]
-  A S Western/Eastern Plaguelands     49.3 ->  50.4  quests  23  ~2.3 h  (1251 xp/min)
-  A S skip dungeon The Temple of Atal'Hakkar (637 xp/min vs zones 1756)
-  A S Felwood                         50.4 ->  51.2  quests  13  ~1.2 h  (1756 xp/min)
-  A S Un'Goro Crater                  51.2 ->  51.8  quests  12  ~1.5 h  (1254 xp/min)  [second visit]
-  A S Un'Goro Crater                  51.8 ->  52.5  quests  15  ~3.4 h  (542 xp/min)  [second visit]
-  A S DUNGEON Blackrock Depths                52.5 ->  55.6  pre 11 quests 22  ~9.1 h
+  A S Dustwallow Marsh                34.8 ->  35.4  quests  15  ~1.6 h  (442 xp/min)  [gap filler]
+  A S skip dungeon The Drowned City (160 xp/min vs zones 324)
+  A S Desolace                        35.4 ->  35.9  quests   9  ~1.7 h  (348 xp/min)  [second visit]
+  A S Thousand Needles                35.9 ->  36.3  quests   8  ~2.1 h  (235 xp/min)  [gap filler]
+  A S Riverglades                     36.3 ->  39.7  quests  72  ~6.9 h  (669 xp/min)
+  A S Arathi Highlands                39.7 ->  40.4  quests  15  ~2.9 h  (417 xp/min)
+  A S skip dungeon Krol'dok Stronghold (380 xp/min vs zones 545)
+  A S Tanaris                         40.4 ->  41.3  quests  14  ~2.6 h  (545 xp/min)
+  A S DUNGEON Uldaman                         41.3 ->  43.3  pre  4 quests 15  ~5.7 h
+  A S Feralas                         43.3 ->  44.8  quests  32  ~3.8 h  (735 xp/min)
+  A S skip dungeon Zul'Farrak (618 xp/min vs zones 797)
+  A S Dustwallow Marsh                44.8 ->  45.0  quests   9  ~0.7 h  (960 xp/min)  [second visit]
+  A S Un'Goro Crater                  45.0 ->  45.9  quests  15  ~2.4 h  (733 xp/min)
+  A S Tanaris                         45.9 ->  46.5  quests  13  ~1.8 h  (623 xp/min)  [second visit]
+  A S skip dungeon Maraudon (778 xp/min vs zones 984)
+  A S Azshara                         46.5 ->  47.8  quests  25  ~3.0 h  (984 xp/min)
+  A S Searing Gorge                   47.8 ->  48.8  quests  21  ~2.3 h  (1028 xp/min)  [gap filler]
+  A S skip dungeon Alcaz Prison (483 xp/min vs zones 1171)
+  A S Blasted Lands/Burning Steppes   48.8 ->  49.6  quests  13  ~1.7 h  (1171 xp/min)
+  A S Western/Eastern Plaguelands     49.6 ->  50.7  quests  25  ~3.4 h  (902 xp/min)
+  A S skip dungeon The Temple of Atal'Hakkar (601 xp/min vs zones 1624)
+  A S Felwood                         50.7 ->  51.4  quests  12  ~1.2 h  (1624 xp/min)
+  A S Azshara                         51.4 ->  51.8  quests   8  ~0.8 h  (1178 xp/min)  [second visit]
+  A S Un'Goro Crater                  51.8 ->  52.5  quests  13  ~2.1 h  (897 xp/min)  [second visit]
+  A S DUNGEON Blackrock Depths                52.5 ->  55.6  pre 10 quests 22  ~9.0 h
   A S DUNGEON Dire Maul East                  55.6 ->  56.3  pre  0 quests  3  ~2.2 h
   A S DUNGEON Lower Blackrock Spire           56.3 ->  58.8  pre  4 quests 13  ~7.2 h
-  A S skip dungeon Blackmaw Hold (493 xp/min vs zones 894)
+  A S skip dungeon Blackmaw Hold (493 xp/min vs zones 711)
   A S DUNGEON Dire Maul West                  58.8 ->  59.9  pre  0 quests  8  ~2.3 h
-  A S skip dungeon Dire Maul North (632 xp/min vs zones 894)
-  A S DUNGEON Shaper's Terrace                59.9 ->  60.0  pre  0 quests  3  ~1.6 h
+  A S DUNGEON Dire Maul North                 59.9 ->  60.0  pre  0 quests  4  ~2.1 h
 == Alliance Speed (no Dungeons)
-  A Q Ashenvale/Stonetalon            21.0 ->  24.3  quests  35  ~4.8 h  (315 xp/min)
-  A Q Duskwood/Redridge               24.3 ->  25.9  quests  25  ~2.2 h  (454 xp/min)
-  A Q Wetlands                        25.9 ->  28.9  quests  40  ~3.5 h  (596 xp/min)
-  A Q Duskwood/Redridge               28.9 ->  29.5  quests  12  ~1.3 h  (459 xp/min)  [second visit]
-  A Q Stranglethorn Vale              29.5 ->  30.5  quests  13  ~1.3 h  (688 xp/min)
-  A Q Desolace                        30.5 ->  31.2  quests   9  ~0.9 h  (1108 xp/min)  [gap filler]
-  A Q Hillsbrad/Alterac               31.2 ->  32.1  quests  13  ~1.8 h  (379 xp/min)
-  A Q Swamp of Sorrows/Badlands       32.1 ->  33.0  quests  13  ~1.7 h  (591 xp/min)
-  A Q Stranglethorn Vale              33.0 ->  33.9  quests  16  ~1.3 h  (604 xp/min)  [second visit]
-  A Q Dustwallow Marsh                33.9 ->  34.6  quests  15  ~1.7 h  (440 xp/min)  [gap filler]
-  A Q Ashenvale/Stonetalon            34.6 ->  35.2  quests  12  ~1.5 h  (479 xp/min)  [second visit]
-  A Q Desolace                        35.2 ->  35.9  quests  12  ~1.7 h  (478 xp/min)  [second visit]
-  A Q Thousand Needles                35.9 ->  36.3  quests   8  ~1.9 h  (266 xp/min)  [gap filler]
-  A Q Riverglades                     36.3 ->  39.6  quests  67  ~5.9 h  (750 xp/min)
-  A Q Arathi Highlands                39.6 ->  40.3  quests  15  ~2.9 h  (416 xp/min)
-  A Q Tanaris                         40.3 ->  41.2  quests  14  ~2.3 h  (619 xp/min)
-  A Q Feralas                         41.2 ->  42.6  quests  30  ~3.0 h  (855 xp/min)
-  A Q Dustwallow Marsh                42.6 ->  43.0  quests   9  ~0.7 h  (1016 xp/min)  [second visit]
-  A Q Riverglades                     43.0 ->  44.0  quests  19  ~1.9 h  (1045 xp/min)  [second visit]
-  A Q Searing Gorge                   44.0 ->  44.6  quests  10  ~1.4 h  (843 xp/min)  [gap filler]
-  A Q Swamp of Sorrows/Badlands       44.6 ->  44.9  quests   8  ~1.0 h  (690 xp/min)  [second visit]
-  A Q Tanaris                         44.9 ->  45.4  quests   9  ~1.0 h  (885 xp/min)  [second visit]
-  A Q Un'Goro Crater                  45.4 ->  46.2  quests  15  ~2.5 h  (783 xp/min)
-  A Q Azshara                         46.2 ->  47.4  quests  24  ~2.6 h  (1061 xp/min)
-  A Q Searing Gorge                   47.4 ->  48.0  quests  13  ~1.4 h  (1060 xp/min)  [second visit]
-  A Q The Hinterlands                 48.0 ->  48.4  quests   8  ~1.3 h  (892 xp/min)  [gap filler]
-  A Q Blasted Lands/Burning Steppes   48.4 ->  49.2  quests  13  ~1.8 h  (1118 xp/min)
-  A Q Western/Eastern Plaguelands     49.2 ->  50.3  quests  23  ~2.3 h  (1251 xp/min)
-  A Q Felwood                         50.3 ->  51.1  quests  13  ~1.2 h  (1756 xp/min)
-  A Q Un'Goro Crater                  51.1 ->  51.7  quests  12  ~1.5 h  (1254 xp/min)  [second visit]
-  A Q Un'Goro Crater                  51.7 ->  52.4  quests  15  ~3.4 h  (542 xp/min)  [second visit]
-  A Q Winterspring                    52.4 ->  53.0  quests  12  ~1.7 h  (798 xp/min)
-  A Q Azshara                         53.0 ->  53.4  quests   8  ~0.6 h  (1998 xp/min)  [second visit]
-  A Q Western/Eastern Plaguelands     53.4 ->  53.9  quests  13  ~1.7 h  (979 xp/min)  [second visit]
-  A Q Western/Eastern Plaguelands     53.9 ->  55.0  quests  31  ~6.4 h  (476 xp/min)  [second visit]
-  A Q Silithus                        55.0 ->  55.4  quests   8  ~1.3 h  (1252 xp/min)  [gap filler]
-  A Q Winterspring                    55.4 ->  55.8  quests   8  ~0.7 h  (1476 xp/min)  [second visit]
-  A Q Silithus                        55.8 ->  56.4  quests  10  ~1.9 h  (1236 xp/min)  [second visit]
-  A Q Mount Hyjal                     56.4 ->  59.5  quests  88  ~7.4 h  (1395 xp/min)
-  A Q Silithus                        59.5 ->  60.0  quests  23  ~3.6 h  (902 xp/min)  [second visit]
+  A Q Ashenvale/Stonetalon            21.0 ->  23.8  quests  30  ~3.7 h  (344 xp/min)
+  A Q Duskwood/Redridge               23.8 ->  27.2  quests  52  ~5.3 h  (382 xp/min)
+  A Q Wetlands                        27.2 ->  29.9  quests  39  ~3.7 h  (567 xp/min)
+  A Q Stranglethorn Vale              29.9 ->  30.8  quests  13  ~1.6 h  (552 xp/min)
+  A Q Desolace                        30.8 ->  31.6  quests   9  ~1.0 h  (1059 xp/min)  [gap filler]
+  A Q Hillsbrad/Alterac               31.6 ->  32.4  quests  13  ~2.2 h  (338 xp/min)
+  A Q Swamp of Sorrows/Badlands       32.4 ->  33.3  quests  13  ~2.1 h  (463 xp/min)
+  A Q Stranglethorn Vale              33.3 ->  34.1  quests  16  ~1.7 h  (513 xp/min)  [second visit]
+  A Q Dustwallow Marsh                34.1 ->  34.8  quests  15  ~1.8 h  (429 xp/min)  [gap filler]
+  A Q Ashenvale/Stonetalon            34.8 ->  35.4  quests  12  ~1.5 h  (478 xp/min)  [second visit]
+  A Q Desolace                        35.4 ->  36.1  quests  12  ~1.9 h  (452 xp/min)  [second visit]
+  A Q Riverglades                     36.1 ->  39.6  quests  72  ~7.1 h  (666 xp/min)
+  A Q Arathi Highlands                39.6 ->  40.3  quests  15  ~2.8 h  (417 xp/min)
+  A Q Tanaris                         40.3 ->  41.2  quests  14  ~2.6 h  (545 xp/min)
+  A Q Feralas                         41.2 ->  42.7  quests  31  ~4.0 h  (666 xp/min)
+  A Q Dustwallow Marsh                42.7 ->  43.0  quests   9  ~0.7 h  (1017 xp/min)  [second visit]
+  A Q Riverglades                     43.0 ->  44.0  quests  19  ~2.4 h  (822 xp/min)  [second visit]
+  A Q Searing Gorge                   44.0 ->  44.8  quests  13  ~1.8 h  (857 xp/min)  [gap filler]
+  A Q Swamp of Sorrows/Badlands       44.8 ->  45.2  quests   9  ~1.2 h  (707 xp/min)  [second visit]
+  A Q Un'Goro Crater                  45.2 ->  46.1  quests  15  ~2.5 h  (733 xp/min)
+  A Q Azshara                         46.1 ->  47.4  quests  25  ~3.0 h  (980 xp/min)
+  A Q Tanaris                         47.4 ->  47.9  quests  12  ~1.3 h  (1057 xp/min)  [second visit]
+  A Q Searing Gorge                   47.9 ->  48.3  quests  10  ~1.4 h  (775 xp/min)  [second visit]
+  A Q Blasted Lands/Burning Steppes   48.3 ->  49.1  quests  13  ~1.7 h  (1171 xp/min)
+  A Q Western/Eastern Plaguelands     49.1 ->  50.3  quests  25  ~3.4 h  (902 xp/min)
+  A Q Felwood                         50.3 ->  51.0  quests  12  ~1.2 h  (1624 xp/min)
+  A Q Azshara                         51.0 ->  51.5  quests   8  ~0.8 h  (1178 xp/min)  [second visit]
+  A Q Un'Goro Crater                  51.5 ->  52.2  quests  13  ~2.1 h  (905 xp/min)  [second visit]
+  A Q Silithus                        52.2 ->  52.4  quests   4  ~0.8 h  (941 xp/min)  [gap filler]
+  A Q Winterspring                    52.4 ->  53.1  quests  18  ~4.3 h  (456 xp/min)  [gap filler]
+  A Q Western/Eastern Plaguelands     53.1 ->  53.5  quests  11  ~1.6 h  (888 xp/min)  [second visit]
+  A Q The Hinterlands                 53.5 ->  53.8  quests   8  ~1.2 h  (648 xp/min)  [gap filler]
+  A Q Blasted Lands/Burning Steppes   53.8 ->  54.4  quests  15  ~3.1 h  (504 xp/min)  [second visit]
+  A Q Western/Eastern Plaguelands     54.4 ->  55.4  quests  30  ~5.7 h  (502 xp/min)  [second visit]
+  A Q Silithus                        55.4 ->  56.3  quests  14  ~2.6 h  (1124 xp/min)  [second visit]
+  A Q Mount Hyjal                     56.3 ->  58.8  quests  74  ~5.9 h  (1464 xp/min)
+  A Q Winterspring                    58.8 ->  59.3  quests  13  ~2.0 h  (584 xp/min)  [second visit]
+  A Q Silithus                        59.3 ->  60.0  quests  23  ~3.6 h  (901 xp/min)  [second visit]
 == Alliance Full Journey
   A J DUNGEON Wailing Caverns                 21.0 ->  22.1  pre  1 quests  5  ~1.2 h
-  A J Ashenvale/Stonetalon           made for 21-24  sim  22.1 ->  26.1  quests  49  ~8.7 h
-  A J Duskwood/Redridge              made for 24-27  sim  26.1 ->  29.2  quests  59  ~6.0 h
+  A J Ashenvale/Stonetalon           made for 21-24  sim  22.1 ->  26.1  quests  49  ~9.0 h
+  A J Duskwood/Redridge              made for 24-27  sim  26.1 ->  29.2  quests  60  ~6.3 h
   A J DUNGEON The Stockade                    29.2 ->  30.3  pre  2 quests  6  ~3.3 h
   A J DUNGEON Excavation Site: Wetlands       30.3 ->  31.0  pre  4 quests  9  ~4.0 h
-  A J DUNGEON Blackfathom Deeps               31.0 ->  31.9  pre  0 quests  6  ~2.9 h
-  A J Wetlands                       made for 27-30  sim  31.9 ->  34.1  quests  42  ~5.9 h
-  A J DUNGEON City of Dalaran                 34.1 ->  35.0  pre  4 quests  9  ~4.1 h
-  A J DUNGEON Gnomeregan                      35.0 ->  36.8  pre  0 quests 21  ~5.0 h
-  A J DUNGEON Razorfen Kraul                  36.8 ->  37.3  pre  1 quests  4  ~2.3 h
-  A J Hillsbrad/Alterac              made for 30-32  sim  37.3 ->  38.1  quests  21  ~3.0 h
-  A J DUNGEON Scarlet Monastery Graveyard     38.1 ->  38.2  pre  0 quests  0  ~0.7 h
-  A J Arathi Highlands               made for 32-34  sim  38.2 ->  39.5  quests  25  ~5.5 h
-  A J Thousand Needles               made for 34-35  sim  39.5 ->  40.0  quests  15  ~3.7 h
-  A J Desolace                       made for 35-37  sim  40.0 ->  41.8  quests  48  ~12.8 h
-  A J DUNGEON The Drowned City                41.8 ->  42.2  pre  5 quests  5  ~3.4 h
-  A J Shen'dralas                    made for 37-39  sim  42.2 ->  42.6  quests  11  ~2.8 h
-  A J DUNGEON Razorfen Downs                  42.6 ->  43.4  pre  6 quests  6  ~4.7 h
-  A J DUNGEON Scarlet Monastery Library/Armory/Cathedral  43.4 ->  44.1  pre  0 quests  3  ~2.7 h
-  A J Dustwallow Marsh               made for 39-40  sim  44.1 ->  44.5  quests  15  ~2.5 h
-  A J Stranglethorn Vale             made for 40-42  sim  44.5 ->  46.0  quests  56  ~7.1 h
-  A J DUNGEON Krol'dok Stronghold             46.0 ->  46.5  pre  7 quests  6  ~2.4 h
-  A J DUNGEON Uldaman                         46.5 ->  48.2  pre  5 quests 15  ~5.8 h
-  A J Riverglades                    made for 42-45  sim  48.2 ->  49.5  quests  65  ~6.6 h
-  A J DUNGEON Zul'Farrak                      49.5 ->  50.9  pre  4 quests 10  ~5.2 h
-  A J Swamp of Sorrows/Badlands      made for 45-46  sim  50.9 ->  51.2  quests  29  ~5.2 h
-  A J The Hinterlands                made for 46-47  sim  51.2 ->  51.8  quests  17  ~3.6 h
+  A J DUNGEON Blackfathom Deeps               31.0 ->  31.8  pre  0 quests  6  ~2.9 h
+  A J Wetlands                       made for 27-30  sim  31.8 ->  34.0  quests  43  ~6.0 h
+  A J DUNGEON City of Dalaran                 34.0 ->  34.9  pre  4 quests  9  ~4.1 h
+  A J DUNGEON Gnomeregan                      34.9 ->  36.6  pre  0 quests 21  ~5.0 h
+  A J DUNGEON Razorfen Kraul                  36.6 ->  37.2  pre  1 quests  4  ~2.3 h
+  A J Hillsbrad/Alterac              made for 30-32  sim  37.2 ->  38.0  quests  21  ~3.6 h
+  A J DUNGEON Scarlet Monastery Graveyard     38.0 ->  38.1  pre  0 quests  0  ~0.7 h
+  A J Arathi Highlands               made for 32-34  sim  38.1 ->  39.3  quests  25  ~5.2 h
+  A J Thousand Needles               made for 34-35  sim  39.3 ->  39.9  quests  15  ~3.6 h
+  A J Desolace                       made for 35-37  sim  39.9 ->  41.7  quests  48  ~12.6 h
+  A J DUNGEON The Drowned City                41.7 ->  42.1  pre  5 quests  5  ~3.4 h
+  A J Shen'dralas                    made for 37-39  sim  42.1 ->  42.6  quests  13  ~3.4 h
+  A J DUNGEON Razorfen Downs                  42.6 ->  43.5  pre  6 quests  6  ~4.7 h
+  A J DUNGEON Scarlet Monastery Library/Armory/Cathedral  43.5 ->  44.2  pre  0 quests  3  ~2.7 h
+  A J Dustwallow Marsh               made for 39-40  sim  44.2 ->  44.6  quests  15  ~2.5 h
+  A J Stranglethorn Vale             made for 40-42  sim  44.6 ->  46.0  quests  58  ~7.3 h
+  A J DUNGEON Krol'dok Stronghold             46.0 ->  46.6  pre  7 quests  6  ~2.5 h
+  A J DUNGEON Uldaman                         46.6 ->  48.3  pre  5 quests 15  ~5.8 h
+  A J Riverglades                    made for 42-45  sim  48.3 ->  49.6  quests  69  ~6.9 h
+  A J DUNGEON Zul'Farrak                      49.6 ->  51.0  pre  4 quests 10  ~5.2 h
+  A J Swamp of Sorrows/Badlands      made for 45-46  sim  51.0 ->  51.3  quests  28  ~5.2 h
+  A J The Hinterlands                made for 46-47  sim  51.3 ->  51.8  quests  15  ~3.4 h
   A J DUNGEON Maraudon                        51.8 ->  53.0  pre  0 quests  8  ~3.9 h
   A J Searing Gorge                  made for 47-48  sim  53.0 ->  54.0  quests  27  ~4.4 h
   A J Tanaris                        made for 48-49  sim  54.0 ->  54.9  quests  40  ~6.9 h
-  A J DUNGEON Alcaz Prison                    54.9 ->  55.6  pre  0 quests  6  ~3.8 h
-  A J Feralas                        made for 49-50  sim  55.6 ->  56.0  quests  34  ~4.2 h
-  A J Un'Goro Crater                 made for 50-52  sim  56.0 ->  57.6  quests  43  ~6.6 h
-  A J DUNGEON The Temple of Atal'Hakkar       57.6 ->  58.4  pre  0 quests  7  ~3.4 h
-  A J Azshara                        made for 52-53  sim  58.4 ->  59.5  quests  42  ~5.8 h
-  A J DUNGEON Blackrock Depths                59.5 ->  60.0  pre 11 quests 22  ~9.1 h
-  A J Felwood                        made for 53-54  sim  60.0 ->  60.0  quests  28  ~4.0 h
-  A J Winterspring                   made for 54-55  sim  60.0 ->  60.0  quests  44  ~8.1 h
+  A J DUNGEON Alcaz Prison                    54.9 ->  55.9  pre  0 quests  6  ~4.9 h
+  A J Feralas                        made for 49-50  sim  55.9 ->  56.2  quests  33  ~3.9 h
+  A J Un'Goro Crater                 made for 50-52  sim  56.2 ->  57.8  quests  43  ~6.8 h
+  A J DUNGEON The Temple of Atal'Hakkar       57.8 ->  58.6  pre  0 quests  7  ~3.4 h
+  A J Azshara                        made for 52-53  sim  58.6 ->  59.7  quests  40  ~5.5 h
+  A J DUNGEON Blackrock Depths                59.7 ->  60.0  pre 11 quests 22  ~9.1 h
+  A J Felwood                        made for 53-54  sim  60.0 ->  60.0  quests  30  ~5.5 h
+  A J Winterspring                   made for 54-55  sim  60.0 ->  60.0  quests  45  ~9.3 h
   A J DUNGEON Dire Maul East                  60.0 ->  60.0  pre  0 quests  3  ~2.2 h
   A J Blasted Lands/Burning Steppes  made for 55-56  sim  60.0 ->  60.0  quests  25  ~4.1 h
   A J Stranglethorn Vale (2nd visit) quests 50-60  sim  60.0 ->  60.0  quests  11  ~2.4 h
   A J DUNGEON Lower Blackrock Spire           60.0 ->  60.0  pre  1 quests 14  ~6.6 h
   A J DUNGEON Blackmaw Hold                   60.0 ->  60.0  pre  1 quests  8  ~3.6 h
-  A J Western/Eastern Plaguelands    made for 56-58  sim  60.0 ->  60.0  quests  86  ~11.8 h
+  A J Western/Eastern Plaguelands    made for 56-58  sim  60.0 ->  60.0  quests  86  ~12.0 h
   A J DUNGEON Dire Maul West                  60.0 ->  60.0  pre  0 quests  8  ~2.3 h
   A J DUNGEON Dire Maul North                 60.0 ->  60.0  pre  0 quests  4  ~2.1 h
-  A J Silithus                       made for 58-59  sim  60.0 ->  60.0  quests  41  ~6.1 h
+  A J Silithus                       made for 58-59  sim  60.0 ->  60.0  quests  41  ~6.2 h
   A J DUNGEON Shaper's Terrace                60.0 ->  60.0  pre  0 quests  3  ~1.6 h
   A J DUNGEON Scholomance                     60.0 ->  60.0  pre  3 quests  7  ~5.3 h
   A J DUNGEON Stratholme Live                 60.0 ->  60.0  pre  0 quests  5  ~2.9 h
   A J DUNGEON Stratholme Undead               60.0 ->  60.0  pre  2 quests  5  ~3.2 h
-  A J Mount Hyjal                    made for 59-60  sim  60.0 ->  60.0  quests 127  ~11.4 h
+  A J Mount Hyjal                    made for 59-60  sim  60.0 ->  60.0  quests 123  ~11.5 h
   A J DUNGEON Upper Blackrock Spire           60.0 ->  60.0  pre  0 quests  6  ~2.0 h
-  A J Tanaris (2nd visit)            quests 58-60  sim  60.0 ->  60.0  quests   6  ~1.4 h
   A J Western/Eastern Plaguelands (2nd visit) quests 55-60  sim  60.0 ->  60.0  quests  16  ~2.8 h
 == Horde Speed (with Dungeons)
-  H S Stonetalon/Barrens              22.0 ->  25.7  quests  47  ~5.7 h  (348 xp/min)
-  H S skip dungeon Blackfathom Deeps (247 xp/min vs zones 591)
-  H S Ashenvale                       25.7 ->  26.9  quests  12  ~1.4 h  (591 xp/min)
-  H S skip dungeon Excavation Site: Wetlands (94 xp/min vs zones 772)
-  H S Thousand Needles                26.9 ->  28.4  quests  18  ~1.6 h  (772 xp/min)
+  H S Stonetalon/Barrens              22.0 ->  25.8  quests  48  ~5.7 h  (339 xp/min)
+  H S skip dungeon Blackfathom Deeps (247 xp/min vs zones 587)
+  H S Ashenvale                       25.8 ->  26.9  quests  12  ~1.4 h  (587 xp/min)
+  H S skip dungeon Excavation Site: Wetlands (94 xp/min vs zones 723)
+  H S Thousand Needles                26.9 ->  28.5  quests  18  ~1.7 h  (723 xp/min)
   H S skip dungeon City of Dalaran (136 xp/min vs zones 249)
-  H S Ashenvale                       28.4 ->  28.9  quests   7  ~1.3 h  (273 xp/min)  [second visit]
-  H S Thousand Needles                28.9 ->  29.4  quests   7  ~2.1 h  (196 xp/min)  [second visit]
-  H S DUNGEON Gnomeregan                      29.4 ->  30.7  pre  0 quests 13  ~3.1 h
-  H S DUNGEON Razorfen Kraul                  30.7 ->  31.6  pre  0 quests  4  ~2.4 h
-  H S skip dungeon Scarlet Monastery Graveyard (279 xp/min vs zones 579)
-  H S Stranglethorn Vale              31.6 ->  32.9  quests  19  ~2.1 h  (579 xp/min)
-  H S Arathi Highlands                32.9 ->  33.5  quests  13  ~1.3 h  (699 xp/min)
-  H S Desolace                        33.5 ->  34.9  quests  20  ~2.7 h  (604 xp/min)
-  H S Dustwallow Marsh                34.9 ->  35.8  quests  15  ~2.0 h  (529 xp/min)
+  H S Ashenvale                       28.5 ->  29.0  quests   7  ~1.3 h  (273 xp/min)  [second visit]
+  H S Arathi Highlands                29.0 ->  29.4  quests   4  ~1.1 h  (313 xp/min)  [gap filler]
+  H S DUNGEON Gnomeregan                      29.4 ->  30.6  pre  0 quests 13  ~3.1 h
+  H S DUNGEON Razorfen Kraul                  30.6 ->  31.5  pre  0 quests  4  ~2.4 h
+  H S skip dungeon Scarlet Monastery Graveyard (279 xp/min vs zones 506)
+  H S Stranglethorn Vale              31.5 ->  32.8  quests  19  ~2.4 h  (506 xp/min)
+  H S Desolace                        32.8 ->  34.0  quests  15  ~1.9 h  (709 xp/min)
+  H S Dustwallow Marsh                34.0 ->  34.9  quests  15  ~2.5 h  (419 xp/min)
+  H S Arathi Highlands                34.9 ->  35.4  quests  12  ~1.1 h  (635 xp/min)  [second visit]
   H S skip Hillsbrad/Alterac (0 good quests left at 35)
-  H S skip dungeon The Drowned City (229 xp/min vs zones 498)
-  H S Swamp of Sorrows/Badlands       35.8 ->  36.6  quests  12  ~1.6 h  (580 xp/min)  [gap filler]
-  H S Stranglethorn Vale              36.6 ->  37.3  quests  11  ~1.6 h  (570 xp/min)  [second visit]
-  H S DUNGEON Razorfen Downs                  37.3 ->  38.5  pre  0 quests  7  ~4.4 h
-  H S DUNGEON Scarlet Monastery Library/Armory/Cathedral  38.5 ->  39.2  pre  0 quests  2  ~2.5 h
-  H S Riverglades                     39.2 ->  42.3  quests  68  ~6.7 h  (725 xp/min)
-  H S skip dungeon Krol'dok Stronghold (433 xp/min vs zones 706)
-  H S skip dungeon Uldaman (471 xp/min vs zones 706)
-  H S Tanaris                         42.3 ->  43.4  quests  21  ~2.9 h  (706 xp/min)
-  H S Feralas                         43.4 ->  45.1  quests  30  ~3.3 h  (977 xp/min)
-  H S DUNGEON Zul'Farrak                      45.1 ->  46.6  pre  3 quests 10  ~4.6 h
-  H S DUNGEON Maraudon                        46.6 ->  48.2  pre  7 quests 10  ~4.8 h
-  H S skip dungeon Alcaz Prison (475 xp/min vs zones 771)
-  H S Un'Goro Crater                  48.2 ->  49.0  quests  17  ~2.6 h  (771 xp/min)
-  H S Azshara                         49.0 ->  50.4  quests  28  ~3.3 h  (1073 xp/min)
-  H S skip dungeon The Temple of Atal'Hakkar (475 xp/min vs zones 911)
-  H S Western/Eastern Plaguelands     50.4 ->  51.8  quests  35  ~4.2 h  (911 xp/min)
-  H S Felwood                         51.8 ->  52.5  quests  14  ~1.4 h  (1741 xp/min)
-  H S DUNGEON Blackrock Depths                52.5 ->  54.9  pre  3 quests 23  ~7.2 h
-  H S DUNGEON Dire Maul East                  54.9 ->  55.6  pre  0 quests  3  ~2.2 h
-  H S DUNGEON Lower Blackrock Spire           55.6 ->  58.2  pre  7 quests 14  ~8.1 h
-  H S skip dungeon Blackmaw Hold (494 xp/min vs zones 834)
-  H S DUNGEON Dire Maul West                  58.2 ->  59.4  pre  0 quests  8  ~2.3 h
+  H S skip dungeon The Drowned City (229 xp/min vs zones 356)
+  H S Swamp of Sorrows/Badlands       35.4 ->  36.2  quests  12  ~2.7 h  (374 xp/min)  [gap filler]
+  H S Stranglethorn Vale              36.2 ->  37.0  quests  12  ~2.4 h  (465 xp/min)  [second visit]
+  H S DUNGEON Razorfen Downs                  37.0 ->  38.2  pre  0 quests  7  ~4.4 h
+  H S DUNGEON Scarlet Monastery Library/Armory/Cathedral  38.2 ->  39.0  pre  0 quests  2  ~2.5 h
+  H S Riverglades                     39.0 ->  42.3  quests  74  ~7.7 h  (669 xp/min)
+  H S DUNGEON Krol'dok Stronghold             42.3 ->  42.7  pre  0 quests  5  ~1.5 h
+  H S DUNGEON Uldaman                         42.7 ->  44.2  pre  1 quests 10  ~5.8 h
+  H S DUNGEON Zul'Farrak                      44.2 ->  45.8  pre  4 quests 10  ~5.2 h
+  H S Tanaris                         45.8 ->  46.9  quests  25  ~3.2 h  (629 xp/min)
+  H S skip dungeon Maraudon (764 xp/min vs zones 956)
+  H S Feralas                         46.9 ->  48.0  quests  22  ~2.5 h  (956 xp/min)
+  H S skip dungeon Alcaz Prison (547 xp/min vs zones 733)
+  H S Un'Goro Crater                  48.0 ->  48.9  quests  17  ~2.8 h  (733 xp/min)
+  H S Azshara                         48.9 ->  50.3  quests  30  ~4.0 h  (880 xp/min)
+  H S skip dungeon The Temple of Atal'Hakkar (480 xp/min vs zones 888)
+  H S Western/Eastern Plaguelands     50.3 ->  51.7  quests  35  ~4.1 h  (888 xp/min)
+  H S Felwood                         51.7 ->  52.4  quests  13  ~1.3 h  (1649 xp/min)
+  H S DUNGEON Blackrock Depths                52.4 ->  54.7  pre  3 quests 23  ~7.2 h
+  H S DUNGEON Dire Maul East                  54.7 ->  55.5  pre  0 quests  3  ~2.2 h
+  H S DUNGEON Lower Blackrock Spire           55.5 ->  58.1  pre  7 quests 14  ~8.1 h
+  H S skip dungeon Blackmaw Hold (494 xp/min vs zones 666)
+  H S DUNGEON Dire Maul West                  58.1 ->  59.3  pre  0 quests  8  ~2.3 h
   H S skip Blasted Lands/Burning Steppes (0 good quests left at 59)
-  H S skip dungeon Dire Maul North (632 xp/min vs zones 834)
-  H S skip dungeon Shaper's Terrace (649 xp/min vs zones 834)
-  H S DUNGEON Scholomance                     59.4 ->  60.0  pre  3 quests  7  ~5.4 h
+  H S DUNGEON Dire Maul North                 59.3 ->  59.6  pre  0 quests  4  ~2.1 h
+  H S DUNGEON Shaper's Terrace                59.6 ->  60.0  pre  0 quests  3  ~2.1 h
 == Horde Speed (no Dungeons)
-  H Q Stonetalon/Barrens              22.0 ->  25.4  quests  41  ~5.2 h  (347 xp/min)
-  H Q Ashenvale                       25.4 ->  26.6  quests  12  ~1.4 h  (591 xp/min)
-  H Q Thousand Needles                26.6 ->  28.2  quests  18  ~1.6 h  (772 xp/min)
-  H Q Ashenvale                       28.2 ->  28.6  quests   7  ~1.3 h  (273 xp/min)  [second visit]
-  H Q Thousand Needles                28.6 ->  29.2  quests   7  ~2.1 h  (196 xp/min)  [second visit]
-  H Q Arathi Highlands                29.2 ->  29.7  quests   8  ~1.3 h  (373 xp/min)  [gap filler]
-  H Q Hillsbrad/Alterac               29.7 ->  30.9  quests  16  ~2.4 h  (393 xp/min)  [gap filler]
-  H Q Stranglethorn Vale              30.9 ->  31.9  quests  13  ~1.6 h  (625 xp/min)
-  H Q Desolace                        31.9 ->  32.9  quests  12  ~1.6 h  (762 xp/min)
-  H Q Dustwallow Marsh                32.9 ->  33.8  quests  13  ~1.4 h  (671 xp/min)
-  H Q Arathi Highlands                33.8 ->  34.2  quests   8  ~0.9 h  (702 xp/min)  [second visit]
-  H Q Swamp of Sorrows/Badlands       34.2 ->  34.8  quests   9  ~1.1 h  (614 xp/min)  [gap filler]
-  H Q Stranglethorn Vale              34.8 ->  35.1  quests   9  ~1.6 h  (236 xp/min)  [second visit]
-  H Q Desolace                        35.1 ->  35.5  quests   8  ~1.4 h  (412 xp/min)  [second visit]
-  H Q Arathi Highlands                35.5 ->  36.3  quests  13  ~2.9 h  (293 xp/min)  [second visit]
-  H Q Stranglethorn Vale              36.3 ->  37.2  quests  16  ~3.3 h  (330 xp/min)  [second visit]
-  H Q Swamp of Sorrows/Badlands       37.2 ->  37.6  quests   8  ~1.3 h  (508 xp/min)  [second visit]
-  H Q Hillsbrad/Alterac               37.6 ->  38.0  quests   6  ~1.1 h  (570 xp/min)  [second visit]
-  H Q Riverglades                     38.0 ->  41.1  quests  65  ~6.5 h  (709 xp/min)
-  H Q Tanaris                         41.1 ->  42.3  quests  21  ~2.9 h  (706 xp/min)
-  H Q Feralas                         42.3 ->  43.7  quests  25  ~2.6 h  (971 xp/min)
-  H Q Dustwallow Marsh                43.7 ->  44.3  quests  12  ~1.7 h  (658 xp/min)  [second visit]
-  H Q The Hinterlands                 44.3 ->  45.3  quests  17  ~2.6 h  (822 xp/min)  [gap filler]
-  H Q Un'Goro Crater                  45.3 ->  46.0  quests  12  ~2.0 h  (776 xp/min)
-  H Q Azshara                         46.0 ->  47.4  quests  28  ~3.2 h  (1004 xp/min)
-  H Q The Hinterlands                 47.4 ->  48.0  quests   8  ~0.6 h  (1778 xp/min)  [second visit]
-  H Q Searing Gorge                   48.0 ->  48.7  quests  16  ~1.5 h  (1228 xp/min)  [gap filler]
-  H Q Western/Eastern Plaguelands     48.7 ->  49.5  quests  19  ~2.2 h  (894 xp/min)
-  H Q Western/Eastern Plaguelands     49.5 ->  49.6  quests   4  ~0.3 h  (1773 xp/min)  [second visit]
-  H Q Blasted Lands/Burning Steppes   49.6 ->  50.3  quests  15  ~3.2 h  (523 xp/min)  [gap filler]
-  H Q Felwood                         50.3 ->  51.0  quests  14  ~1.5 h  (1741 xp/min)
-  H Q Un'Goro Crater                  51.0 ->  51.6  quests  11  ~1.5 h  (1247 xp/min)  [second visit]
-  H Q Un'Goro Crater                  51.6 ->  52.4  quests  17  ~4.0 h  (530 xp/min)  [second visit]
-  H Q Winterspring                    52.4 ->  53.3  quests  17  ~2.8 h  (824 xp/min)
-  H Q Silithus                        53.3 ->  53.8  quests  11  ~2.3 h  (604 xp/min)  [gap filler]
-  H Q Tanaris                         53.8 ->  54.3  quests  19  ~3.1 h  (430 xp/min)  [second visit]
-  H Q Azshara                         54.3 ->  54.8  quests  18  ~4.1 h  (414 xp/min)  [second visit]
-  H Q Winterspring                    54.8 ->  55.1  quests  10  ~2.0 h  (405 xp/min)  [second visit]
-  H Q Silithus                        55.1 ->  55.9  quests  11  ~1.9 h  (1362 xp/min)  [second visit]
-  H Q Winterspring                    55.9 ->  56.1  quests   8  ~1.0 h  (945 xp/min)  [second visit]
-  H Q Mount Hyjal                     56.1 ->  59.2  quests  86  ~7.4 h  (1408 xp/min)
-  H Q Silithus                        59.2 ->  60.0  quests  24  ~3.5 h  (899 xp/min)  [second visit]
+  H Q Stonetalon/Barrens              22.0 ->  25.5  quests  42  ~5.1 h  (349 xp/min)
+  H Q Ashenvale                       25.5 ->  26.7  quests  12  ~1.4 h  (587 xp/min)
+  H Q Thousand Needles                26.7 ->  28.2  quests  18  ~1.6 h  (729 xp/min)
+  H Q Ashenvale                       28.2 ->  28.7  quests   7  ~1.3 h  (273 xp/min)  [second visit]
+  H Q Arathi Highlands                28.7 ->  29.1  quests   4  ~1.1 h  (313 xp/min)  [gap filler]
+  H Q Arathi Highlands                29.1 ->  29.3  quests   4  ~0.2 h  (539 xp/min)  [second visit]
+  H Q Hillsbrad/Alterac               29.3 ->  30.5  quests  16  ~3.3 h  (290 xp/min)  [gap filler]
+  H Q Stranglethorn Vale              30.5 ->  31.5  quests  13  ~1.6 h  (540 xp/min)
+  H Q Desolace                        31.5 ->  32.6  quests  12  ~1.6 h  (674 xp/min)
+  H Q Dustwallow Marsh                32.6 ->  33.4  quests  13  ~1.7 h  (556 xp/min)
+  H Q GRIND  33.4 ->  34.0  ~2.6 h
+  H Q Swamp of Sorrows/Badlands       34.0 ->  34.5  quests   9  ~1.6 h  (441 xp/min)  [gap filler]
+  H Q GRIND  34.5 ->  35.0  ~2.2 h
+  H Q Stranglethorn Vale              35.0 ->  35.7  quests  11  ~1.7 h  (482 xp/min)  [second visit]
+  H Q Desolace                        35.7 ->  36.1  quests   8  ~1.6 h  (336 xp/min)  [second visit]
+  H Q Arathi Highlands                36.1 ->  37.3  quests  23  ~4.1 h  (315 xp/min)  [second visit]
+  H Q Swamp of Sorrows/Badlands       37.3 ->  37.9  quests   9  ~1.9 h  (393 xp/min)  [second visit]
+  H Q GRIND  37.9 ->  38.0  ~0.6 h
+  H Q Riverglades                     38.0 ->  41.3  quests  71  ~7.4 h  (647 xp/min)
+  H Q Tanaris                         41.3 ->  42.5  quests  21  ~3.7 h  (538 xp/min)
+  H Q Feralas                         42.5 ->  43.9  quests  25  ~3.3 h  (774 xp/min)
+  H Q Dustwallow Marsh                43.9 ->  44.4  quests  12  ~1.7 h  (658 xp/min)  [second visit]
+  H Q Searing Gorge                   44.4 ->  45.0  quests  10  ~1.7 h  (764 xp/min)  [gap filler]
+  H Q Un'Goro Crater                  45.0 ->  45.7  quests  12  ~1.9 h  (730 xp/min)
+  H Q Azshara                         45.7 ->  46.5  quests  14  ~2.7 h  (661 xp/min)
+  H Q The Hinterlands                 46.5 ->  47.9  quests  25  ~3.4 h  (983 xp/min)  [gap filler]
+  H Q Searing Gorge                   47.9 ->  48.3  quests   8  ~0.7 h  (1315 xp/min)  [second visit]
+  H Q Western/Eastern Plaguelands     48.3 ->  49.2  quests  22  ~2.3 h  (1056 xp/min)
+  H Q Felwood                         49.2 ->  49.9  quests  12  ~1.6 h  (1324 xp/min)
+  H Q Azshara                         49.9 ->  50.6  quests  16  ~1.4 h  (1282 xp/min)  [second visit]
+  H Q Un'Goro Crater                  50.6 ->  51.5  quests  17  ~3.0 h  (795 xp/min)  [second visit]
+  H Q Western/Eastern Plaguelands     51.5 ->  52.1  quests  13  ~1.7 h  (923 xp/min)  [second visit]
+  H Q Winterspring                    52.1 ->  52.9  quests  15  ~2.7 h  (754 xp/min)
+  H Q Silithus                        52.9 ->  53.3  quests   9  ~2.0 h  (518 xp/min)  [gap filler]
+  H Q Un'Goro Crater                  53.3 ->  53.7  quests  12  ~3.0 h  (457 xp/min)  [second visit]
+  H Q Felwood                         53.7 ->  54.4  quests  15  ~3.4 h  (552 xp/min)  [second visit]
+  H Q Silithus                        54.4 ->  54.6  quests   4  ~0.6 h  (1693 xp/min)  [second visit]
+  H Q Winterspring                    54.6 ->  55.0  quests  12  ~2.3 h  (488 xp/min)  [second visit]
+  H Q Silithus                        55.0 ->  55.7  quests  11  ~2.4 h  (886 xp/min)  [second visit]
+  H Q Tanaris                         55.7 ->  56.1  quests  14  ~2.4 h  (509 xp/min)  [second visit]
+  H Q Mount Hyjal                     56.1 ->  58.9  quests  80  ~6.5 h  (1425 xp/min)
+  H Q skip Blasted Lands/Burning Steppes (0 good quests left at 58)
+  H Q Winterspring                    58.9 ->  59.2  quests  11  ~1.8 h  (480 xp/min)  [second visit]
+  H Q Mount Hyjal                     59.2 ->  59.7  quests  23  ~3.8 h  (450 xp/min)  [second visit]
+  H Q Azshara                         59.7 ->  60.0  quests  16  ~3.7 h  (397 xp/min)  [second visit]
 == Horde Full Journey
   H J DUNGEON Shadowfang Keep                 22.0 ->  22.9  pre  0 quests  3  ~1.3 h
-  H J Stonetalon/Barrens             made for 22-24  sim  22.9 ->  26.8  quests  51  ~7.8 h
+  H J Stonetalon/Barrens             made for 22-24  sim  22.9 ->  26.8  quests  51  ~7.7 h
   H J Ashenvale                      made for 24-27  sim  26.8 ->  28.4  quests  18  ~2.3 h
   H J DUNGEON Blackfathom Deeps               28.4 ->  29.3  pre  0 quests  7  ~2.5 h
   H J DUNGEON Excavation Site: Wetlands       29.3 ->  29.8  pre  0 quests  5  ~3.2 h
@@ -254,55 +249,55 @@
   H J DUNGEON Gnomeregan                      33.0 ->  34.1  pre  0 quests 13  ~3.1 h
   H J Hillsbrad/Alterac              made for 30-32  sim  34.1 ->  34.8  quests  14  ~2.4 h
   H J DUNGEON Scarlet Monastery Graveyard     34.8 ->  35.1  pre  0 quests  2  ~1.0 h
-  H J Arathi Highlands               made for 32-34  sim  35.1 ->  36.0  quests  20  ~3.0 h
-  H J Stranglethorn Vale             made for 34-37  sim  36.0 ->  37.8  quests  37  ~5.3 h
-  H J Arathi Highlands (2nd visit)   quests 40-41  sim  37.8 ->  38.4  quests  10  ~1.7 h
-  H J DUNGEON The Drowned City                38.4 ->  38.7  pre  0 quests  5  ~1.9 h
-  H J Desolace                       made for 37-38  sim  38.7 ->  40.6  quests  46  ~12.1 h
-  H J Thousand Needles (2nd visit)   quests 35-44  sim  40.6 ->  41.4  quests  24  ~5.5 h
-  H J DUNGEON Razorfen Downs                  41.4 ->  42.5  pre  0 quests  7  ~4.4 h
-  H J Shen'dralas                    made for 38-40  sim  42.5 ->  43.3  quests  21  ~5.7 h
-  H J DUNGEON Scarlet Monastery Library/Armory/Cathedral  43.3 ->  44.0  pre  4 quests  3  ~3.6 h
-  H J Dustwallow Marsh               made for 40-41  sim  44.0 ->  44.8  quests  22  ~2.9 h
-  H J DUNGEON Krol'dok Stronghold             44.8 ->  45.2  pre  0 quests  2  ~1.4 h
-  H J Riverglades                    made for 41-44  sim  45.2 ->  47.4  quests  80  ~8.7 h
-  H J Stranglethorn Vale (2nd visit) quests 42-51  sim  47.4 ->  48.4  quests  22  ~3.1 h
-  H J DUNGEON Uldaman                         48.4 ->  49.7  pre  1 quests 10  ~5.8 h
-  H J Swamp of Sorrows/Badlands      made for 44-45  sim  49.7 ->  50.4  quests  37  ~7.0 h
-  H J DUNGEON Zul'Farrak                      50.4 ->  51.7  pre  4 quests 10  ~5.0 h
-  H J The Hinterlands                made for 45-47  sim  51.7 ->  53.1  quests  30  ~4.6 h
-  H J DUNGEON Maraudon                        53.1 ->  54.3  pre  4 quests 10  ~4.5 h
-  H J Searing Gorge                  made for 47-48  sim  54.3 ->  54.9  quests  19  ~3.3 h
-  H J Tanaris                        made for 48-49  sim  54.9 ->  55.5  quests  42  ~6.4 h
-  H J DUNGEON Alcaz Prison                    55.5 ->  56.6  pre  2 quests 10  ~5.1 h
-  H J Feralas                        made for 49-50  sim  56.6 ->  56.9  quests  24  ~3.6 h
-  H J Un'Goro Crater                 made for 50-52  sim  56.9 ->  58.4  quests  41  ~5.8 h
-  H J DUNGEON The Temple of Atal'Hakkar       58.4 ->  59.2  pre  0 quests  7  ~3.7 h
-  H J Azshara                        made for 52-53  sim  59.2 ->  60.0  quests  45  ~5.8 h
+  H J Arathi Highlands               made for 32-34  sim  35.1 ->  36.0  quests  20  ~3.1 h
+  H J Stranglethorn Vale             made for 34-37  sim  36.0 ->  37.9  quests  38  ~6.3 h
+  H J Arathi Highlands (2nd visit)   quests 40-41  sim  37.9 ->  38.5  quests  10  ~1.8 h
+  H J DUNGEON The Drowned City                38.5 ->  38.8  pre  0 quests  5  ~1.9 h
+  H J Desolace                       made for 37-38  sim  38.8 ->  40.7  quests  46  ~12.0 h
+  H J Thousand Needles (2nd visit)   quests 35-44  sim  40.7 ->  41.5  quests  24  ~5.6 h
+  H J DUNGEON Razorfen Downs                  41.5 ->  42.5  pre  0 quests  7  ~4.4 h
+  H J Shen'dralas                    made for 38-40  sim  42.5 ->  43.4  quests  23  ~6.8 h
+  H J DUNGEON Scarlet Monastery Library/Armory/Cathedral  43.4 ->  44.2  pre  4 quests  3  ~3.6 h
+  H J Dustwallow Marsh               made for 40-41  sim  44.2 ->  45.0  quests  22  ~3.1 h
+  H J DUNGEON Krol'dok Stronghold             45.0 ->  45.4  pre  0 quests  2  ~1.4 h
+  H J Riverglades                    made for 41-44  sim  45.4 ->  47.6  quests  83  ~9.1 h
+  H J Stranglethorn Vale (2nd visit) quests 42-51  sim  47.6 ->  48.6  quests  22  ~3.4 h
+  H J DUNGEON Uldaman                         48.6 ->  49.9  pre  1 quests 10  ~5.8 h
+  H J Swamp of Sorrows/Badlands      made for 44-45  sim  49.9 ->  50.5  quests  38  ~7.1 h
+  H J DUNGEON Zul'Farrak                      50.5 ->  51.9  pre  4 quests 10  ~5.2 h
+  H J The Hinterlands                made for 45-47  sim  51.9 ->  53.3  quests  29  ~4.6 h
+  H J DUNGEON Maraudon                        53.3 ->  54.5  pre  4 quests 10  ~4.5 h
+  H J Searing Gorge                  made for 47-48  sim  54.5 ->  55.0  quests  19  ~3.3 h
+  H J Tanaris                        made for 48-49  sim  55.0 ->  55.7  quests  42  ~6.4 h
+  H J DUNGEON Alcaz Prison                    55.7 ->  56.7  pre  2 quests 10  ~5.2 h
+  H J Feralas                        made for 49-50  sim  56.7 ->  57.1  quests  25  ~3.8 h
+  H J Un'Goro Crater                 made for 50-52  sim  57.1 ->  58.5  quests  41  ~5.9 h
+  H J DUNGEON The Temple of Atal'Hakkar       58.5 ->  59.2  pre  0 quests  7  ~3.7 h
+  H J Azshara                        made for 52-53  sim  59.2 ->  60.0  quests  45  ~5.7 h
   H J DUNGEON Blackrock Depths                60.0 ->  60.0  pre  4 quests 24  ~7.4 h
-  H J Felwood                        made for 53-54  sim  60.0 ->  60.0  quests  28  ~4.4 h
-  H J Winterspring                   made for 54-55  sim  60.0 ->  60.0  quests  37  ~5.5 h
+  H J Felwood                        made for 53-54  sim  60.0 ->  60.0  quests  30  ~5.5 h
+  H J Winterspring                   made for 54-55  sim  60.0 ->  60.0  quests  38  ~6.5 h
   H J DUNGEON Dire Maul East                  60.0 ->  60.0  pre  0 quests  3  ~2.2 h
-  H J Blasted Lands/Burning Steppes  made for 55-56  sim  60.0 ->  60.0  quests  21  ~4.4 h
+  H J Blasted Lands/Burning Steppes  made for 55-56  sim  60.0 ->  60.0  quests  21  ~4.1 h
   H J DUNGEON Lower Blackrock Spire           60.0 ->  60.0  pre  1 quests 14  ~6.4 h
   H J DUNGEON Blackmaw Hold                   60.0 ->  60.0  pre  1 quests  8  ~3.0 h
-  H J Western/Eastern Plaguelands    made for 56-58  sim  60.0 ->  60.0  quests  89  ~12.7 h
+  H J Western/Eastern Plaguelands    made for 56-58  sim  60.0 ->  60.0  quests  89  ~12.9 h
   H J DUNGEON Dire Maul West                  60.0 ->  60.0  pre  0 quests  8  ~2.3 h
   H J DUNGEON Dire Maul North                 60.0 ->  60.0  pre  0 quests  4  ~2.1 h
-  H J Silithus                       made for 58-59  sim  60.0 ->  60.0  quests  46  ~7.4 h
+  H J Silithus                       made for 58-59  sim  60.0 ->  60.0  quests  46  ~7.5 h
   H J DUNGEON Shaper's Terrace                60.0 ->  60.0  pre  0 quests  3  ~2.1 h
   H J DUNGEON Scholomance                     60.0 ->  60.0  pre  3 quests  7  ~5.4 h
   H J DUNGEON Stratholme Live                 60.0 ->  60.0  pre  0 quests  5  ~2.9 h
   H J DUNGEON Stratholme Undead               60.0 ->  60.0  pre  2 quests  6  ~3.3 h
-  H J Mount Hyjal                    made for 59-60  sim  60.0 ->  60.0  quests 104  ~10.9 h
+  H J Mount Hyjal                    made for 59-60  sim  60.0 ->  60.0  quests 103  ~9.9 h
   H J DUNGEON Upper Blackrock Spire           60.0 ->  60.0  pre  1 quests  6  ~3.9 h
   H J Stranglethorn Vale (3rd visit) quests 55-60  sim  60.0 ->  60.0  quests   7  ~1.7 h
-  H J Tanaris (2nd visit)            quests 51-60  sim  60.0 ->  60.0  quests   7  ~1.8 h
+  H J Tanaris (2nd visit)            quests 51-60  sim  60.0 ->  60.0  quests   6  ~1.6 h
   H J Western/Eastern Plaguelands (2nd visit) quests 55-60  sim  60.0 ->  60.0  quests  17  ~3.0 h
 == totals from 21 (Alliance) / 22 (Horde); hours are the tools/timing.py estimate, not measured
-  Alliance speed   guides  37  zones 28  dungeons  6  steps  1573  quests  604  ~ 86.6 h  ends at 60
-  Alliance speedq  guides  40  zones 40  dungeons  0  steps  1923  quests  741  ~ 89.5 h  ends at 60
-  Alliance full    guides  70  zones 27  dungeons 28  steps  3367  quests 1290  ~256.1 h  ends at 60
-  Horde    speed   guides  34  zones 18  dungeons 11  steps  1401  quests  518  ~ 97.0 h  ends at 60
-  Horde    speedq  guides  42  zones 42  dungeons  0  steps  1866  quests  712  ~ 97.9 h  ends at 60
-  Horde    full    guides  67  zones 29  dungeons 27  steps  3179  quests 1205  ~250.4 h  ends at 60
+  Alliance speed   guides  36  zones 25  dungeons  7  steps  1603  quests  589  ~ 92.7 h  ends at 60
+  Alliance speedq  guides  38  zones 38  dungeons  0  steps  1985  quests  749  ~ 97.1 h  ends at 60
+  Alliance full    guides  69  zones 26  dungeons 28  steps  3376  quests 1287  ~260.5 h  ends at 60
+  Horde    speed   guides  35  zones 18  dungeons 13  steps  1413  quests  511  ~ 99.8 h  ends at 60
+  Horde    speedq  guides  44  zones 41  dungeons  0  steps  1903  quests  701  ~106.3 h  ends at 60
+  Horde    full    guides  67  zones 29  dungeons 27  steps  3198  quests 1213  ~254.9 h  ends at 60
